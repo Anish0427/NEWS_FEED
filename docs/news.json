@@ -1,600 +1,465 @@
 {
     "World": [
         {
-            "headline": "Ship hit by projectile off UAE coast amid Iran's warning over Hormuz routes",
-            "summary": "A bulk carrier experienced a fire after being struck by a projectile while anchored at Dibba Outer Port Limits, northeast of Khor Fakkan. No casualties were reported following the attack on the vessel's port side. This incident follows claims by Iran's IRGC about oil tankers catching fire in the Strait of Hormuz, raising concerns about regional maritime security.",
+            "headline": "India's NSA Doval Meets Maldives Defence Minister to Discuss Security Cooperation",
+            "summary": "India's National Security Advisor Ajit Doval met with the Maldives Defence Minister to discuss enhancing security cooperation between the two nations. This high-level meeting aims to strengthen strategic ties and address regional security challenges.",
             "key_points": [
-                "A bulk carrier was hit by a projectile and caught fire off the UAE coast.",
-                "No casualties were reported in the incident.",
-                "The event occurs amidst Iran's warnings regarding Strait of Hormuz routes and past claims of naval mine attacks."
+                "India's NSA Ajit Doval met Maldives Defence Minister.",
+                "Discussed enhancing security cooperation.",
+                "Aims to strengthen strategic ties and address regional challenges."
             ]
         },
         {
-            "headline": "India engages Russia and Ukraine directly on Black Sea shipping safety and grain corridors",
-            "summary": "India is directly engaging with both Russia and Ukraine to discuss the critical issues of Black Sea shipping safety and the integrity of grain corridors. This diplomatic effort aims to address challenges impacting global food supply chains and maritime trade stability. The initiative underscores India's role in facilitating dialogue on international geopolitical and economic concerns.",
+            "headline": "India opens Paradip and Kandla ports to landlocked Nepal",
+            "summary": "India has opened its Paradip and Kandla ports for use by landlocked Nepal, enhancing trade routes and economic connectivity for the Himalayan nation. This initiative strengthens bilateral ties and facilitates Nepal's access to global maritime trade.",
             "key_points": [
-                "India is mediating discussions between Russia and Ukraine.",
-                "Talks focus on ensuring safety in Black Sea shipping.",
-                "A key objective is to maintain the stability of global grain corridors."
+                "India opened Paradip and Kandla ports for Nepal.",
+                "Enhances trade routes and economic connectivity for landlocked nation.",
+                "Strengthens bilateral ties and access to global maritime trade."
             ]
         },
         {
-            "headline": "India and Malaysia begin 7th joint military exercise HARIMAU SHAKTI 2026",
-            "summary": "India and Malaysia have officially commenced their 7th joint military exercise, named HARIMAU SHAKTI 2026. This collaborative training program aims to significantly enhance interoperability and strengthen the defense ties between the two nations. The exercise serves as a crucial platform for fostering regional security cooperation and mutual understanding.",
+            "headline": "JeM commander acknowledges terror network in Rawalakot",
+            "summary": "Masood Ilyas Kashmiri, a Jaish-e-Mohammed commander, has publicly admitted the presence of a terror network in Rawalakot, POK. He criticized Pakistani authorities for their inaction against anti-state activities and violence, claiming some JeM members are from protesting communities.",
             "key_points": [
-                "India and Malaysia have started their 7th joint military exercise, HARIMAU SHAKTI 2026.",
-                "The exercise aims to enhance military interoperability.",
-                "It seeks to strengthen defense relations and regional security cooperation."
+                "JeM commander Masood Ilyas Kashmiri admits terror network in Rawalakot, POK.",
+                "Criticizes Pakistani authorities for inaction against anti-state activities.",
+                "Claims some JeM members are from protesting communities."
             ]
         },
         {
-            "headline": "Russian top diplomat Sergey Lavrov holds phone talks with EAM Jaishankar",
-            "summary": "Russian Foreign Minister Sergey Lavrov held phone discussions with India's External Affairs Minister S. Jaishankar. The talks likely covered a range of topics, including bilateral relations, recent regional developments, and key international issues of mutual interest. This engagement reinforces diplomatic ties and ongoing communication between the two countries.",
+            "headline": "Christmas Truce Appeal: Kuki and Naga leaders seek halt to violence; 71 deaths reported",
+            "summary": "Kuki and Naga community leaders are appealing for a Christmas truce to stop the violence in Manipur, which has already resulted in 71 reported deaths. This appeal comes after a peace summit aimed at fostering dialogue and understanding between the communities.",
             "key_points": [
-                "Russian FM Lavrov and India's EAM Jaishankar held phone talks.",
-                "Discussions likely focused on bilateral relations and international issues.",
-                "The talks reinforce diplomatic engagement between Russia and India."
+                "Kuki and Naga leaders appeal for Christmas truce in Manipur.",
+                "Violence has led to 71 reported deaths.",
+                "Follows a peace summit focused on dialogue and understanding."
             ]
         },
         {
-            "headline": "EU proposes new sanctions targeting Russian banks, soldiers, and athletes",
-            "summary": "Brussels has put forward a new package of sanctions aimed at Russia, broadening the scope of punitive measures. The proposed sanctions target Russian banks, crypto transactions, its 'shadow fleet,' oil refineries, military personnel, and athletes. This comprehensive move is designed to further pressure Russia over its ongoing actions.",
+            "headline": "Rahul Gandhi assets case: SC quashes Allahabad HC orders seeking CBI, ED inquiry",
+            "summary": "The Supreme Court has quashed Allahabad High Court orders that sought CBI and ED inquiries into Congress leader Rahul Gandhi's assets. This decision marks a significant legal development in a high-profile political case, impacting the ongoing investigations.",
             "key_points": [
-                "The EU proposes new sanctions against Russia.",
-                "Targets include Russian banks, crypto, 'shadow fleet', oil refineries, soldiers, and athletes.",
-                "The measures aim to increase economic and political pressure on Russia."
+                "SC quashed Allahabad HC orders for CBI, ED inquiry into Rahul Gandhi's assets.",
+                "Significant legal development in a high-profile political case.",
+                "Impacts ongoing investigations concerning the Congress leader."
             ]
         },
         {
-            "headline": "Ukraine claims Russian warship sunk near Libya; 11 killed in Dymer strike",
-            "summary": "Ukraine has reported that a Russian warship was sunk near Libya, following an explosion in Benghazi, though details remain scarce. Separately, a strike in Dymer resulted in the deaths of 11 people. These incidents highlight ongoing hostilities and their widespread impact, extending beyond conventional conflict zones.",
+            "headline": "China launches Shenzhou 24 spacecraft carrying first foreign astronaut",
+            "summary": "China has successfully launched its Shenzhou 24 spacecraft, carrying the nation's first foreign astronaut into space. This mission marks a significant step in international space cooperation and China's expanding role in space exploration.",
             "key_points": [
-                "Ukraine claims a Russian warship was sunk near Libya.",
-                "An explosion in Benghazi is reportedly linked to the warship incident.",
-                "A separate strike in Dymer caused 11 fatalities."
+                "China launched Shenzhou 24 spacecraft.",
+                "Carried the nation's first foreign astronaut.",
+                "Significant step in international space cooperation."
             ]
         },
         {
-            "headline": "Pentagon criticizes Canada's defense contributions, citing reliability concerns",
-            "summary": "The Pentagon has accused Canada of failing to be a credible defense partner, specifically raising concerns about its defense spending and contributions to international security. This criticism underscores potential tensions within the NORAD alliance and may prompt Canada to re-evaluate its military commitments and roles.",
+            "headline": "Russian Strikes Hit Ukrainian Military Industry And Transport Infrastructure Overnight",
+            "summary": "Russian forces conducted overnight strikes targeting Ukraine's military industry and transport infrastructure, aiming to degrade their operational capabilities. These attacks are part of ongoing military actions in the conflict.",
             "key_points": [
-                "The Pentagon has accused Canada of being an unreliable defense partner.",
-                "Criticism centers on Canada's defense spending and contributions.",
-                "This may lead to Canada reassessing its military commitments."
+                "Russian forces hit Ukrainian military industry and transport infrastructure.",
+                "Strikes occurred overnight.",
+                "Aims to degrade Ukraine's operational capabilities."
             ]
         },
         {
-            "headline": "UN chief calls for AI safety safeguards within a year",
-            "summary": "The UN Secretary-General has issued an urgent call for nations to establish global safeguards for artificial intelligence within the next year. This initiative highlights increasing concerns about the ethical implications, potential risks, and societal impact of rapidly developing AI technologies. The appeal advocates for international cooperation to ensure responsible AI development and deployment.",
+            "headline": "EU won't return to Russian energy regardless of peace talks: Jørgensen",
+            "summary": "The EU Energy Chief Jørgensen stated that Brussels will not resume reliance on Russian gas, irrespective of the outcome of US-Russia peace talks. This confirms the EU's commitment to diversifying its energy sources and moving away from Russian supplies.",
             "key_points": [
-                "The UN Secretary-General urged global AI safety safeguards within a year.",
-                "The call addresses ethical implications and potential risks of AI.",
-                "Advocates for international cooperation in responsible AI development."
+                "EU Energy Chief states no return to Russian energy.",
+                "Regardless of US-Russia peace talks outcome.",
+                "Confirms EU commitment to energy diversification."
             ]
         },
         {
-            "headline": "Russian forces liberate Barvinovka in Zaporozhye Region",
-            "summary": "Russian forces have reportedly secured control of the settlement of Barvinovka in the Zaporozhye region. This development marks a territorial gain in the ongoing conflict, potentially influencing strategic positions and military movements in the area. Further details on the operational impact are awaited.",
+            "headline": "Putin: Russia’s energy sector maintains leading position despite global shifts",
+            "summary": "President Putin asserted that Russia's energy sector continues to hold its leading position, even amidst evolving global dynamics and intense geopolitical pressures. He emphasized the sector's resilience and adaptability in a challenging international environment.",
             "key_points": [
-                "Russian forces have taken control of Barvinovka.",
-                "The settlement is located in the Zaporozhye region.",
-                "This marks a strategic advance in the ongoing conflict."
+                "Putin states Russia's energy sector maintains leading position.",
+                "Despite shifting global dynamics and geopolitical pressures.",
+                "Highlights the sector's resilience and adaptability."
             ]
         },
         {
-            "headline": "Melania Trump welcomes official White House Christmas tree",
-            "summary": "US First Lady Melania Trump officially welcomed the White House Christmas tree in Washington, D.C., marking the traditional commencement of the festive season. The towering tree arrived at the presidential residence via a horse-drawn carriage as part of the annual ceremonial event. This event is a long-standing tradition at the White House.",
+            "headline": "Stunning images capture Brazil’s Christ the Redeemer statue floating above a sea of clouds",
+            "summary": "Viral images show Brazil's Christ the Redeemer statue seemingly floating above a vast sea of clouds, a phenomenon caused by orographic lift. Rising air condenses to form clouds below, leaving the summit clear and offering breathtaking views captured by photographers.",
             "key_points": [
-                "Melania Trump welcomed the official White House Christmas tree.",
-                "The event marks the traditional start of the festive season.",
-                "The tree arrived via a horse-drawn carriage as part of an annual ceremony."
+                "Christ the Redeemer statue appears to float above clouds.",
+                "Caused by orographic lift, where rising air forms clouds below.",
+                "Stunning visuals have gone viral."
             ]
         }
     ],
     "Business": [
         {
-            "headline": "Tata Steel to acquire promoter stake in APL Apollo Tubes",
-            "summary": "Tata Steel has announced its strategic intent to acquire the promoter stake in APL Apollo Tubes. This move is expected to significantly consolidate Tata Steel's market position in India, potentially expanding its product portfolio and strengthening its presence in the steel and tubes sector. The acquisition signals a key growth strategy for the conglomerate.",
+            "headline": "BSE Sensex jumps over 2,000 points; Nifty50 crosses 25,900 - what's fueling the rally",
+            "summary": "The Indian stock market experienced a robust rally with the BSE Sensex gaining over 2,000 points and Nifty50 surpassing 25,900. This surge is primarily attributed to strong foreign investments and easing crude oil prices, which alleviated inflation concerns. Private banks were key drivers, showcasing the strength of the domestic corporate sector amid global uncertainties.",
             "key_points": [
-                "Tata Steel plans to acquire the promoter stake in APL Apollo Tubes.",
-                "The move aims to strengthen Tata Steel's market position in India.",
-                "It could expand its product portfolio in the steel and tubes sector."
+                "Indian stock market rallied significantly, Sensex up over 2,000 points.",
+                "Fueled by hefty foreign investments and easing crude oil prices.",
+                "Major private banks drove the surge, highlighting corporate strength."
             ]
         },
         {
-            "headline": "RBI proposes 'trusted approver' and 'stop switch' to combat digital fraud",
-            "summary": "The Reserve Bank of India (RBI) has put forth new measures, including the concepts of a 'trusted approver' and a 'stop switch,' aimed at curbing the increasing incidence of digital fraud. These initiatives are designed to enhance security for online transactions and provide consumers with greater control to prevent financial losses. The proposals reflect a proactive approach to evolving cyber threats.",
+            "headline": "India’s space economy to hit $40-45 billion within a decade",
+            "summary": "India's space economy is projected to expand significantly, reaching an estimated $40-45 billion within the next decade. This growth is driven by advancements in space technology, increased private sector participation, and ambitious national space programs.",
             "key_points": [
-                "RBI proposed new measures to combat digital fraud.",
-                "The initiatives include a 'trusted approver' and a 'stop switch'.",
-                "Aims to enhance security and consumer control over online transactions."
+                "India’s space economy projected to reach $40-45 billion.",
+                "Growth expected within the next decade.",
+                "Driven by technology advancements, private sector, and national programs."
             ]
         },
         {
-            "headline": "I-T Dept uncovers Rs 2,700 crore Chinese-linked gaming network, seizes crypto",
-            "summary": "The Income Tax Department has successfully dismantled a massive Chinese-linked gaming network, exposing transactions valued at Rs 2,700 crore. During the extensive operation, authorities also seized Rs 6.2 crore in cryptocurrency, highlighting the growing use of digital assets in illicit financial activities. This bust signifies a major victory against financial crime.",
+            "headline": "Gadkari’s barrier-free tolling lifts NHAI revenue; Rs 539 crore collected in six months",
+            "summary": "Union Minister Nitin Gadkari's initiative for barrier-free tolling has significantly boosted the National Highways Authority of India (NHAI) revenue. The system has collected an impressive Rs 539 crore within just six months, streamlining collections and improving efficiency.",
             "key_points": [
-                "The I-T Department busted a Rs 2,700 crore Chinese-linked gaming network.",
-                "Rs 6.2 crore in cryptocurrency was seized during the operation.",
-                "Highlights the increasing use of crypto in illicit financial activities."
+                "Gadkari's barrier-free tolling increased NHAI revenue.",
+                "Rs 539 crore collected in six months.",
+                "System aims to streamline collections and improve efficiency."
             ]
         },
         {
-            "headline": "Govt working to resolve Scotch issue: Commerce secretary",
-            "summary": "India's Commerce Secretary has confirmed that the government is actively engaged in efforts to resolve the 'Scotch issue,' likely referring to trade barriers or import duties on Scotch whisky. This statement indicates ongoing diplomatic and economic discussions aimed at facilitating international trade and potentially reducing consumer costs for imported goods.",
+            "headline": "How working 10 extra years can change your post-retirement math",
+            "summary": "Working an additional ten years can significantly alter an individual's financial calculations for retirement, potentially increasing savings and securing a more comfortable future. This decision is often driven by a desire for financial stability, active engagement, or passion for their work.",
             "key_points": [
-                "The Commerce Secretary confirms the government is addressing the 'Scotch issue'.",
-                "This likely pertains to trade barriers or duties on Scotch whisky imports.",
-                "Aims to facilitate international trade and potentially lower consumer costs."
+                "Working 10 extra years can significantly impact retirement finances.",
+                "Can increase savings and improve post-retirement comfort.",
+                "Motivations include financial stability, staying active, or loving work."
             ]
         },
         {
-            "headline": "IDBI not a government bank, Centre assures staff protection: Supreme Court",
-            "summary": "The Supreme Court has clarified IDBI Bank's status, ruling that it is not a government bank. Following this significant legal pronouncement, the Centre has promptly assured that the interests of the bank's staff will be fully protected. This addresses concerns among employees regarding their employment security and benefits after the ruling.",
+            "headline": "Pledged gold worth less as prices crash 30%; gold loan NPAs nearly double",
+            "summary": "The value of pledged gold has significantly decreased following a 30% crash in gold prices, leading to a nearly doubled rate of Non-Performing Assets (NPAs) for gold loans. This situation poses a challenge for lenders and borrowers in the gold finance sector.",
             "key_points": [
-                "The Supreme Court ruled IDBI Bank is not a government bank.",
-                "The Centre assures protection of IDBI staff interests.",
-                "The ruling clarifies the bank's status and addresses employment concerns."
+                "Pledged gold value decreased due to 30% price crash.",
+                "Gold loan NPAs nearly doubled.",
+                "Presents challenges for gold finance sector lenders and borrowers."
             ]
         },
         {
-            "headline": "Coca-Cola to revive Gold Spot brand after 26 years",
-            "summary": "Coca-Cola is reportedly planning to reintroduce its iconic Gold Spot brand, 26 years after it was discontinued and replaced by Fanta. This strategic move aims to capitalize on consumer nostalgia and potentially expand Coca-Cola's beverage portfolio, especially in the Indian market where the brand holds significant historical recognition. The revival could mark a new chapter for the beloved drink.",
+            "headline": "Bengaluru woman’s Rs 12.7 lakh Groww portfolio falls to Rs 84,508 after tech glitch during Rs 10 lakh withdrawal",
+            "summary": "A Bengaluru woman's Groww portfolio plummeted from Rs 12.7 lakh to just Rs 84,508 due to a tech glitch during a Rs 10 lakh withdrawal attempt. The firm has been ordered to refund Rs 11.85 lakh with 6% interest and pay an additional Rs 12,000 in compensation.",
             "key_points": [
-                "Coca-Cola plans to bring back the Gold Spot brand.",
-                "Gold Spot was discontinued 26 years ago in favor of Fanta.",
-                "The revival aims to leverage consumer nostalgia and expand the beverage portfolio."
+                "Woman's Groww portfolio dropped significantly due to tech glitch.",
+                "Occurred during a Rs 10 lakh withdrawal attempt.",
+                "Firm ordered to refund Rs 11.85 lakh with interest and pay compensation."
             ]
         },
         {
-            "headline": "Tata board meeting rescheduled to November 30 due to Noel Tata's objections",
-            "summary": "The Tata Sons board meeting has been postponed to November 30 following objections raised by Noel Tata. This rescheduling suggests internal disagreements or a need for further deliberation on critical agenda items within the prominent Indian conglomerate. The delay highlights the complex dynamics and decision-making processes within the Tata Group.",
+            "headline": "BYD plans car production in France to boost European market push",
+            "summary": "Chinese automaker BYD is planning to establish car production in France as part of its strategy to bolster its presence in the European market. This move signals increasing competition in the European automotive industry and BYD's global expansion ambitions.",
             "key_points": [
-                "The Tata board meeting has been postponed to November 30.",
-                "The rescheduling is due to objections from Noel Tata.",
-                "Indicates internal discussions or disagreements within the conglomerate."
+                "BYD plans car production in France.",
+                "Aims to boost its push into the European market.",
+                "Signals increasing competition and global expansion."
             ]
         },
         {
-            "headline": "Hyderabad homes see Rs 21 lakh price hike in one year",
-            "summary": "Home prices in Hyderabad have witnessed an average surge of Rs 21 lakh within the past year, reflecting a significant boom in the city's real estate market. This rapid appreciation impacts affordability for prospective homebuyers and signals robust demand in the region. The trend underscores Hyderabad's growing economic vitality.",
+            "headline": "Spain's economy booms, but real wages lag 2009 peak",
+            "summary": "Despite Spain's economy experiencing a boom, real wages in the country remain below their 2009 peak. This disparity highlights a challenge in translating economic growth into improved living standards for workers.",
             "key_points": [
-                "Hyderabad home prices increased by Rs 21 lakh in one year.",
-                "This reflects significant appreciation in the real estate market.",
-                "The surge indicates strong demand and impacts housing affordability."
+                "Spain's economy is booming.",
+                "Real wages remain below their 2009 peak.",
+                "Highlights challenge in translating growth to improved living standards."
             ]
         },
         {
-            "headline": "Property seller takes Rs 6.75 lakh cash payment, faces 100% penalty; ITAT cancels it",
-            "summary": "A property seller who accepted a cash payment of Rs 6.75 lakh initially faced a severe 100% penalty from the tax authorities. However, the Income Tax Appellate Tribunal (ITAT) has reportedly canceled this penalty, providing significant relief to the seller. This ruling may set an important precedent for future cases involving cash transactions in property deals.",
+            "headline": "Nasdaq retreats after Nvidia-fuelled rally; Anthropic slips below IPO price",
+            "summary": "The Nasdaq index saw a retreat following a rally largely driven by Nvidia's performance, with AI firm Anthropic's shares falling below its IPO price. This indicates potential volatility in the tech sector after a period of rapid growth.",
             "key_points": [
-                "A property seller faced a 100% penalty for accepting Rs 6.75 lakh in cash.",
-                "The Income Tax Appellate Tribunal (ITAT) subsequently canceled the penalty.",
-                "The ruling offers relief and could set a precedent for similar tax cases."
-            ]
-        },
-        {
-            "headline": "Brookfield to acquire PGP Glass from Blackstone for $1.7 billion",
-            "summary": "Brookfield is set to acquire PGP Glass from Blackstone in a substantial deal valued at $1.7 billion. This major acquisition marks a significant transaction within the business sector, signaling Brookfield's strategic expansion or investment in the glass manufacturing industry. The transaction is expected to be a key event in the M&A landscape.",
-            "key_points": [
-                "Brookfield is buying PGP Glass from Blackstone.",
-                "The acquisition is valued at $1.7 billion.",
-                "Represents a significant transaction in the glass manufacturing industry."
-            ]
-        },
-        {
-            "headline": "Rex Reed's iconic Dakota apartment listed for $5.99 million to benefit foundation",
-            "summary": "The distinguished Manhattan apartment once belonging to film critic Rex Reed, located in the iconic Dakota building, is now on the market for $5.99 million. The two-bedroom residence, originally purchased for a mere $30,000 in 1969, will have its proceeds support Reed's foundation. This sale highlights the staggering appreciation in Manhattan real estate value.",
-            "key_points": [
-                "Film critic Rex Reed's Dakota apartment is listed for $5.99 million.",
-                "He originally bought it for $30,000 in 1969.",
-                "Proceeds from the sale will support his foundation."
-            ]
-        },
-        {
-            "headline": "Sundar Pichai-backed foundation's grants soared to $9.2 million by 2025",
-            "summary": "A charitable foundation supported by Google CEO Sundar Pichai witnessed a dramatic increase in its grants, rising from $510,000 in 2020 to nearly $9.2 million by 2025. Filings indicate significant financial activity, including $22.9 million in distributions and a $6.16 million donor-advised fund payment. This growth highlights expanding philanthropic efforts.",
-            "key_points": [
-                "Pichai-backed foundation's grants grew from $510,000 (2020) to $9.2 million (2025).",
-                "Filings reveal $22.9 million in distributions.",
-                "A $6.16 million payment was made to a donor-advised fund."
+                "Nasdaq retreated after an Nvidia-driven rally.",
+                "Anthropic's shares slipped below its IPO price.",
+                "Suggests volatility in the tech sector."
             ]
         }
     ],
     "Technology": [
         {
-            "headline": "Jensen Huang returns as Nvidia CEO, promising a new era",
-            "summary": "Jensen Huang has made a dramatic return as the CEO of Nvidia, a move widely anticipated to usher in a new and transformative phase for the technology giant. His comeback suggests a significant strategic shift for the company, likely emphasizing advanced AI and computing, distinguishing this tenure from his previous leadership.",
+            "headline": "3 Indian-origin CEOs in race to replace Jensen Huang as Nvidia chief",
+            "summary": "Three Indian-origin CEOs are reportedly among the top contenders to potentially replace Jensen Huang as the chief of Nvidia. This highlights the growing influence of Indian-origin leaders in the global technology industry and the ongoing leadership discussions at Nvidia.",
             "key_points": [
-                "Jensen Huang is back as Nvidia CEO, signaling a new era for the company.",
-                "His return is expected to bring significant strategic shifts, particularly in AI.",
-                "The move is seen as transformative for the technology giant."
+                "Three Indian-origin CEOs are candidates to replace Jensen Huang at Nvidia.",
+                "Highlights growing influence of Indian-origin leaders.",
+                "Reflects ongoing leadership discussions at Nvidia."
             ]
         },
         {
-            "headline": "Google addresses India layoff rumors, discloses actual job cuts",
-            "summary": "Google has publicly responded to widespread rumors concerning layoffs within its operations in India, providing clarification on the actual extent of job reductions. The company's statement aims to offer transparency and address mounting concerns among its employees and the broader tech community in the country. This response is critical for managing employee morale and public perception.",
+            "headline": "Safer AI Email Automation: Restrict inbox permissions; require human approval for sensitive sends",
+            "summary": "To ensure safer AI email automation, it's crucial to restrict inbox permissions and implement human approval for sensitive outgoing communications. These measures enhance security and prevent potential errors or misuse of automated systems.",
             "key_points": [
-                "Google clarified layoff rumors concerning its India operations.",
-                "The company disclosed the actual number of job cuts.",
-                "The response aims to provide transparency and address employee concerns."
+                "Restrict inbox permissions for safer AI email automation.",
+                "Require human approval for sensitive email sends.",
+                "Enhances security and prevents misuse."
             ]
         },
         {
-            "headline": "Top Samsung phones with 8GB RAM under Rs 50,000 in India",
-            "summary": "This article provides a comprehensive guide to the best Samsung smartphones equipped with 8GB RAM available in the Indian market for under Rs 50,000. It serves as a valuable buying guide for consumers seeking high-performance phones within a specific budget range. The review helps users make informed decisions for their smartphone purchases.",
+            "headline": "China tests a ‘wingless flying car’ that can hover and land like a drone; watch video",
+            "summary": "China has successfully tested a \"wingless flying car\" capable of hovering and landing similar to a drone. This innovative development showcases advancements in aerial mobility technology, potentially revolutionizing personal and cargo transport.",
             "key_points": [
-                "The article reviews top Samsung phones with 8GB RAM.",
-                "All featured phones are priced under Rs 50,000 in India.",
-                "It serves as a buying guide for budget-conscious smartphone consumers."
+                "China tested a \"wingless flying car\".",
+                "Can hover and land like a drone.",
+                "Advancement in aerial mobility technology."
             ]
         },
         {
-            "headline": "China tests 'wingless flying car' capable of drone-like hover and landing",
-            "summary": "China has reportedly tested a novel 'wingless flying car' that demonstrates capabilities similar to a drone, including advanced hovering and vertical landing functionalities. This significant development marks a notable step forward in urban air mobility and futuristic transportation technologies. The innovation could revolutionize personal air travel.",
+            "headline": "Jensen Huang's return to Nvidia ignites tech world with reactions",
+            "summary": "Jensen Huang's reinstatement as CEO of Nvidia has created a massive stir in the technology sector, generating widespread reactions and memes across the internet. His return signifies a pivotal moment for the chipmaking giant and the broader AI industry.",
             "key_points": [
-                "China tested a 'wingless flying car'.",
-                "The vehicle can hover and land like a drone.",
-                "Represents a significant breakthrough in urban air mobility."
+                "Jensen Huang is back as Nvidia CEO.",
+                "Generated widespread reactions and internet memes.",
+                "Pivotal moment for Nvidia and the AI industry."
             ]
         },
         {
-            "headline": "Claude AI solves famous math problem, prompts Meta safety warning",
-            "summary": "The artificial intelligence model Claude has successfully cracked a renowned mathematical problem, marking a significant breakthrough in AI capabilities. This impressive achievement, however, has prompted a safety warning from Meta, highlighting growing concerns about the potential implications and responsible development of advanced AI technologies. The event sparks debate on AI's future.",
+            "headline": "Tech giant Huawei found guilty of stealing trade secrets",
+            "summary": "Tech giant Huawei has been found guilty of stealing trade secrets, a ruling that could have significant implications for its global operations and reputation. This judgment highlights ongoing concerns about intellectual property theft in the technology sector.",
             "key_points": [
-                "Claude AI successfully solved a famous mathematical problem.",
-                "This is a significant breakthrough in AI capabilities.",
-                "Meta issued a safety warning regarding advanced AI development."
+                "Huawei found guilty of stealing trade secrets.",
+                "Could have significant implications for global operations and reputation.",
+                "Highlights concerns about intellectual property theft."
             ]
         },
         {
-            "headline": "Hackers leak data of 16,000 Visa, Mastercard, and JPMorgan customers",
-            "summary": "A hacker group has reportedly leaked personal data belonging to 16,000 customers of major financial institutions, including Visa, Mastercard, and JPMorgan. This significant cybersecurity breach raises serious concerns about data security and consumer financial privacy. The incident underscores the persistent threat of cyberattacks against financial systems.",
+            "headline": "North Korea unveils homegrown AI assistant",
+            "summary": "North Korea has unveiled its own homegrown artificial intelligence assistant, marking a significant development in its technological capabilities. This suggests efforts to develop indigenous tech solutions, potentially reducing reliance on foreign systems.",
             "key_points": [
-                "Data of 16,000 customers from Visa, Mastercard, and JPMorgan were leaked.",
-                "The incident constitutes a major cybersecurity breach.",
-                "Raises serious concerns about data security and financial privacy."
+                "North Korea unveiled its homegrown AI assistant.",
+                "Significant development in its technological capabilities.",
+                "Suggests efforts to develop indigenous tech solutions."
             ]
         },
         {
-            "headline": "CrowdStrike acquires Zscaler in €40 billion cybersecurity deal",
-            "summary": "Cybersecurity firm CrowdStrike has acquired Zscaler in a colossal €40 billion deal, marking a significant consolidation in the cybersecurity industry. This merger aims to create a more comprehensive and powerful platform for enterprise security solutions. The combined entity is expected to offer enhanced protection against evolving cyber threats.",
+            "headline": "Teen tried to bring GTA 6 to PC, gets banned from Discord",
+            "summary": "A 15-year-old attempted to prematurely bring GTA 6 to PC, attracting 180,000 users to his Discord channel, only to be subsequently banned from the platform for two years. This incident highlights the fervent anticipation for the game and the consequences of unauthorized distribution efforts.",
             "key_points": [
-                "CrowdStrike acquired Zscaler for €40 billion.",
-                "This marks a major consolidation in the cybersecurity industry.",
-                "The merger aims to create a comprehensive enterprise security platform."
-            ]
-        },
-        {
-            "headline": "North Korea introduces homegrown AI assistant",
-            "summary": "North Korea has unveiled its own domestically developed artificial intelligence assistant, signaling the country's efforts to advance its technological capabilities. This move could potentially expand its digital infrastructure, despite ongoing international sanctions and limited external technology access. The AI assistant's functionalities are yet to be fully detailed.",
-            "key_points": [
-                "North Korea unveiled a homegrown AI assistant.",
-                "This signifies its efforts in technological advancement.",
-                "The move potentially expands its digital infrastructure despite sanctions."
-            ]
-        },
-        {
-            "headline": "Russian scientists boost sodium-ion battery production speed fourfold",
-            "summary": "Russian scientists have developed an innovative method that dramatically accelerates the production of sodium-ion batteries, increasing its speed by four times. This breakthrough could significantly enhance the scalability and cost-effectiveness of these next-generation energy storage devices. The development promises faster deployment of sustainable energy solutions.",
-            "key_points": [
-                "Russian scientists developed a faster method for sodium-ion battery production.",
-                "The production speed has increased fourfold.",
-                "This could significantly improve scalability and cost-effectiveness of energy storage."
-            ]
-        },
-        {
-            "headline": "Armenia to link power grids with Azerbaijan and Turkey for AI energy",
-            "summary": "Armenia plans to connect its power network with those of Azerbaijan and Turkey to secure a stable energy supply for its artificial intelligence initiatives. This trilateral energy cooperation aims to provide sufficient power for demanding AI computations, signaling a new era of regional infrastructure collaboration. The ambitious project could foster greater regional connectivity.",
-            "key_points": [
-                "Armenia will link its power grid with Azerbaijan and Turkey.",
-                "The purpose is to secure energy for AI initiatives.",
-                "This represents regional infrastructure collaboration for AI development."
+                "Teen attempted to bring GTA 6 to PC prematurely.",
+                "Gained 180,000 Discord followers.",
+                "Resulted in a two-year ban from Discord."
             ]
         }
     ],
     "Entertainment": [
         {
-            "headline": "'Ramayana' box office collection reaches new milestone on Day 20",
-            "summary": "The film 'Ramayana' has achieved a new milestone in its box office collection on its 20th day, showcasing continued strong performance in theaters. This article provides live updates on its earnings, reflecting positive audience reception and commercial success. The movie continues to draw crowds despite being in its third week.",
+            "headline": "'Ramayana' Day 20: Ranbir Kapoor, Yash film earns Rs 17.50 cr",
+            "summary": "The film 'Ramayana', starring Ranbir Kapoor and Yash, has grossed Rs 17.50 crore on its 20th day of release. This box office figure indicates continued audience interest and a steady performance in theaters.",
             "key_points": [
-                "'Ramayana' film recorded its 20th-day box office collection.",
-                "The article provides live updates on its earnings.",
-                "It reflects the film's strong commercial performance and audience reception."
+                "Film 'Ramayana' earned Rs 17.50 crore on Day 20.",
+                "Stars Ranbir Kapoor and Yash.",
+                "Indicates continued audience interest and steady box office performance."
             ]
         },
         {
-            "headline": "Hema Malini shares emotional note on Dharmendra's first death anniversary",
-            "summary": "Veteran actress Hema Malini penned an emotional note in remembrance of Dharmendra on what would be his first death anniversary. Her tribute expressed profound feelings and cherished memories of the legendary actor. This personal reflection highlights their enduring relationship and the lasting impact of his legacy on Indian cinema.",
+            "headline": "Akshay Kumar, Karan Johar support Deepika Padukone's 8-hour shift demand",
+            "summary": "Akshay Kumar and Karan Johar have publicly backed Deepika Padukone's call for an 8-hour shift, acknowledging her immense contributions and dedication as a hardworking woman, mother, and wife. Their support highlights the ongoing conversation about work-life balance in the film industry.",
             "key_points": [
-                "Hema Malini wrote an emotional note for Dharmendra.",
-                "The note marked his first death anniversary.",
-                "It highlights her personal connection and his lasting legacy in cinema."
+                "Akshay Kumar and Karan Johar support Deepika Padukone's 8-hour shift demand.",
+                "Acknowledged her dedication as a hardworking woman, mother, and wife.",
+                "Highlights industry conversation on work-life balance."
             ]
         },
         {
-            "headline": "Anil Kapoor shares heartfelt tribute on Dharmendra's first death anniversary",
-            "summary": "Anil Kapoor shared a heartfelt note remembering legendary actor Dharmendra on his first death anniversary, expressing his admiration and recalling their professional association. This tribute underscores the profound impact Dharmendra had on his colleagues and the wider film industry. It reflects the deep respect he commanded among his peers.",
+            "headline": "AICWA seeks PM Modi's intervention to ban Pakistani Netflix series",
+            "summary": "The All Indian Cine Workers Association (AICWA) has written to Prime Minister Modi, requesting a ban on the Pakistani Netflix series 'Jo Bachay Hain Sang Samait Lo'. The plea highlights concerns over the content and its potential impact.",
             "key_points": [
-                "Anil Kapoor penned a heartfelt note for Dharmendra.",
-                "The tribute marked Dharmendra's first death anniversary.",
-                "It reflects the lasting impact Dharmendra had on his colleagues in the industry."
+                "AICWA requested PM Modi to ban Pakistani Netflix series.",
+                "Series title: 'Jo Bachay Hain Sang Samait Lo'.",
+                "Plea highlights concerns over content and potential impact."
             ]
         },
         {
-            "headline": "Avinash Mishra confirms breakup with Eisha Singh, accepts blame and apologizes",
-            "summary": "Actor Avinash Mishra has publicly confirmed his breakup with fellow actor Eisha Singh, addressing recent speculation about their relationship. He openly accepted responsibility for the split and offered an apology. This announcement provides clarity on their relationship status within the entertainment industry.",
+            "headline": "Aamir Khan begins cricket training for 'Lalkaara'",
+            "summary": "Aamir Khan has started cricket training in preparation for his upcoming film 'Lalkaara', indicating a role that requires specific athletic skills. This dedication to method acting is characteristic of the acclaimed actor's approach to his projects.",
             "key_points": [
-                "Avinash Mishra confirmed his breakup with Eisha Singh.",
-                "He accepted blame for the split.",
-                "He issued a public apology regarding the separation."
+                "Aamir Khan began cricket training for 'Lalkaara'.",
+                "Indicates a role requiring specific athletic skills.",
+                "Showcases his dedication to method acting."
             ]
         },
         {
-            "headline": "Jackie Shroff fondly recalls moments with Dharmendra",
-            "summary": "Veteran actor Jackie Shroff shared several fond memories and cherished moments spent with fellow legendary actor Dharmendra. These recollections offer a nostalgic glimpse into their long-standing relationship and shared experiences within the Indian film industry. Shroff's anecdotes paint a picture of their camaraderie.",
+            "headline": "Mudassar Khan on why choreographing for the superstar feels different",
+            "summary": "Choreographer Mudassar Khan shares insights into his experience of choreographing for a superstar, emphasizing the unique aspects that differentiate it from other projects. He discusses the specific challenges and rewards of working with a high-profile artist.",
             "key_points": [
-                "Jackie Shroff reminisced about moments spent with Dharmendra.",
-                "He offered insights into their long-standing relationship.",
-                "The recollections provide a glimpse into Bollywood history and camaraderie."
+                "Mudassar Khan discusses choreographing for a superstar.",
+                "Highlights unique aspects and differences from other projects.",
+                "Explores challenges and rewards of working with high-profile artists."
             ]
         },
         {
-            "headline": "Jeetendra reflects on son Tusshar Kapoor's 50th birthday",
-            "summary": "Veteran actor Jeetendra shared his personal thoughts and reflections on his son Tusshar Kapoor's 50th birthday. His comments offered a glimpse into the family celebrations and personal milestones, highlighting the bond between father and son. This provides a heartwarming insight into the Kapoor family's private moments.",
+            "headline": "Anupam Kher questions Mumbai air traffic congestion after flight diverts to Surat",
+            "summary": "Actor Anupam Kher has publicly questioned Mumbai's air traffic congestion after his flight was diverted to Surat. His experience highlights broader concerns about airport capacity and efficiency in major Indian cities.",
             "key_points": [
-                "Jeetendra commented on his son Tusshar Kapoor's 50th birthday.",
-                "He shared personal reflections on this significant milestone.",
-                "The insights offer a glimpse into their family celebrations."
+                "Anupam Kher questioned Mumbai's air traffic congestion.",
+                "After his flight was diverted to Surat.",
+                "Highlights concerns about airport capacity and efficiency."
             ]
         },
         {
-            "headline": "Shah Rukh Khan and Kareena Kapoor Khan rumored to unite for second 'King' song?",
-            "summary": "Rumors are circulating that Bollywood superstars Shah Rukh Khan and Kareena Kapoor Khan might reunite for the second song from the upcoming film 'King.' This potential collaboration has generated immense excitement among fans and media, hinting at a new musical highlight in the highly anticipated movie. Their pairing is known to create on-screen magic.",
+            "headline": "Filmmaker Sooraj Bolar passes away in Bengaluru",
+            "summary": "Filmmaker Sooraj Bolar has passed away in Bengaluru, leaving behind a legacy in the film industry. His demise is a loss to the cinematic community.",
             "key_points": [
-                "SRK and Kareena Kapoor Khan are rumored to collaborate on a second 'King' song.",
-                "This potential reunion has created significant fan excitement.",
-                "The collaboration hints at a new musical highlight for the film."
-            ]
-        },
-        {
-            "headline": "Diljit Dosanjh grants lifetime free ticket to fan attending seven AURA India Tour shows",
-            "summary": "Popular singer Diljit Dosanjh has rewarded a dedicated fan with a lifetime free ticket after the individual attended an impressive seven shows of his AURA India Tour. This heartwarming gesture highlights the singer's deep appreciation for fan loyalty and commitment. It serves as an inspiration for other artists to connect with their audience.",
-            "key_points": [
-                "Diljit Dosanjh gave a lifetime free ticket to a dedicated fan.",
-                "The fan had attended seven shows of his AURA India Tour.",
-                "The gesture highlights the singer's appreciation for fan loyalty."
-            ]
-        },
-        {
-            "headline": "'Ramayana' pulled from 800 US theaters due to box office decline",
-            "summary": "The film 'Ramayana' has been removed from 800 theaters across the United States following a significant decline in its box office performance. This decision reflects the commercial challenges faced by the film in the international market, leading to a considerably reduced theatrical run. The movie struggled to maintain audience interest in the US.",
-            "key_points": [
-                "'Ramayana' was removed from 800 US theaters.",
-                "The decision was driven by declining box office performance.",
-                "Highlights commercial challenges faced by the film in its international release."
-            ]
-        },
-        {
-            "headline": "Marvel returns to origins with Steve Rogers leading the way",
-            "summary": "Marvel Comics is reportedly making a significant shift by returning to its narrative origins, with iconic hero Steve Rogers, also known as Captain America, leading this creative direction. This move suggests a renewed focus on foundational storytelling and core character arcs, potentially resetting or revisiting key elements of the vast Marvel universe. Fans anticipate a fresh yet familiar narrative.",
-            "key_points": [
-                "Marvel is reportedly returning to its narrative origins.",
-                "Steve Rogers (Captain America) is central to this creative shift.",
-                "The move suggests a focus on foundational storytelling in the Marvel universe."
+                "Filmmaker Sooraj Bolar passed away.",
+                "Demise occurred in Bengaluru.",
+                "A loss to the cinematic community."
             ]
         }
     ],
     "Sports": [
         {
-            "headline": "TOISA 2026: Five Indian women cricketers shortlisted for top honors",
-            "summary": "Five prominent Indian women cricketers have been officially shortlisted for the prestigious TOISA 2026 awards, following a season marked by their impressive records and multiple titles. This recognition highlights their outstanding achievements and growing prominence in the sport, showcasing the talent within Indian women's cricket. Their performances have garnered significant attention and acclaim.",
+            "headline": "ISPL Schedule: Chennai Singams to face Tiigers of Kolkata in Season 4 opener",
+            "summary": "The ISPL Season 4 opener in Goa will feature defending champions Chennai Singams taking on the Tiigers of Kolkata. This highly anticipated match kicks off the new season with an exciting clash between strong contenders.",
             "key_points": [
-                "Five Indian women cricketers have been shortlisted for TOISA 2026 awards.",
-                "Their season was marked by impressive records and titles.",
-                "The recognition highlights their outstanding achievements and growing prominence in the sport."
+                "ISPL Season 4 opener in Goa.",
+                "Defending champions Chennai Singams to face Tiigers of Kolkata.",
+                "Kicks off the season with an exciting clash."
             ]
         },
         {
-            "headline": "Fender’s 1920 35-minute century record remains unbroken for 106 years",
-            "summary": "The remarkable record of Fender's 35-minute century, achieved in 1920, continues to stand unbroken after an astonishing 106 years in cricket history. This article delves into the extraordinary nature of this achievement and explores the reasons why it has remained unparalleled for over a century. It's a testament to a bygone era of cricket.",
+            "headline": "Harbhajan Singh urges boards to curb player clashes, calls for patience with Team India",
+            "summary": "Veteran cricketer Harbhajan Singh has voiced concerns over escalating player confrontations in recent India-Pakistan matches, urging cricket boards to curb such unsportsmanlike behavior. He also called for patience and support for Team India.",
             "key_points": [
-                "Fender's 35-minute century from 1920 remains unbroken.",
-                "The record has stood for an impressive 106 years.",
-                "Highlights the extraordinary and unparalleled nature of the achievement."
+                "Harbhajan Singh concerned about escalating player clashes in India-Pakistan matches.",
+                "Urges boards to curb unsportsmanlike conduct.",
+                "Calls for patience and support for Team India."
             ]
         },
         {
-            "headline": "Sarfaraz Khan's back-to-back centuries send strong message to selectors",
-            "summary": "Sarfaraz Khan has delivered exceptional performances, hitting 'back-to-back tons' in recent matches, sending a powerful message to national selectors. His consistent high scoring firmly places him in contention for higher honors and unequivocally demonstrates his current formidable form. His relentless scoring is hard for selectors to ignore.",
+            "headline": "Diamond League Final: Neeraj Chopra's event preview, time, and live telecast",
+            "summary": "This article provides a comprehensive preview of Neeraj Chopra's event at the Diamond League Final, including event timings and live telecast details for viewers in India. Fans can anticipate his performance in this prestigious athletic competition.",
+            "key_points": [
+                "Preview of Neeraj Chopra's event at Diamond League Final.",
+                "Includes event timing and live telecast details for India.",
+                "Fans anticipate his performance in the prestigious competition."
+            ]
+        },
+        {
+            "headline": "FIDE WC in India: PM Modi says 'Chess gaining popularity among youth'",
+            "summary": "Prime Minister Narendra Modi, speaking at the FIDE World Chess Championship in India, noted the increasing popularity of chess among Indian youth. His remarks highlight a growing engagement with the strategic game across the country.",
+            "key_points": [
+                "PM Modi spoke at FIDE World Chess Championship in India.",
+                "Highlighted increasing popularity of chess among Indian youth.",
+                "Remarks signify growing engagement with the game."
+            ]
+        },
+        {
+            "headline": "Gully To Glory: Ramandeep Singh's journey from Chandigarh to Team India via KKR",
+            "summary": "Ramandeep Singh's inspiring journey from Chandigarh's local grounds, through his stint with KKR, to finally joining Team India is highlighted. His story exemplifies dedication and perseverance in cricket, making him a role model for aspiring players.",
+            "key_points": [
+                "Ramandeep Singh's journey from Chandigarh to Team India.",
+                "Achieved success via KKR.",
+                "Exemplifies dedication and perseverance in cricket."
+            ]
+        },
+        {
+            "headline": "Sarfaraz on fire with back-to-back tons, sends message to selectors",
+            "summary": "Sarfaraz Khan has delivered stellar performances, scoring back-to-back centuries, which sends a powerful message to national selectors. His consistent form strongly advocates for his inclusion in higher-level cricket.",
             "key_points": [
                 "Sarfaraz Khan scored back-to-back centuries.",
-                "His performances send a strong message to national selectors.",
-                "These scores position him firmly for higher honors in cricket."
+                "Sends a strong message to selectors.",
+                "Consistent form advocates for higher-level inclusion."
             ]
         },
         {
-            "headline": "Shreyas Iyer tipped to lead India to World Cup victory",
-            "summary": "A 'stunning prediction' has emerged, suggesting that Shreyas Iyer possesses the leadership qualities and talent to captain India to a World Cup win. This bold claim highlights his potential on-field influence and strategic acumen, sparking considerable debate among cricket enthusiasts about his future role in the national team. Such predictions often fuel passionate discussions.",
+            "headline": "Jos Buttler: 'I owe Jayawardene for letting me open in T20'",
+            "summary": "In an exclusive interview, Jos Buttler credits Mahela Jayawardene for his success as an opener in T20 cricket, acknowledging the pivotal role Jayawardene played in his career. This revelation sheds light on the influence of coaching and mentorship in a player's development.",
             "key_points": [
-                "A prediction claims Shreyas Iyer can lead India to a World Cup victory.",
-                "The prediction highlights his leadership qualities and performance.",
-                "It sparks debate among cricket enthusiasts about his future role."
-            ]
-        },
-        {
-            "headline": "Sachin Tendulkar reveals 'two reasons' for Dhoni's promotion over Yuvraj",
-            "summary": "Cricket legend Sachin Tendulkar has broken his silence, revealing the 'two reasons' behind MS Dhoni's promotion over Yuvraj Singh in a crucial match. This disclosure sheds new light on a significant strategic decision in Indian cricket history, offering rare insights directly from a legendary player. His explanation settles a long-standing question among fans.",
-            "key_points": [
-                "Sachin Tendulkar explained Dhoni's promotion over Yuvraj Singh.",
-                "He revealed 'two reasons' for the strategic decision.",
-                "The disclosure offers insights into Indian cricket history from a legendary player."
-            ]
-        },
-        {
-            "headline": "Hanuma Vihari moves to Tripura after departing Andhra Pradesh cricket team",
-            "summary": "Indian cricketer Hanuma Vihari has officially joined the Tripura cricket team, having previously departed his former state team, Andhra Pradesh. This transfer marks a significant change in his domestic career, potentially impacting the team dynamics of both states. Such moves are common in domestic cricket to seek new opportunities.",
-            "key_points": [
-                "Hanuma Vihari joined the Tripura cricket team.",
-                "He moved after leaving Andhra Pradesh.",
-                "This is a significant transfer in domestic Indian cricket."
-            ]
-        },
-        {
-            "headline": "PM Modi highlights chess's rising popularity among Indian youth during FIDE WC",
-            "summary": "During the FIDE World Championship held in India, Prime Minister Modi remarked that 'Chess is gaining popularity among our youth.' His statement underscores the increasing interest in the game across the country and signals potential government support for its further development. The Prime Minister's endorsement is a boost for the sport.",
-            "key_points": [
-                "PM Modi noted chess's increasing popularity among Indian youth.",
-                "The statement was made during the FIDE World Championship in India.",
-                "It highlights growing interest and potential government support for chess."
-            ]
-        },
-        {
-            "headline": "Rafael Nadal joins Real Madrid board of directors with overwhelming support",
-            "summary": "Tennis legend Rafael Nadal has officially joined Real Madrid's esteemed board of directors, securing an overwhelming 99.5% support from the club's voting members. This appointment marks a significant new chapter for Nadal, combining his lifelong passion for sports with a leadership role in a prominent football club. His involvement brings global recognition to the board.",
-            "key_points": [
-                "Rafael Nadal joined Real Madrid's board of directors.",
-                "He received 99.5% support from club members.",
-                "This marks a new leadership role for the tennis legend in football."
-            ]
-        },
-        {
-            "headline": "FIFA confirms UK as host for 2035 Women's World Cup",
-            "summary": "FIFA has officially confirmed that the United Kingdom will host the Women's World Cup in 2035. This momentous decision marks a significant milestone for women's football in the UK, promising a major international sporting event that will considerably boost the sport's profile and participation. Preparations for the grand event are expected to begin soon.",
-            "key_points": [
-                "FIFA confirmed the UK will host the 2035 Women's World Cup.",
-                "This is a significant milestone for women's football in the UK.",
-                "The event is expected to boost the sport's profile and participation."
-            ]
-        },
-        {
-            "headline": "Ex-coach hits back at Khawaja over 'horrendous' relationship amid Sandpapergate",
-            "summary": "Former coach Anthony Stuart has responded forcefully to criticisms made by Usman Khawaja in his autobiography, describing their professional relationship as 'horrendous.' Stuart addressed several incidents from Khawaja's time with New South Wales and commented on his complaints during training sessions. This adds a new layer to the ongoing Sandpapergate controversy and its aftermath.",
-            "key_points": [
-                "Ex-coach Anthony Stuart responded to Usman Khawaja's criticisms in his autobiography.",
-                "He described their relationship as 'horrendous' and addressed incidents from Khawaja's time with New South Wales.",
-                "The response adds a new dimension to the Sandpapergate controversy."
+                "Jos Buttler credits Mahela Jayawardene for T20 opening success.",
+                "Acknowledges Jayawardene's pivotal role in his career.",
+                "Highlights influence of coaching and mentorship."
             ]
         }
     ],
     "Science": [
         {
-            "headline": "15,000-year-old seal-tooth pendant reveals ancient human connections in Britain",
-            "summary": "A newly discovered 15,000-year-old seal-tooth pendant found in Britain provides rare and valuable evidence of ancient human connections and cultural practices. This remarkable artifact offers crucial insights into the lives and interactions of early inhabitants of the region. It sheds light on prehistoric art and social networks.",
+            "headline": "Florida scientists move 30 threatened corals ashore to save them from heatwaves",
+            "summary": "Scientists in Florida have taken urgent action to protect 30 threatened corals by moving them ashore, aiming to save them from devastating marine heatwaves. This intervention highlights the critical impact of climate change on delicate marine ecosystems and the proactive efforts to preserve biodiversity.",
             "key_points": [
-                "A 15,000-year-old seal-tooth pendant was discovered in Britain.",
-                "It reveals ancient human connections and cultural practices.",
-                "The artifact offers insights into early inhabitants of the region."
+                "Florida scientists moved 30 threatened corals ashore.",
+                "Action taken to save them from marine heatwaves.",
+                "Highlights climate change impact and biodiversity preservation efforts."
             ]
         },
         {
-            "headline": "Oxygen production discovered in the dark Pacific seabed",
-            "summary": "Scientists have made a surprising discovery of oxygen production occurring in the deep, dark Pacific seabed, challenging previous assumptions about life in extreme environments. This groundbreaking finding could have significant implications for understanding global biogeochemical cycles and the potential existence of unknown life forms. It pushes the boundaries of marine biology.",
+            "headline": "Scientists discover quasar formed 630 million years after Big Bang",
+            "summary": "Scientists have announced the discovery of a quasar that formed just 630 million years after the Big Bang, setting a new record for early universe observations. This finding offers unprecedented insights into the rapid growth of supermassive black holes in cosmic history.",
             "key_points": [
-                "Oxygen production was discovered in the deep, dark Pacific seabed.",
-                "This challenges existing assumptions about life in extreme environments.",
-                "The finding has significant implications for biogeochemical cycles and potential unknown life forms."
+                "Scientists discovered a quasar formed 630 million years after Big Bang.",
+                "Sets a new record for early universe observations.",
+                "Offers insights into rapid growth of supermassive black holes."
             ]
         },
         {
-            "headline": "Florida scientists use GPS-collared opossums to locate hidden pythons",
-            "summary": "Scientists in Florida are employing an innovative and unconventional method by using GPS-collared opossums to track down invasive pythons hidden in dense wilderness areas. This unique approach aims to better understand and control the python population, which poses a significant threat to local ecosystems. The 'Judas opossum' strategy is proving effective.",
+            "headline": "COP31 deadlock: Why countries failed to agree on fossil fuels, climate finance",
+            "summary": "COP31 negotiations reached a deadlock, as participating countries failed to achieve consensus on critical issues like fossil fuel reduction and climate finance. This inability to agree highlights the persistent challenges in global climate policy and international cooperation.",
             "key_points": [
-                "Florida scientists are using GPS-collared opossums.",
-                "This method aims to track hidden invasive pythons.",
-                "The approach helps in understanding and controlling the python population, which threatens local ecosystems."
+                "COP31 negotiations ended in a deadlock.",
+                "Countries failed to agree on fossil fuels and climate finance.",
+                "Highlights persistent challenges in global climate policy."
             ]
         },
         {
-            "headline": "Danish skeletons appear 1,000 years older due to fish-rich diets",
-            "summary": "Danish skeletons have been found to appear approximately 1,000 years older than their actual age, a phenomenon attributed to high consumption of fish-rich diets. This effect, known as the marine reservoir effect, impacts radiocarbon dating results and necessitates careful adjustment for accurate age determination in archaeological studies. It highlights dietary influences on dating methods.",
+            "headline": "Yorkshire woman grows 4,200 trees inspired by grandchildren's climate protests",
+            "summary": "A Yorkshire woman, inspired by her grandchildren's climate protests, has undertaken the remarkable initiative of growing 4,200 trees. Her efforts demonstrate a personal commitment to environmental conservation and a response to the urgent call for climate action.",
             "key_points": [
-                "Danish skeletons appear 1,000 years older than their actual age.",
-                "This is attributed to high consumption of fish-rich diets.",
-                "The phenomenon is due to the marine reservoir effect on radiocarbon dating."
+                "Yorkshire woman grew 4,200 trees.",
+                "Inspired by grandchildren's climate protests.",
+                "Demonstrates commitment to environmental conservation."
             ]
         },
         {
-            "headline": "Southern African pythons face deadly threats from human infrastructure",
-            "summary": "Pythons in Southern Africa are facing severe and deadly threats to their survival from rapidly expanding human-made infrastructure, including fences, roads, and fires. These factors contribute significantly to habitat loss and direct mortality, underscoring the profound impact of human expansion on wildlife populations. Conservation efforts are crucial to mitigate these risks.",
+            "headline": "International Space Forum in Rome gathers 45 countries to shape future space rules",
+            "summary": "An International Space Forum in Rome has brought together representatives from 45 countries to collaboratively shape future rules and regulations for space activities. This multilateral effort aims to ensure sustainable and peaceful use of outer space amidst increasing commercialization and geopolitical interest.",
             "key_points": [
-                "Southern African pythons are endangered by human infrastructure.",
-                "Fences, roads, and fires pose deadly threats to their survival.",
-                "Highlights the significant impact of human expansion on wildlife and habitat loss."
+                "International Space Forum in Rome gathered 45 countries.",
+                "Aims to shape future rules for space activities.",
+                "Ensures sustainable and peaceful use of outer space."
             ]
         }
     ],
     "Health": [
         {
-            "headline": "Delhi-NCR's toxic air linked to increased cancer risk after prolonged exposure",
-            "summary": "The persistently toxic air quality in Delhi-NCR, commonly associated with respiratory irritation, may also significantly increase the risk of cancer with years of prolonged exposure. This alarming finding highlights the severe and long-term health consequences of air pollution in the region. Public health officials are urging for stricter environmental controls.",
+            "headline": "ICMR: Over 50 per cent of women of reproductive age anaemic",
+            "summary": "The ICMR (Indian Council of Medical Research) reports that over 50% of women of reproductive age in India are anemic, indicating a significant public health challenge. This widespread deficiency has serious implications for maternal and child health, as well as overall productivity.",
             "key_points": [
-                "Delhi-NCR's toxic air is linked to an increased risk of cancer.",
-                "This risk manifests after years of prolonged exposure.",
-                "Highlights the severe long-term health consequences of air pollution in the region."
+                "ICMR reports over 50% of reproductive-age women are anemic.",
+                "Significant public health challenge in India.",
+                "Has serious implications for maternal and child health."
             ]
         },
         {
-            "headline": "Contaminated cooking oil causes Vitamin D toxicity in three family members",
-            "summary": "Three members of a family suffered from severe vitamin D toxicity after inadvertently consuming contaminated cooking oil. This unusual and concerning case highlights the critical dangers of food adulteration and the paramount importance of ensuring the quality and safety of dietary products. Authorities are investigating the source of contamination.",
+            "headline": "'Two-thirds of adolescents deficient in Vitamin B12'",
+            "summary": "A concerning report indicates that two-thirds of adolescents are deficient in Vitamin B12, pointing to a widespread nutritional issue among young people. This deficiency can impact neurological function and overall growth, underscoring the need for dietary interventions.",
             "key_points": [
-                "Three family members developed Vitamin D toxicity.",
-                "The toxicity was caused by consumption of contaminated cooking oil.",
-                "Highlights the dangers of food adulteration and the importance of product safety."
+                "Two-thirds of adolescents are deficient in Vitamin B12.",
+                "Highlights a widespread nutritional issue.",
+                "Can impact neurological function and growth, requires dietary intervention."
             ]
         },
         {
-            "headline": "Premature baby born at 24 weeks, 540 grams, spends 4 months in NICU",
-            "summary": "A baby born extremely prematurely at just 24 weeks gestation and weighing only 540 grams successfully spent four months in the Neonatal Intensive Care Unit (NICU). This case highlights both the immense challenges faced by highly premature infants and the remarkable advancements in modern medical science. The journey to recovery was long and arduous.",
+            "headline": "Delhi-NCR’s toxic air could raise cancer risk",
+            "summary": "The toxic air quality in Delhi-NCR may contribute to more than just lung irritation, with years of exposure potentially increasing the risk of cancer. This highlights a severe public health concern, urging immediate action on air pollution.",
             "key_points": [
-                "A baby was born extremely prematurely at 24 weeks, weighing 540 grams.",
-                "The infant spent four months in the Neonatal Intensive Care Unit (NICU).",
-                "This highlights challenges and advancements in saving highly premature infants."
+                "Delhi-NCR's toxic air may increase cancer risk.",
+                "Years of exposure could lead to serious health issues.",
+                "Highlights severe public health concern and need for action."
             ]
         },
         {
-            "headline": "Study finds heart attack and stroke risks detectable years in advance",
-            "summary": "A new study indicates that crucial signs of heart attack and stroke risk can be detected several years before the actual cardiovascular event occurs. This groundbreaking research emphasizes the profound importance of early detection and proactive preventative healthcare measures. It could revolutionize the approach to long-term cardiovascular health management.",
+            "headline": "Family opens children's museum in hospital after son's brain cancer death",
+            "summary": "In a touching tribute to their son who died of brain cancer, a family opened a 15,000-square-foot children's museum within a hospital. This interactive space aims to bring joy and normalcy to young patients undergoing treatment, honoring their son's memory.",
             "key_points": [
-                "A new study shows heart attack and stroke signs can appear years earlier.",
-                "It emphasizes the importance of early detection.",
-                "Highlights the role of preventative healthcare for cardiovascular health."
+                "Family opened a children's museum in a hospital.",
+                "In honor of their son who died of brain cancer.",
+                "Aims to bring joy and normalcy to young patients."
             ]
         },
         {
-            "headline": "Syphilis cases surge in Hungary, raising public health concerns",
-            "summary": "Hungary is currently experiencing a significant surge in syphilis cases, prompting serious alarms among public health officials. This increase points to potential underlying issues in public health awareness, prevention strategies, or access to adequate healthcare services, necessitating urgent intervention. The sudden rise demands a comprehensive public health response.",
+            "headline": "Major trial to determine if AI can detect breast cancer faster",
+            "summary": "A major new trial is underway to investigate whether artificial intelligence can significantly speed up the detection of breast cancer. This research holds potential for revolutionizing diagnostic processes and improving patient outcomes through earlier intervention.",
             "key_points": [
-                "Syphilis cases are surging significantly in Hungary.",
-                "This raises alarms among public health officials.",
-                "Indicates potential issues in public health awareness or prevention strategies."
-            ]
-        },
-        {
-            "headline": "Experts warn 'problematic internet use' is an escalating health concern",
-            "summary": "Medical experts are increasingly cautioning that 'problematic internet use' is emerging as a significant and escalating health concern globally. This issue encompasses various negative impacts on both mental and physical well-being, urging greater public awareness and the development of intervention strategies for digital overuse. It's a growing challenge in the digital age.",
-            "key_points": [
-                "Experts warn 'problematic internet use' is a growing health concern.",
-                "It impacts both mental and physical well-being.",
-                "Requires greater awareness and intervention strategies for digital overuse."
-            ]
-        },
-        {
-            "headline": "Major trial to investigate AI's role in faster breast cancer detection",
-            "summary": "A major new clinical trial is set to investigate whether artificial intelligence can significantly facilitate faster detection of breast cancer. This research aims to assess AI's potential to improve diagnostic efficiency and ultimately enhance outcomes in oncology. The trial could revolutionize early screening methods and improve patient prognosis.",
-            "key_points": [
-                "A new trial investigates AI for faster breast cancer detection.",
-                "It aims to improve diagnostic efficiency in oncology.",
-                "The research could revolutionize early screening methods."
-            ]
-        },
-        {
-            "headline": "New study links chronic loneliness to increased dementia risks",
-            "summary": "A new study has established a concerning link between chronic loneliness and a higher risk of developing dementia in later life. This research underscores the profound impact of social isolation on cognitive health, emphasizing the critical importance of social connections for overall well-being. The findings highlight the need for addressing loneliness as a public health issue.",
-            "key_points": [
-                "A new study links chronic loneliness to a higher risk of dementia.",
-                "It underscores the profound impact of social isolation on cognitive health.",
-                "Emphasizes the importance of social connections for overall well-being."
+                "Major trial investigates AI for faster breast cancer detection.",
+                "Holds potential for revolutionizing diagnostic processes.",
+                "Aims to improve patient outcomes through earlier intervention."
             ]
         }
     ]
