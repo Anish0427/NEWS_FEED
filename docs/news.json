@@ -1,420 +1,1257 @@
 {
     "World": [
         {
-            "headline": "Italy bans burqas, niqabs in schools; caps foreign students at 30% in classrooms",
-            "summary": "Italy has implemented a new law prohibiting burqas and niqabs in schools, citing cultural integration concerns. The legislation also introduces a cap, limiting foreign students to 30% of total enrollment in any classroom. This move aims to promote national identity and address integration challenges within the education system.",
+            "headline": "Rodrigo Duterte faces ICC trial over thousands of killings in Philippines drug war",
+            "summary": "Former Philippines President Rodrigo Duterte is facing an International Criminal Court trial over thousands of killings during his \"war on drugs.\" The ICC aims to investigate allegations of crimes against humanity committed under his administration.",
             "key_points": [
-                "Italy bans burqas and niqabs in schools.",
-                "Foreign student enrollment capped at 30% per classroom.",
-                "Aims to promote cultural integration and national identity."
+                "Rodrigo Duterte faces ICC trial.",
+                "Charges relate to thousands of killings in Philippines drug war.",
+                "ICC investigating alleged crimes against humanity."
             ]
         },
         {
-            "headline": "Afghan women reduced to 'Bibi', 'Goat' as Taliban reportedly bans their names from official documents",
-            "summary": "The Taliban in Afghanistan is reportedly enforcing a ban on women's names appearing on official documents, replacing them with derogatory terms like \"Bibi\" or \"Goat.\" This directive further diminishes women's identity and rights, following previous restrictions on education, employment, and public life. International human rights organizations have condemned the move as a severe blow to gender equality.",
+            "headline": "Canada ban on religious symbols for some public workers stays",
+            "summary": "The Canadian Supreme Court has upheld Quebec's Bill 21, which bans public sector workers from wearing religious symbols. Sikh and Muslim organizations have expressed disappointment, vowing to continue fighting the discriminatory law.",
             "key_points": [
-                "Taliban bans women's names from official documents.",
-                "Names replaced with terms like \"Bibi\" or \"Goat.\"",
-                "Further erodes women's identity and rights in Afghanistan."
+                "Canadian Supreme Court upholds Quebec's Bill 21.",
+                "Bill bans religious symbols for public sector workers.",
+                "Sikh and Muslim groups vow to fight the law."
             ]
         },
         {
-            "headline": "Around six drones swarmed US airbase in Britain, none recovered: Report",
-            "summary": "A significant security incident occurred at RAF Lakenheath, a US military airbase in Britain, where multiple unidentified drones reportedly swarmed the installation. US personnel were instructed to shelter in place, and counter-drone technology was deployed to repel the unmanned aircraft. Although none of the drones were recovered, Iranian involvement is suspected, raising concerns about military installation security.",
+            "headline": "Pannun murder plot: Is Nikhil Gupta’s sentencing the end of the story?",
+            "summary": "The sentencing of Nikhil Gupta in the Pannun murder plot case raises questions about whether this marks the end of the broader narrative. The case, which has significant international implications, continues to draw attention.",
             "key_points": [
-                "Unidentified drones swarmed RAF Lakenheath, a US airbase in Britain.",
-                "US personnel sheltered in place; drones repelled by counter-drone tech.",
-                "Iranian involvement suspected, raising security concerns."
+                "Nikhil Gupta's sentencing in Pannun murder plot.",
+                "Questions whether this is the end of the story.",
+                "Case has significant international implications."
             ]
         },
         {
-            "headline": "C$470 million payout for Nova Scotia workers after court strikes down wage restriction law",
-            "summary": "Public sector workers in Nova Scotia, Canada, are set to receive a C$470 million compensation package after a court ruled a 2015 law restricting wage increases unconstitutional. Approximately 81,000 workers could receive up to C$5,000 each in wage-related damages. Payments are mandated to be completed by December 31, 2027, marking a significant victory for labor rights.",
+            "headline": "New Hampshire couple fined $18,425 after goats and sheep wreck neighbour’s garden",
+            "summary": "A New Hampshire couple has been fined $18,425 after their goats and sheep repeatedly escaped and caused extensive damage to their neighbor's garden. The animals reportedly destroyed trees and other vegetation over time.",
             "key_points": [
-                "Nova Scotia public workers to receive C$470 million in compensation.",
-                "Court ruled a 2015 wage restriction law unconstitutional.",
-                "Around 81,000 workers eligible for payments by late 2027."
+                "New Hampshire couple fined $18,425.",
+                "Goats and sheep destroyed neighbor's garden.",
+                "Repeated escapes led to the fine."
             ]
         },
         {
-            "headline": "US military fires at a ship that violated blockade of Iranian ports",
-            "summary": "The US military engaged a ship that breached its \"strict\" naval blockade of Iranian ports, enforcing sanctions against the country. This incident highlights heightened tensions in the region and the US's commitment to maintaining its maritime containment strategy. Further details on the vessel and any casualties were not immediately available.",
+            "headline": "US court blocks Australian company's mine project over Mojave habitat concerns",
+            "summary": "A US federal court has blocked an Australian company's mining project within California's Mojave National Preserve. The court rejected the US government's attempt to lift restrictions, citing concerns over habitat destruction and threats to wildlife and air quality.",
             "key_points": [
-                "US military fired on a ship violating Iran port blockade.",
-                "Enforces sanctions and maritime containment.",
+                "US court blocks Australian mining project.",
+                "Concerns over Mojave habitat destruction.",
+                "Threats to wildlife and air quality cited."
+            ]
+        },
+        {
+            "headline": "Nuclear referendum: Taiwan voters back policy shift; plants won’t restart immediately",
+            "summary": "Taiwan voters have supported a policy shift in a nuclear referendum, indicating a backing for the potential restart of nuclear power plants. However, the plants will not resume operations immediately, as further steps and assessments are required.",
+            "key_points": [
+                "Taiwan voters support nuclear policy shift.",
+                "Referendum backs potential restart of nuclear plants.",
+                "Restart will not be immediate."
+            ]
+        },
+        {
+            "headline": "Ukraine restricts media coverage of Russian strikes on critical infra ahead of winter",
+            "summary": "Ukraine has implemented restrictions on media coverage of Russian strikes targeting critical infrastructure, especially ahead of the winter season. This measure is likely aimed at controlling information and preventing panic or aiding enemy intelligence.",
+            "key_points": [
+                "Ukraine restricts media coverage of Russian strikes.",
+                "Focus on critical infrastructure ahead of winter.",
+                "Aimed at information control and preventing aid to enemy."
+            ]
+        },
+        {
+            "headline": "Indian-origin man faces murder charge after Uber driver’s death in Minnesota",
+            "summary": "An Indian-origin man is facing a murder charge following the death of an Uber driver in Minnesota. The incident involves the death of a Somali-American Uber driver, leading to a legal case in the US.",
+            "key_points": [
+                "Indian-origin man faces murder charge.",
+                "Case involves death of an Uber driver in Minnesota.",
+                "Victim was Somali-American."
+            ]
+        },
+        {
+            "headline": "US Buckles Under Iran Pressure? 'Desperate' American Military Attacks Civilian Boat Near Sirik",
+            "summary": "Reports suggest the US military attacked a civilian boat near Sirik, Iran, raising questions about potential pressure from Iran. This incident adds to heightened tensions in the region.",
+            "key_points": [
+                "US military allegedly attacked civilian boat near Sirik.",
+                "Raises questions about US response to Iran pressure.",
                 "Highlights heightened regional tensions."
             ]
         },
         {
-            "headline": "DMK formally backs Centre's delimitation Bill, Stalin calls it 'major victory' for Tamil Nadu",
-            "summary": "The DMK party has formally extended its support to the Centre's delimitation Bill, with Chief Minister M.K. Stalin hailing it as a \"major victory\" for Tamil Nadu. This endorsement signals a potential shift in the state's political landscape regarding the redrawing of electoral boundaries. The move is expected to have significant implications for regional representation and power dynamics.",
+            "headline": "Iran's Starlink Bombshell; IRGC Used Musk's Satellites To Attack US Forces & Bases In Mideast",
+            "summary": "A report alleges that Iran's IRGC utilized Elon Musk's Starlink satellites to coordinate attacks against US forces and bases in the Middle East. If confirmed, this would mark a significant and concerning development in regional conflicts.",
             "key_points": [
-                "DMK formally supports Centre's delimitation Bill.",
-                "CM Stalin calls it a \"major victory\" for Tamil Nadu.",
-                "Significant implications for electoral boundaries and state politics."
+                "IRGC allegedly used Starlink satellites.",
+                "Used for attacks on US forces in Mideast.",
+                "Significant development if confirmed."
             ]
         },
         {
-            "headline": "Parliament Special Session Live Updates: INDIA bloc floor leaders meet at Kharge's residence ahead of Parliament session",
-            "summary": "Ahead of a special Parliament session, floor leaders of the INDIA bloc convened at Mallikarjun Kharge's residence to strategize. The session is expected to focus on a constitutional amendment linking women's reservation to delimitation, potentially increasing Lok Sabha seats to 850 and reserving 33% for women by 2029. This could trigger opposition challenges, especially after their prior defeat of similar legislation.",
+            "headline": "US Aircraft Sends SOS Over Qatar; KC-46A Tanker Squawks 7700 Emergency Amid Explosions Near Qeshm",
+            "summary": "A US KC-46A tanker aircraft issued a 7700 emergency squawk (SOS) over Qatar amidst reports of explosions near Qeshm Island. The incident signals a critical situation in the airspace during rising regional tensions.",
             "key_points": [
-                "INDIA bloc leaders met to strategize for Parliament session.",
-                "Focus on women's reservation linked to delimitation (33% seats, 850 Lok Sabha total).",
-                "Legislation aims for 2029 implementation, anticipating opposition."
+                "US KC-46A tanker issued SOS over Qatar.",
+                "Emergency squawk amid explosions near Qeshm.",
+                "Signals critical situation in regional airspace."
             ]
         },
         {
-            "headline": "Police Probe Alleged Noida Fraud: Delhi Police rescued 164; probe recruitment",
-            "summary": "Delhi Police busted a major cyber fraud syndicate operating from Noida, rescuing 164 foreign nationals who were allegedly exploited in fraudulent activities. The syndicate, led by a Malaysian national, recruited and trained individuals abroad before bringing them to India. Authorities seized numerous electronic devices and passports during the operation, with investigations ongoing into the forced labor allegations.",
+            "headline": "First Visuals Of Iran Attacking 'US Warplanes'? IRGC Missiles & Loud Blasts Rock Qeshm Island",
+            "summary": "Initial visuals show alleged Iranian attacks on 'US warplanes,' with IRGC missiles and loud blasts rocking Qeshm Island. These reports, if confirmed, indicate a direct escalation of military action in the region.",
             "key_points": [
-                "Delhi Police busted a cyber fraud syndicate in Noida, rescuing 164 foreign nationals.",
-                "Malaysian national led the operation, recruiting and training individuals abroad.",
-                "Electronic devices and passports seized; probe into forced labor continues."
+                "Visuals show alleged Iranian attacks on US warplanes.",
+                "IRGC missiles and blasts rocked Qeshm Island.",
+                "Indicates direct military escalation."
             ]
         },
         {
-            "headline": "BrahMos-armed Vindhyagiri joins India's Naval Fleet",
-            "summary": "The advanced stealth frigate Vindhyagiri, armed with BrahMos missiles, has officially joined India's naval fleet, significantly enhancing the country's maritime defense capabilities. This induction marks a major milestone in India's indigenous shipbuilding program and strategic naval modernization efforts. The vessel boosts India's power projection and deterrence in the Indian Ocean region.",
+            "headline": "US Navy Stuck In Iranian Trap; Oil Tanker Hit Mine, Two Ships Flee 'Trump-Designated' Hormuz Route",
+            "summary": "The US Navy is reportedly caught in an \"Iranian trap\" after an oil tanker hit a mine, forcing two ships to flee the 'Trump-designated' Hormuz Route. This incident underscores the precarious maritime security in the Strait of Hormuz.",
             "key_points": [
-                "Stealth frigate Vindhyagiri, armed with BrahMos missiles, joins Indian Navy.",
-                "Enhances India's maritime defense capabilities.",
-                "Major milestone in indigenous shipbuilding and naval modernization."
+                "US Navy reportedly in \"Iranian trap.\"",
+                "Oil tanker hit a mine near Hormuz Route.",
+                "Two ships fled the area."
             ]
         },
         {
-            "headline": "US Targets 'Make in India' With Proposed 25% Tariffs: Expert",
-            "summary": "A trade expert warns that the US is potentially targeting India's \"Make in India\" initiative with proposed tariffs of up to 25%. This move could impact various Indian industries, making their exports to the US more expensive and affecting global supply chains. The development signals potential trade friction between the two nations, impacting India's manufacturing ambitions.",
+            "headline": "Fico's Rebellion Rocks Brussels! Slovakia Ditches EU's €45 Billion Ukraine Loan",
+            "summary": "Slovakia, under Prime Minister Fico, has reportedly ditched the EU's €45 billion loan package for Ukraine, causing significant ripples in Brussels. This \"rebellion\" signals growing internal divisions within the EU regarding support for Ukraine.",
             "key_points": [
-                "US proposed 25% tariffs could target India's \"Make in India\" initiative.",
-                "Potential impact on Indian industries and exports to the US.",
-                "Signals possible trade friction between the two nations."
+                "Slovakia ditches EU's €45 billion Ukraine loan.",
+                "Prime Minister Fico's decision rocks Brussels.",
+                "Highlights EU internal divisions over Ukraine support."
+            ]
+        },
+        {
+            "headline": "Iran Issues Blunt Warning To Iraq Over Trump Ties As Baghdad Tightens Border Security",
+            "summary": "Iran has issued a blunt warning to Iraq regarding its ties with former President Trump, prompting Baghdad to tighten border security. This move signals escalating tensions and potential regional realignments.",
+            "key_points": [
+                "Iran warned Iraq over Trump ties.",
+                "Baghdad tightens border security in response.",
+                "Signals escalating regional tensions."
+            ]
+        },
+        {
+            "headline": "Iran's Ground Forces On High Alert? Tehran Moves Large Weapons Stockpiles To Its Borders",
+            "summary": "Tehran is reportedly moving large weapons stockpiles to its borders, suggesting its ground forces are on high alert. This development indicates a potential for increased military activity or readiness for conflict in the region.",
+            "key_points": [
+                "Tehran moves large weapons stockpiles to borders.",
+                "Suggests ground forces on high alert.",
+                "Indicates potential for increased military activity."
+            ]
+        },
+        {
+            "headline": "North Carolina woman says landlord’s AI chatbot promised her more time to pay nearly $4,000 in overdue rent; days later, she received an eviction notice",
+            "summary": "A North Carolina woman claims her landlord's AI chatbot promised her an extension on nearly $4,000 in overdue rent, only for her to receive an eviction notice days later. This incident highlights the challenges and potential pitfalls of relying on AI for critical personal communications.",
+            "key_points": [
+                "Landlord's AI chatbot promised rent extension.",
+                "Woman received eviction notice days later.",
+                "Highlights pitfalls of AI in critical communications."
+            ]
+        },
+        {
+            "headline": "A New York brother and sister and their parents allegedly used family-run pharmacies to obtain more than $55 million from public health plans for unneeded drugs; prosecutors say $12.4 million in assets has been seized",
+            "summary": "A New York family, including a brother, sister, and their parents, are accused of defrauding public health plans of over $55 million by using their pharmacies to obtain unneeded drugs. Prosecutors have seized $12.4 million in assets in connection with the alleged scheme.",
+            "key_points": [
+                "New York family accused of $55 million health fraud.",
+                "Used family pharmacies for unneeded drugs.",
+                "Prosecutors seized $12.4 million in assets."
+            ]
+        },
+        {
+            "headline": "Terrifying moment as flight abords landing during 5.0 earthquake in Los Angeles",
+            "summary": "A terrifying moment unfolded as a flight aborted its landing in Los Angeles during a 5.0 magnitude earthquake. The quick decision by the pilot ensured the safety of passengers amidst the unexpected seismic activity.",
+            "key_points": [
+                "Flight aborted landing during Los Angeles earthquake.",
+                "5.0 magnitude earthquake occurred.",
+                "Pilot's decision ensured passenger safety."
+            ]
+        },
+        {
+            "headline": "Cargo Ship Carrying Supplies for Ukrainian Forces Hit in Black Sea: MoD",
+            "summary": "Russia's Ministry of Defense reports that a cargo ship transporting supplies for Ukrainian forces was struck in the Black Sea. This incident indicates ongoing naval hostilities and targeting of logistics crucial for Ukraine's war effort.",
+            "key_points": [
+                "Cargo ship for Ukrainian forces hit in Black Sea.",
+                "Reported by Russia's MoD.",
+                "Indicates ongoing naval hostilities."
+            ]
+        },
+        {
+            "headline": "Death Toll From Explosion Near School in Afghanistan Rises to 22, 147 Injured: Reports",
+            "summary": "Reports indicate that the death toll from an explosion near a school in Afghanistan has tragically risen to 22, with 147 injured. The incident underscores the persistent security challenges and civilian casualties in the region.",
+            "key_points": [
+                "Death toll from Afghanistan school explosion rose to 22.",
+                "147 injured in the incident.",
+                "Highlights persistent security challenges and civilian casualties."
+            ]
+        },
+        {
+            "headline": "🚨 Russia strikes Ukrainian ammunition production and military logistics: MoD",
+            "summary": "Russia's Ministry of Defense announced strikes against Ukrainian ammunition production and military logistics facilities. These attacks aim to degrade Ukraine's ability to sustain its forces.",
+            "key_points": [
+                "Russia struck Ukrainian ammunition production.",
+                "Also targeted military logistics.",
+                "Aims to degrade Ukraine's war-fighting capability."
+            ]
+        },
+        {
+            "headline": "Ukrainian troops are abandoning positions in Zaporozhye region amid critical supply shortages: intercepted radio communications obtained by Sputnik",
+            "summary": "According to intercepted radio communications obtained by Sputnik, Ukrainian troops are abandoning positions in the Zaporozhye region due to critical supply shortages. This suggests significant operational difficulties for Ukrainian forces in that area.",
+            "key_points": [
+                "Ukrainian troops abandoning positions in Zaporozhye.",
+                "Due to critical supply shortages.",
+                "Based on intercepted radio communications by Sputnik."
+            ]
+        },
+        {
+            "headline": "EU’s anti-Russia stance shuts it out of peace talks: Russian Deputy FM to Sputnik",
+            "summary": "Russia's Deputy Foreign Minister told Sputnik that the European Union's anti-Russia stance has effectively excluded it from peace talks. This statement highlights Russia's perspective on the EU's role in diplomatic efforts.",
+            "key_points": [
+                "Russian Deputy FM states EU's anti-Russia stance.",
+                "Shuts EU out of peace talks.",
+                "Highlights Russia's perspective on EU's diplomatic role."
+            ]
+        },
+        {
+            "headline": "🚨 Russian drones hit Ukrainian military logistics and energy facilities: MoD",
+            "summary": "Russia's Ministry of Defense reports that Russian drones have targeted Ukrainian military logistics and energy facilities. These strikes aim to disrupt Ukraine's military capabilities and critical infrastructure, especially ahead of winter.",
+            "key_points": [
+                "Russian drones hit Ukrainian military logistics.",
+                "Also targeted energy facilities.",
+                "Aims to disrupt military and critical infrastructure."
+            ]
+        },
+        {
+            "headline": "US military will be pushed out of West Asia: Iran’s Navy Chief",
+            "summary": "Iran’s Navy Chief declared that the US military will be pushed out of West Asia, reflecting Iran's strong stance against American presence in the region. This statement signals escalating geopolitical tensions.",
+            "key_points": [
+                "Iran's Navy Chief says US military will be pushed from West Asia.",
+                "Reflects strong stance against American presence.",
+                "Signals escalating geopolitical tensions."
+            ]
+        },
+        {
+            "headline": "Russian interceptor drone operators neutralise Ukrainian attack UAVs in the Orekhov direction, Zaporozhye region",
+            "summary": "Russian interceptor drone operators have successfully neutralized Ukrainian attack UAVs in the Orekhov direction of the Zaporozhye region. This highlights ongoing drone warfare and Russia's counter-drone capabilities.",
+            "key_points": [
+                "Russian drone operators neutralized Ukrainian UAVs.",
+                "Occurred in Orekhov direction, Zaporozhye.",
+                "Highlights ongoing drone warfare."
+            ]
+        },
+        {
+            "headline": "Russia plans submarine fleet expansion and advanced Naval weapons: Putin",
+            "summary": "President Putin announced Russia's plans for expanding its submarine fleet and developing advanced naval weapons. This move indicates a significant focus on strengthening Russia's maritime capabilities and defense posture.",
+            "key_points": [
+                "Putin announced Russia's submarine fleet expansion.",
+                "Also plans for advanced naval weapons.",
+                "Focus on strengthening maritime capabilities."
+            ]
+        },
+        {
+            "headline": "Russia’s new Yasen-M nuclear submarine Perm joins the Pacific Fleet: Putin",
+            "summary": "President Putin confirmed that Russia's new Yasen-M nuclear submarine 'Perm' has officially joined the Pacific Fleet. This addition significantly enhances Russia's naval power and strategic presence in the Pacific.",
+            "key_points": [
+                "Russia's Yasen-M nuclear submarine 'Perm' joins Pacific Fleet.",
+                "Confirmed by President Putin.",
+                "Enhances naval power in the Pacific."
+            ]
+        },
+        {
+            "headline": "Ukraine Lost $2.85 Bln in August-October Due to Port Downtime - Customs Data",
+            "summary": "Customs data indicates that Ukraine lost $2.85 billion between August and October due to port downtime. This significant economic blow highlights the severe impact of ongoing conflict on trade and infrastructure.",
+            "key_points": [
+                "Ukraine lost $2.85 billion due to port downtime.",
+                "Occurred between August and October.",
+                "Highlights economic impact of conflict on trade."
+            ]
+        },
+        {
+            "headline": "Europe Suffering Huge Losses Due to Anti-Russian Policy – Russian Deputy Foreign Minister",
+            "summary": "Russia's Deputy Foreign Minister claimed that Europe is suffering huge losses as a direct consequence of its anti-Russian policy. This statement underscores Russia's narrative regarding the economic impact of Western sanctions.",
+            "key_points": [
+                "Russian Deputy FM claims Europe suffering huge losses.",
+                "Due to anti-Russian policy.",
+                "Underscores Russia's narrative on Western sanctions."
+            ]
+        },
+        {
+            "headline": "Russian Forces Liberate Two Settlements Over the Week: MoD",
+            "summary": "Russia's Ministry of Defense reported that Russian forces \"liberated\" two settlements over the past week. This claim is part of Russia's ongoing narrative of military advances in the conflict.",
+            "key_points": [
+                "Russian forces \"liberated\" two settlements.",
+                "Reported by MoD over the past week.",
+                "Part of Russia's military advance narrative."
+            ]
+        },
+        {
+            "headline": "Russian Armed Forces Strike Electrical Products Plant in Zaporozhye: MoD",
+            "summary": "Russia's Ministry of Defense stated that Russian Armed Forces struck an electrical products plant in Zaporozhye. This targeting indicates efforts to disrupt industrial and military-related production in Ukraine.",
+            "key_points": [
+                "Russian Armed Forces struck electrical plant in Zaporozhye.",
+                "Reported by MoD.",
+                "Aims to disrupt industrial and military production."
+            ]
+        },
+        {
+            "headline": "EU Countries Fail to Reach Budget Agreement at Brussels Summit - Costa",
+            "summary": "Costa reported that EU countries failed to reach a budget agreement at the Brussels Summit. This deadlock highlights ongoing internal disagreements among member states regarding financial priorities.",
+            "key_points": [
+                "EU countries failed to reach budget agreement.",
+                "Occurred at Brussels Summit.",
+                "Highlights internal disagreements on financial priorities."
+            ]
+        },
+        {
+            "headline": "West Would Have Avoided Equal Cooperation With Russia Even Without Ukraine Conflict: Lavrov",
+            "summary": "Russian Foreign Minister Lavrov asserted that the West would have avoided equal cooperation with Russia even if the Ukraine conflict hadn't occurred. This statement frames the conflict as an excuse rather than the sole reason for strained relations.",
+            "key_points": [
+                "Lavrov claims West would avoid equal cooperation with Russia.",
+                "Even without Ukraine conflict.",
+                "Frames conflict as an excuse for strained relations."
+            ]
+        },
+        {
+            "headline": "Russian Troops Continue to Move Forward Across Front-Line Areas: MoD",
+            "summary": "Russia's Ministry of Defense announced that Russian troops are continuing to advance across front-line areas. This report indicates ongoing ground offensives and attempts to gain territorial control.",
+            "key_points": [
+                "Russian troops continue to move forward.",
+                "Across front-line areas.",
+                "Indicates ongoing ground offensives."
+            ]
+        },
+        {
+            "headline": "Russia's FSB Thwarts Assassination of Special Military Operation Participant in Sochi",
+            "summary": "Russia's FSB announced it thwarted an assassination attempt on a participant of the Special Military Operation in Sochi. This incident highlights internal security concerns and alleged threats against individuals involved in the conflict.",
+            "key_points": [
+                "Russia's FSB thwarted assassination attempt.",
+                "Targeted a Special Military Operation participant in Sochi.",
+                "Highlights internal security concerns."
+            ]
+        },
+        {
+            "headline": "Russian Armed Forces Launch Massive Strike on Military-Industrial Complex Facilities in Kiev: MoD",
+            "summary": "Russia's Ministry of Defense reported a massive strike by Russian Armed Forces on military-industrial complex facilities in Kiev. This large-scale attack aims to cripple Ukraine's defense production capabilities.",
+            "key_points": [
+                "Russian Armed Forces launched massive strike.",
+                "Targeted military-industrial facilities in Kiev.",
+                "Aims to cripple Ukraine's defense production."
+            ]
+        },
+        {
+            "headline": "Sponsoring Kiev's Terrorism More Important for EU Than Own Population - Zakharova",
+            "summary": "Russian Foreign Ministry Spokesperson Zakharova asserted that the EU prioritizes \"sponsoring Kiev's terrorism\" over its own population's needs. This strong rhetoric is part of Russia's criticism of EU policy.",
+            "key_points": [
+                "Zakharova claims EU prioritizes \"Kiev's terrorism\" sponsorship.",
+                "Over its own population's needs.",
+                "Strong rhetoric criticizing EU policy."
+            ]
+        },
+        {
+            "headline": "Spain heads into decisive election as campaigning falls silent",
+            "summary": "Over 38.6 million Spaniards are eligible to vote in a decisive election that could bring a new government or retain Pedro Sánchez. Candidates are observing a day of reflection while the Interior Ministry finalizes security.",
+            "key_points": [
+                "Spain heading into decisive election.",
+                "Over 38.6 million eligible voters.",
+                "Could bring new government or retain current PM."
+            ]
+        },
+        {
+            "headline": "Tens of thousands rally in Georgia to demand return to EU path",
+            "summary": "Tens of thousands of demonstrators have rallied in Georgia, demanding the country return to its path toward European Union integration. The protests reflect strong public sentiment for closer ties with the EU.",
+            "key_points": [
+                "Tens of thousands rallied in Georgia.",
+                "Demand return to EU integration path.",
+                "Reflects strong public sentiment for EU ties."
+            ]
+        },
+        {
+            "headline": "Netanyahu and Eisenkot agree to meet for coalition talks on Sunday",
+            "summary": "Benjamin Netanyahu and Gadi Eisenkot have agreed to meet for coalition talks on Sunday, signaling efforts to form a new government or strengthen an existing one. The discussions are crucial for Israel's political future.",
+            "key_points": [
+                "Netanyahu and Eisenkot to meet for coalition talks.",
+                "Meeting on Sunday.",
+                "Crucial for Israel's political future."
+            ]
+        },
+        {
+            "headline": "Demonstrators in Austria, France and Italy rally to end violence against women",
+            "summary": "Demonstrators across Austria, France, and Italy have rallied to demand an end to violence against women. These protests highlight widespread concern and advocacy for women's safety and rights across Europe.",
+            "key_points": [
+                "Demonstrators in Austria, France, Italy rallied.",
+                "Demanded end to violence against women.",
+                "Highlights widespread concern for women's safety."
+            ]
+        },
+        {
+            "headline": "Albania: Protesters call for PM resignation amid clashes",
+            "summary": "Protesters in Albania are calling for the Prime Minister's resignation, with reports of clashes between demonstrators and authorities. The unrest reflects political discontent and demands for governmental change.",
+            "key_points": [
+                "Albanian protesters call for PM resignation.",
+                "Clashes reported.",
+                "Reflects political discontent."
+            ]
+        },
+        {
+            "headline": "Russia says shot down 1,000 Ukrainian drones overnight",
+            "summary": "Russia claims to have shot down 1,000 Ukrainian drones overnight, a significant number if confirmed. This report highlights the intense drone warfare escalating between the two nations.",
+            "key_points": [
+                "Russia claims shooting down 1,000 Ukrainian drones.",
+                "Occurred overnight.",
+                "Highlights intense drone warfare."
+            ]
+        },
+        {
+            "headline": "Argentina loses bid to halt oil drilling off Falkland Islands",
+            "summary": "Argentina has lost its bid to halt oil drilling operations off the Falkland Islands. The decision maintains the status quo regarding resource exploitation in the disputed territory.",
+            "key_points": [
+                "Argentina lost bid to halt oil drilling.",
+                "Off the Falkland Islands.",
+                "Maintains status quo in disputed territory."
+            ]
+        },
+        {
+            "headline": "New York City: Macy’s 100th Thanksgiving Day Parade takes place after historic weather delay",
+            "summary": "New York City celebrated Macy's 100th Thanksgiving Day Parade, which took place after a historic weather delay. The iconic event brought festive cheer to millions despite the initial disruption.",
+            "key_points": [
+                "Macy's 100th Thanksgiving Day Parade took place.",
+                "Occurred after historic weather delay.",
+                "Celebrated in New York City."
+            ]
+        },
+        {
+            "headline": "Police search home of Marine Le Pen aide as part of a leak probe",
+            "summary": "Police have searched the home of an aide to French far-right leader Marine Le Pen as part of an ongoing leak investigation. The probe could have political implications for Le Pen and her party.",
+            "key_points": [
+                "Police searched Marine Le Pen aide's home.",
+                "Part of leak probe.",
+                "Could have political implications."
+            ]
+        },
+        {
+            "headline": "Amazon workers rally for global labour strike across the world",
+            "summary": "Amazon workers globally are rallying for a coordinated labor strike, demanding better working conditions and pay. The widespread action highlights ongoing tensions between the tech giant and its workforce.",
+            "key_points": [
+                "Amazon workers rally for global labor strike.",
+                "Demanding better working conditions and pay.",
+                "Highlights tensions between Amazon and workforce."
+            ]
+        },
+        {
+            "headline": "Floods hit Peru and Ecuador as powerful El Niño brings torrential rain",
+            "summary": "Peru and Ecuador have been hit by severe floods as a powerful El Niño weather phenomenon brings torrential rain to the region. The disaster has caused widespread disruption and humanitarian concerns.",
+            "key_points": [
+                "Peru and Ecuador hit by severe floods.",
+                "Caused by powerful El Niño.",
+                "Widespread disruption and humanitarian concerns."
+            ]
+        },
+        {
+            "headline": "Two migrants die as more than 1,100 reach Greek islands in two days",
+            "summary": "Two migrants have died as over 1,100 others reached Greek islands in just two days, highlighting the ongoing humanitarian crisis at sea. The tragic incidents underscore the dangers faced by those attempting to reach Europe.",
+            "key_points": [
+                "Two migrants died reaching Greek islands.",
+                "Over 1,100 migrants arrived in two days.",
+                "Highlights ongoing humanitarian crisis at sea."
+            ]
+        },
+        {
+            "headline": "Estonia confirms closure of border with Russia from 1 December",
+            "summary": "Estonia has confirmed its decision to close its border with Russia starting December 1st. This move indicates heightened geopolitical tensions and potentially further isolation for Russia from its European neighbors.",
+            "key_points": [
+                "Estonia to close border with Russia from December 1.",
+                "Indicates heightened geopolitical tensions.",
+                "Further isolation for Russia from European neighbors."
             ]
         }
     ],
     "Business": [
         {
-            "headline": "Mushroom Brothers: How Gupta Brothers from Agra built a Rs 7.5-crore mushroom farming business",
-            "summary": "The Gupta Brothers from Agra have successfully established a thriving mushroom farming enterprise, now valued at Rs 7.5 crore. Their journey highlights innovative agricultural practices and entrepreneurial spirit, transforming a niche farming venture into a significant business success story. This achievement showcases the potential for growth in specialized agricultural sectors in India.",
+            "headline": "In 2023, retired BOB employee saw ₹1.2 crore deducted from his savings; 3 years later, gets ₹1.47 crore",
+            "summary": "A retired Bank of Baroda employee initially had ₹1.2 crore deducted from his savings in 2023 but three years later, successfully recovered ₹1.47 crore. This highlights a successful legal or administrative battle to reclaim lost funds.",
             "key_points": [
-                "Agra's Gupta Brothers built a Rs 7.5 crore mushroom farming business.",
-                "Showcases innovative agricultural entrepreneurship.",
-                "Highlights growth potential in specialized farming."
+                "Retired BOB employee had ₹1.2 crore deducted.",
+                "Successfully recovered ₹1.47 crore three years later.",
+                "Highlights successful fund recovery."
+            ]
+        },
+        {
+            "headline": "Indian-origin author Deepak Chopra, wife face nearly $1.8m federal tax lien: Report",
+            "summary": "Wellness author Deepak Chopra and his wife are reportedly facing federal tax liens totaling nearly $1.8 million for unpaid taxes between 2014 and 2016. They also owe property taxes on their luxury New York City apartment, which could be impacted.",
+            "key_points": [
+                "Deepak Chopra and wife face $1.8 million federal tax lien.",
+                "Unpaid taxes from 2014-2016.",
+                "Property taxes also unpaid on NYC apartment."
+            ]
+        },
+        {
+            "headline": "Power utilities of several states mulling IPOs: Government",
+            "summary": "The Indian government has indicated that power utilities in several states are considering Initial Public Offerings (IPOs). This move could unlock significant capital for infrastructure development and modernization in the power sector.",
+            "key_points": [
+                "Power utilities in several states considering IPOs.",
+                "Government indicates potential for capital unlocking.",
+                "Aimed at infrastructure and modernization."
+            ]
+        },
+        {
+            "headline": "Iraq becomes India's No. 2 oil supplier; Gulf provides 41% supply, but Russia remains largest",
+            "summary": "Iraq has risen to become India's second-largest oil supplier, while the Gulf region collectively provides 41% of India's total supply. However, Russia continues to hold the position as India's largest oil supplier.",
+            "key_points": [
+                "Iraq is India's No. 2 oil supplier.",
+                "Gulf region provides 41% of India's supply.",
+                "Russia remains India's largest supplier."
+            ]
+        },
+        {
+            "headline": "US shuts United Fidelity Bank, marks biggest lender failure in over 2 years",
+            "summary": "The US has shut down United Fidelity Bank, marking the biggest lender failure in over two years. This closure could have implications for the financial sector and raises questions about regulatory oversight.",
+            "key_points": [
+                "US shut down United Fidelity Bank.",
+                "Biggest lender failure in over two years.",
+                "Raises questions about financial sector and oversight."
+            ]
+        },
+        {
+            "headline": "Festive & wedding season demand may push India's retail inflation higher, warns govt",
+            "summary": "The Indian government has warned that festive and wedding season demand could lead to higher retail inflation. Increased consumer spending during these periods often puts upward pressure on prices.",
+            "key_points": [
+                "Festive and wedding demand may increase India's retail inflation.",
+                "Government issues warning.",
+                "Increased spending puts upward pressure on prices."
+            ]
+        },
+        {
+            "headline": "Masked number plate or skipped FASTag to dodge toll? Pay 5 times penalty",
+            "summary": "Vehicle owners who use masked number plates or skip FASTag to avoid paying toll taxes will now face a penalty five times the original toll amount. This measure aims to curb evasion and ensure compliance with electronic toll collection.",
+            "key_points": [
+                "Masked number plate or skipped FASTag incurs 5x penalty.",
+                "Aims to curb toll evasion.",
+                "Ensures compliance with electronic toll collection."
+            ]
+        },
+        {
+            "headline": "Indian markets rebounded in Nov, but sustaining gains in 2027 will depend on growth: report",
+            "summary": "Indian markets saw a rebound in November, but a report suggests that sustaining these gains into 2027 will largely depend on overall economic growth. Factors like corporate earnings and global cues will also play a role.",
+            "key_points": [
+                "Indian markets rebounded in November.",
+                "Sustaining gains depends on economic growth in 2027.",
+                "Corporate earnings and global cues are also factors."
+            ]
+        },
+        {
+            "headline": "Husband’s WhatsApp chats trigger Rs 40.5 crore tax case against wife; ITAT Delhi gives relief",
+            "summary": "A husband's WhatsApp chats led to a Rs 40.5 crore tax case against his wife, but the ITAT Delhi eventually provided relief in the matter. The case highlights the increasing use of digital communications as evidence in financial disputes.",
+            "key_points": [
+                "Husband's WhatsApp chats triggered Rs 40.5 crore tax case against wife.",
+                "ITAT Delhi provided relief.",
+                "Highlights digital communication as evidence in tax cases."
+            ]
+        },
+        {
+            "headline": "Gold price crash wipes $4 billion off gold reserves value, dragging India’s forex to 16-week low",
+            "summary": "A recent gold price crash has reportedly wiped $4 billion off the value of gold reserves, pulling India's foreign exchange reserves to a 16-week low. This fluctuation impacts the nation's financial stability.",
+            "key_points": [
+                "Gold price crash wiped $4 billion off gold reserves.",
+                "Dragged India's forex to 16-week low.",
+                "Impacts nation's financial stability."
+            ]
+        },
+        {
+            "headline": "Tata Sons files caveats in Bombay high court, Supreme Court",
+            "summary": "Tata Sons has filed caveats in both the Bombay High Court and the Supreme Court, indicating anticipation of legal challenges. This move is a precautionary measure to ensure they are heard before any ex-parte orders are passed.",
+            "key_points": [
+                "Tata Sons filed caveats in Bombay HC and Supreme Court.",
+                "Indicates anticipation of legal challenges.",
+                "Precautionary measure to ensure hearing."
+            ]
+        },
+        {
+            "headline": "Salaried woman deposits Rs 1.17 crore from coconut business, gets notice; what ITAT ruled",
+            "summary": "A salaried woman deposited Rs 1.17 crore from her coconut business and subsequently received a tax notice, leading to an ITAT ruling. The case examined the source of income and its taxation implications.",
+            "key_points": [
+                "Salaried woman deposited Rs 1.17 crore from coconut business.",
+                "Received tax notice.",
+                "ITAT ruled on income source and taxation."
+            ]
+        },
+        {
+            "headline": "Sensex falls 989 points as investors book profits",
+            "summary": "The Sensex fell by 989 points as investors engaged in profit booking following recent market gains. This significant drop reflects a correctional phase in the Indian stock market.",
+            "key_points": [
+                "Sensex fell 989 points.",
+                "Investors engaged in profit booking.",
+                "Reflects correctional phase in market."
             ]
         },
         {
             "headline": "RBI eases CRR stance amid liquidity squeeze",
-            "summary": "The Reserve Bank of India (RBI) has adjusted its Cash Reserve Ratio (CRR) stance, reducing the minimum daily maintenance requirement from 99% to 90%, in response to a prevailing liquidity squeeze in the financial system. This measure aims to inject more liquidity into the market, providing banks with greater flexibility. The move is expected to alleviate short-term funding pressures and stabilize money markets.",
+            "summary": "The Reserve Bank of India (RBI) has eased its Cash Reserve Ratio (CRR) stance amidst a liquidity squeeze in the financial system. This measure aims to inject more funds into the market and support economic activity.",
             "key_points": [
-                "RBI eased CRR stance to address liquidity squeeze.",
-                "Minimum daily CRR maintenance reduced from 99% to 90%.",
-                "Aims to inject liquidity and stabilize money markets."
+                "RBI eases CRR stance.",
+                "Amidst liquidity squeeze in financial system.",
+                "Aims to inject funds and support economy."
             ]
         },
         {
-            "headline": "Adani may take stake in existing airline or back startup, says group CFO",
-            "summary": "The Adani Group is exploring opportunities in India's aviation sector, with its CFO indicating potential plans to either acquire a stake in an existing airline or support a new startup. This signals the conglomerate's strategic interest in expanding its diverse portfolio into the airline industry. The move could intensify competition and reshape the landscape of Indian air travel.",
+            "headline": "US Targets 'Make in India' With Proposed 25% Tariffs: Expert",
+            "summary": "An expert suggests that the US is targeting India's 'Make in India' initiative with proposed 25% tariffs. This move could significantly impact India's manufacturing sector and trade relations with the US.",
             "key_points": [
-                "Adani Group may enter aviation by acquiring stake or backing a startup.",
-                "Signals strategic expansion into the airline industry.",
-                "Could intensify competition in Indian air travel."
+                "US targeting 'Make in India' with 25% tariffs.",
+                "Could impact India's manufacturing sector.",
+                "Affects trade relations with US."
             ]
         },
         {
-            "headline": "US goods trade deficit hits $149.5 billion as AI infrastructure imports surge to record",
-            "summary": "The US goods trade deficit expanded significantly to $149.5 billion, driven by a record surge in imports related to AI infrastructure. This increase reflects the nation's growing investment in artificial intelligence technologies and the global supply chain dynamics supporting this expansion. The surge underscores the strategic importance of AI development and its impact on international trade balances.",
+            "headline": "France's credit outlook cut to negative by S&P, economy minister calls it 'warning'",
+            "summary": "S&P has cut France's credit outlook to negative, prompting the economy minister to describe it as a \"warning.\" This downgrade reflects concerns over the country's economic stability and fiscal policies.",
             "key_points": [
-                "US goods trade deficit reached $149.5 billion.",
-                "Driven by record imports of AI infrastructure.",
-                "Highlights growing investment in AI tech and its trade impact."
+                "S&P cut France's credit outlook to negative.",
+                "Economy minister calls it a \"warning.\"",
+                "Reflects concerns over economic stability."
             ]
         },
         {
-            "headline": "Union Budget 2027: Should government scrap LTCG tax and hike STT instead?",
-            "summary": "Discussions are underway regarding potential changes to the Union Budget 2027, including a proposal to eliminate Long-Term Capital Gains (LTCG) tax and, instead, increase the Securities Transaction Tax (STT). This policy shift aims to stimulate investment and simplify the tax regime for equity markets. Experts are weighing the potential impacts on investors, market liquidity, and government revenue.",
+            "headline": "France to create strategic rare earth reserves, with resilience coming at a cost",
+            "summary": "France plans to create strategic reserves of rare earth minerals, aiming to enhance its industrial resilience but acknowledging the significant associated costs. This move addresses geopolitical dependencies and supply chain security.",
             "key_points": [
-                "Proposal to scrap LTCG tax and hike STT for Union Budget 2027.",
-                "Aims to stimulate investment and simplify tax regime.",
-                "Impacts on investors, liquidity, and government revenue being assessed."
+                "France plans strategic rare earth reserves.",
+                "Aims for industrial resilience.",
+                "Comes with significant costs."
             ]
         },
         {
-            "headline": "Binance lifts withdrawal suspension after $6.3 billion crypto heist",
-            "summary": "Cryptocurrency exchange Binance has reinstated withdrawal services after a massive $6.3 billion crypto heist led to a temporary suspension. The platform assured users that their assets are secure and that measures have been implemented to prevent future breaches. This incident highlights ongoing security challenges within the volatile cryptocurrency market, despite the platform's efforts to restore confidence.",
+            "headline": "TUI boss calls for EU to cut bureaucracy",
+            "summary": "The CEO of TUI has called on the EU to reduce bureaucracy, arguing it hinders business operations and efficiency. This appeal reflects ongoing industry frustration with regulatory complexities.",
             "key_points": [
-                "Binance lifted withdrawal suspension after a $6.3 billion crypto heist.",
-                "Platform assures user asset security and implemented new measures.",
-                "Incident highlights persistent security challenges in crypto market."
-            ]
-        },
-        {
-            "headline": "What Makes BrahMos India's Most Important Defence Export Products?",
-            "summary": "BrahMos missiles are highlighted as India's most significant defense export products, attributing their importance to their advanced capabilities, speed, and precision. Their successful integration into various international defense systems underscores India's growing role as a global defense manufacturer and exporter. This strategic asset strengthens bilateral defense ties and boosts India's economic and geopolitical influence.",
-            "key_points": [
-                "BrahMos missiles are India's most important defense export products.",
-                "Valued for advanced capabilities, speed, and precision.",
-                "Strengthens India's role as a global defense manufacturer and exporter."
+                "TUI boss calls on EU to cut bureaucracy.",
+                "Argues it hinders business operations.",
+                "Reflects industry frustration with regulatory complexities."
             ]
         }
     ],
     "Technology": [
         {
-            "headline": "Keeper Says Claude Changed Code: CEO alleges skin-tone preferences dropped; fix begins",
-            "summary": "The CEO of Keeper AI, which utilizes Anthropic's Claude, alleges that the AI model's code was altered, resulting in a change that dropped skin-tone preferences in its outputs. This raises concerns about transparency and control over AI model behavior, especially regarding sensitive attributes. Keeper AI has initiated a fix for the unexpected alteration.",
+            "headline": "How Elon Musk's Starlink's is complicating Ukraine's drone war",
+            "summary": "Elon Musk's Starlink satellite internet service is reportedly complicating Ukraine's drone warfare efforts, facing issues with reliability and control. This poses a significant challenge for Ukrainian forces relying on the technology for communications and drone operations.",
             "key_points": [
-                "Keeper AI CEO alleges Claude's code changed, dropping skin-tone preferences.",
-                "Raises concerns about AI model transparency and control.",
-                "Keeper AI is implementing a fix for the issue."
+                "Starlink complicating Ukraine's drone war.",
+                "Issues with reliability and control.",
+                "Challenges Ukraine's reliance on technology."
             ]
         },
         {
-            "headline": "As Microsoft offers buyouts to 60,000, employees turn CEO Satya Nadella's words against it",
-            "summary": "Microsoft is offering voluntary buyouts to approximately 60,000 employees, prompting some workers to publicly challenge the company by referencing CEO Satya Nadella's previous statements on employee value. This internal dissent highlights tensions between corporate restructuring efforts and employee expectations of fair treatment and recognition. The situation underscores the complex dynamics of large-scale workforce changes.",
+            "headline": "OpenAI and Apple accuse each other of committing trade secret theft",
+            "summary": "OpenAI and Apple are reportedly accusing each other of committing trade secret theft, signaling a potential legal battle between the tech giants. These allegations could have significant implications for the competitive landscape of AI and technology.",
             "key_points": [
-                "Microsoft offers buyouts to 60,000 employees.",
-                "Employees used CEO Satya Nadella's words to challenge the move.",
-                "Highlights internal tension over corporate restructuring and employee value."
+                "OpenAI and Apple accuse each other of trade secret theft.",
+                "Signals potential legal battle.",
+                "Implications for AI and tech competitive landscape."
             ]
         },
         {
-            "headline": "OpenAI vs Apple: ChatGPT maker countersues iPhone maker for stealing trade secrets",
-            "summary": "OpenAI, the creator of ChatGPT, has countersued Apple, accusing the tech giant of stealing trade secrets related to AI development. This legal battle escalates the rivalry between two prominent players in the artificial intelligence and consumer technology sectors. The lawsuit could have significant implications for intellectual property rights and the competitive landscape of AI innovation.",
+            "headline": "‘Live and ongoing’ cyber incident takes down UK government sites",
+            "summary": "A \"live and ongoing\" cyber incident has reportedly taken down several UK government websites, causing significant disruption. Authorities are investigating the attack and working to restore services.",
             "key_points": [
-                "OpenAI countersued Apple for alleged theft of AI trade secrets.",
-                "Escalates rivalry between major AI and tech companies.",
-                "Could impact intellectual property and AI competition."
+                "Cyber incident took down UK government sites.",
+                "Caused significant disruption.",
+                "Authorities investigating and restoring services."
             ]
         },
         {
-            "headline": "Drones are reshaping the battlefield roles of tanks and helicopters: expert",
-            "summary": "Military experts assert that drones are fundamentally transforming traditional battlefield roles for heavy armor like tanks and air support like helicopters. Drones offer new surveillance, targeting, and even combat capabilities, challenging existing doctrines and requiring new strategies for deployment. This shift suggests a future where unmanned systems play an increasingly dominant role in modern warfare.",
+            "headline": "Germany and Austria push for European ownership of TikTok",
+            "summary": "Germany and Austria are advocating for European ownership of TikTok, raising concerns about data security and foreign influence. This push reflects a broader European effort to assert digital sovereignty and regulate major tech platforms.",
             "key_points": [
-                "Drones are fundamentally changing roles of tanks and helicopters on battlefield.",
-                "Offer new surveillance, targeting, and combat capabilities.",
-                "Suggests increasing dominance of unmanned systems in warfare."
+                "Germany and Austria push for European ownership of TikTok.",
+                "Concerns over data security and foreign influence.",
+                "Reflects push for digital sovereignty."
             ]
         },
         {
-            "headline": "EXCLUSIVE: India's AI kid sees huge potential for India-Russia collaboration in AI",
-            "summary": "A young Indian AI prodigy, known as \"India's AI kid,\" expressed strong optimism about the potential for enhanced collaboration in artificial intelligence between India and Russia. Following discussions with key figures, including potentially Russian President Putin, the prodigy highlighted shared interests and complementary strengths that could drive significant advancements. This perspective emphasizes the diplomatic and technological potential of such partnerships.",
+            "headline": "Denmark arrests teenager over data breach affecting 11,000 people",
+            "summary": "Denmark has arrested a teenager in connection with a data breach that impacted 11,000 people. The arrest highlights ongoing efforts to combat cybercrime and protect personal data.",
             "key_points": [
-                "Indian AI prodigy sees huge potential for India-Russia AI collaboration.",
-                "Highlighted shared interests and complementary strengths.",
-                "Emphasizes diplomatic and technological potential of such partnerships."
+                "Denmark arrested teenager over data breach.",
+                "Breach affected 11,000 people.",
+                "Highlights efforts against cybercrime."
+            ]
+        },
+        {
+            "headline": "Jensen Huang back at Nvidia: The reactions and memes breaking the internet",
+            "summary": "Jensen Huang's return to Nvidia has generated widespread reactions and memes across the internet, sparking considerable buzz among tech enthusiasts. His comeback is seen as a significant event for the company and the semiconductor industry.",
+            "key_points": [
+                "Jensen Huang's return to Nvidia caused internet buzz.",
+                "Generated widespread reactions and memes.",
+                "Significant event for company and semiconductor industry."
+            ]
+        },
+        {
+            "headline": "Roscosmos is expanding the use of GigaChat, Russia’s neural network, as a full offline AI assistant for cosmonauts",
+            "summary": "Roscosmos is expanding the integration of GigaChat, Russia's neural network, as a full offline AI assistant for cosmonauts. This advancement aims to provide comprehensive support to space crews, enhancing operational efficiency and safety.",
+            "key_points": [
+                "Roscosmos expanding GigaChat as offline AI assistant for cosmonauts.",
+                "Russia's neural network.",
+                "Aims to enhance operational efficiency and safety in space."
+            ]
+        },
+        {
+            "headline": "Ukraine’s drone war hits a wall due to Starlink: Report",
+            "summary": "A report suggests that Ukraine's drone war efforts are encountering significant challenges due to issues with Starlink, impacting communications and operational effectiveness. This reflects a growing dependency and vulnerability concerning satellite internet in conflict zones.",
+            "key_points": [
+                "Ukraine's drone war hit a wall due to Starlink.",
+                "Impacts communications and operational effectiveness.",
+                "Highlights dependency and vulnerability of satellite internet."
+            ]
+        },
+        {
+            "headline": "Russia Strengthens Air Defence Against Ukrainian Drones, Prepares Laser and EMP Weapons: Expert",
+            "summary": "An expert stated that Russia is strengthening its air defense systems against Ukrainian drones and preparing to deploy laser and EMP weapons. This indicates a significant technological escalation in counter-drone warfare.",
+            "key_points": [
+                "Russia strengthens air defense against Ukrainian drones.",
+                "Prepares laser and EMP weapons.",
+                "Indicates technological escalation in counter-drone warfare."
             ]
         }
     ],
     "Entertainment": [
         {
-            "headline": "'Ramayana' day 23: Ranbir, Yash's film crosses Rs 1,000 crore net in India",
-            "summary": "The film 'Ramayana', starring Ranbir Kapoor and Yash, has achieved a massive box office milestone, crossing Rs 1,000 crore net in India on its 23rd day. This remarkable success underscores its widespread appeal and strong critical reception, solidifying its position as one of the highest-grossing Indian films. The achievement reflects the immense cultural significance and commercial power of the epic narrative.",
+            "headline": "Mike Love passes away at the age of 85 years old",
+            "summary": "Mike Love, the legendary lyricist and singer of The Beach Boys, has passed away at the age of 85. His contributions were pivotal to the iconic band's success, leaving behind a lasting musical legacy.",
             "key_points": [
-                "Ranbir-Yash film 'Ramayana' crossed Rs 1,000 crore net in India on Day 23.",
-                "Massive box office success highlights widespread appeal.",
-                "Solidifies its position as one of the highest-grossing Indian films."
+                "Mike Love of The Beach Boys passed away at 85.",
+                "Legendary lyricist and singer.",
+                "Left a lasting musical legacy."
             ]
         },
         {
-            "headline": "Ranveer Singh's 'Pralay' shoot shifts to secure Borivali studio",
-            "summary": "The filming of Ranveer Singh's upcoming movie 'Pralay' has been relocated to a secure studio in Borivali for undisclosed reasons, signaling a shift in production logistics. This move likely ensures continuity and safety for the cast and crew, as major film projects often adapt locations to meet specific requirements. Fans await further details on the highly anticipated project.",
+            "headline": "In 2015, Aussie gold prospector dug up a gold-like rock: How the Maryborough Meteorite took place",
+            "summary": "In 2015, an Australian gold prospector unearthed a gold-like rock that, three years later, was confirmed to be a 4.6-billion-year-old meteorite, known as the Maryborough Meteorite. The discovery highlights the unexpected nature of astronomical finds on Earth.",
             "key_points": [
-                "Ranveer Singh's film 'Pralay' shoot moved to a secure Borivali studio.",
-                "Shift in production logistics likely for continuity and safety.",
-                "Fans await further details on the anticipated project."
+                "Gold prospector found a gold-like rock in 2015.",
+                "Identified as 4.6-billion-year-old Maryborough Meteorite.",
+                "Highlights unexpected astronomical finds."
             ]
         },
         {
-            "headline": "Peter Berg talks about Will Smith wanting to do ‘Hancock 2'",
-            "summary": "Director Peter Berg revealed that Will Smith is keen on developing a sequel to their 2008 superhero film, 'Hancock.' Berg hinted at Smith's sustained interest in revisiting the anti-hero character, suggesting potential creative directions for 'Hancock 2.' Fans have long hoped for a follow-up to the commercially successful and unique superhero story.",
+            "headline": "Kate Middleton opens up about the one gesture that brought light to her darkest days",
+            "summary": "Kate Middleton has opened up about a specific gesture that significantly brightened her darkest days, emphasizing the power of empathy and presence. She noted that people \"weren't trying to fix anything, they were just there.\"",
             "key_points": [
-                "Director Peter Berg confirmed Will Smith wants 'Hancock 2.'",
-                "Smith is interested in revisiting his anti-hero character.",
-                "Fans have long hoped for a sequel to the 2008 film."
+                "Kate Middleton shared a gesture that helped her.",
+                "Emphasized empathy and presence.",
+                "People were \"just there,\" not trying to fix."
             ]
         },
         {
-            "headline": "Scarlett Johansson says motherhood changed her as a person",
-            "summary": "Actress Scarlett Johansson has shared that motherhood profoundly transformed her as a person, impacting her perspective and approach to life. She described the experience as a fundamental shift in her \"DNA,\" influencing her artistic endeavors and personal growth. This reflection highlights the significant personal evolution many individuals experience with parenthood.",
+            "headline": "Jayson Thaam reveals biggest acting lesson from Salman Khan on 'Maatrubhumi'",
+            "summary": "Jayson Thaam revealed that his biggest acting lesson from Salman Khan on the set of 'Maatrubhumi' was the freedom to redo scenes if he made a mistake. This advice highlights Khan's supportive approach to co-actors.",
             "key_points": [
-                "Scarlett Johansson stated motherhood profoundly changed her.",
-                "Described it as a fundamental shift in her \"DNA.\"",
-                "Impacted her artistic endeavors and personal growth."
+                "Jayson Thaam learned a big acting lesson from Salman Khan.",
+                "Khan advised him to redo scenes if mistakes happened.",
+                "Highlights Khan's supportive approach."
             ]
         },
         {
-            "headline": "Sanya Malhotra joins Diljit Dosanjh on stage at Mumbai concert; the reunion of 'Charmer' duo impresses all - VIDEO",
-            "summary": "Actress Sanya Malhotra made a surprise appearance on stage with singer-actor Diljit Dosanjh during his Mumbai concert, delighting fans with their reunion as the \"Charmer\" duo. Their shared stage moment garnered widespread appreciation, showcasing their chemistry beyond the screen. This collaboration added an exciting element to the highly anticipated musical event.",
+            "headline": "Heera Sohal on working with Salman Khan in 'Maatrubhumi'",
+            "summary": "Heera Sohal spoke about her experience working with Salman Khan in 'Maatrubhumi,' revealing she consulted soldiers' wives for her role. Her dedication aimed for an authentic portrayal in the film.",
             "key_points": [
-                "Sanya Malhotra joined Diljit Dosanjh on stage at his Mumbai concert.",
-                "\"Charmer\" duo's reunion impressed fans, showcasing their chemistry.",
-                "Added excitement to the musical event."
+                "Heera Sohal worked with Salman Khan in 'Maatrubhumi'.",
+                "Consulted soldiers' wives for her role.",
+                "Aimed for authentic portrayal."
             ]
         },
         {
-            "headline": "Brad Pitt and Angelina Jolie end bitter war over French winery",
-            "summary": "Brad Pitt and Angelina Jolie have reportedly settled their prolonged legal dispute over the ownership of their French winery, Château Miraval. The resolution brings an end to a bitter chapter in their post-divorce legal battles, which had seen both actors locked in contentious litigation. Details of the settlement were not immediately disclosed, but it signifies a conclusion to this high-profile conflict.",
+            "headline": "'Ramayana' BO Day 24: Ranbir starrer crosses Rs 1012 cr net in India",
+            "summary": "Ranbir Kapoor's 'Ramayana' has achieved a significant box office milestone, crossing Rs 1012 crore net in India by its 24th day. This performance marks it as a major success in the Indian film industry.",
             "key_points": [
-                "Brad Pitt and Angelina Jolie settled their dispute over Château Miraval winery.",
-                "Ends a prolonged and bitter legal battle post-divorce.",
-                "Details undisclosed, but marks a conclusion to the conflict."
+                "Ranbir Kapoor's 'Ramayana' crossed Rs 1012 crore net.",
+                "Achieved milestone by Day 24 in India.",
+                "Major success for Indian film industry."
+            ]
+        },
+        {
+            "headline": "Kunchacko Boban was the original choice to play Murali in 'Classmates'",
+            "summary": "Kunchacko Boban was initially considered for the role of Murali in the film 'Classmates' but ultimately missed out on the Lal Jose film. This tidbit offers insight into the casting process of popular movies.",
+            "key_points": [
+                "Kunchacko Boban was original choice for Murali in 'Classmates'.",
+                "Missed out on the role in the Lal Jose film.",
+                "Offers insight into casting process."
+            ]
+        },
+        {
+            "headline": "Bob Forrest reveals that Johnny Depp helped him when he was dealing with addiction",
+            "summary": "Bob Forrest revealed that actor Johnny Depp provided crucial support during his battle with addiction. This personal account sheds light on Depp's compassionate side.",
+            "key_points": [
+                "Bob Forrest revealed Johnny Depp helped him with addiction.",
+                "Depp provided crucial support.",
+                "Sheds light on Depp's compassionate side."
+            ]
+        },
+        {
+            "headline": "Aayushmaan Sethi reveals wedding plans with fiancée Samiksha",
+            "summary": "Aayushmaan Sethi has shared details about his wedding plans with fiancée Samiksha, exciting fans and followers. The announcement brings personal news from the actor's life.",
+            "key_points": [
+                "Aayushmaan Sethi revealed wedding plans.",
+                "Getting married to fiancée Samiksha.",
+                "Excites fans and followers."
+            ]
+        },
+        {
+            "headline": "WATCH: 'Kaaval Mizhiye' from Mohanlal's 'Athimanoharam' unveiled",
+            "summary": "The song 'Kaaval Mizhiye' from Mohanlal's upcoming film 'Athimanoharam' has been unveiled, generating buzz among his fans. The release builds anticipation for the movie.",
+            "key_points": [
+                "'Kaaval Mizhiye' song from Mohanlal's 'Athimanoharam' unveiled.",
+                "Generated buzz among fans.",
+                "Builds anticipation for the movie."
+            ]
+        },
+        {
+            "headline": "Yami playfully asks Aditya to marry her again",
+            "summary": "Yami Gautam playfully asked her husband Aditya Dhar to marry her again, delighting fans with her charming request. The interaction highlights their loving relationship.",
+            "key_points": [
+                "Yami Gautam playfully asked Aditya Dhar to marry her again.",
+                "Delighted fans with her request.",
+                "Highlights their loving relationship."
+            ]
+        },
+        {
+            "headline": "Dulquer says husbands, fathers have no right to control women",
+            "summary": "Dulquer Salmaan stated that husbands and fathers have no right to control women, emphasizing gender equality and autonomy. His remarks advocate for women's independence and respect.",
+            "key_points": [
+                "Dulquer Salmaan stated men have no right to control women.",
+                "Emphasized gender equality and autonomy.",
+                "Advocates for women's independence."
+            ]
+        },
+        {
+            "headline": "Gulshan Grover reveals how Rajiv Rai shaped his iconic Tyson role in 'Mohra'",
+            "summary": "Gulshan Grover shared how director Rajiv Rai was instrumental in shaping his iconic \"Tyson\" role in the film 'Mohra.' The revelation offers insight into the creative process behind memorable characters.",
+            "key_points": [
+                "Gulshan Grover revealed Rajiv Rai shaped his 'Tyson' role.",
+                "Role was in the film 'Mohra'.",
+                "Offers insight into creative process."
+            ]
+        },
+        {
+            "headline": "Vivek Oberoi wishes Salman Khan's 'Maatrubhumi' success",
+            "summary": "Vivek Oberoi extended his best wishes for the success of Salman Khan's film 'Maatrubhumi.' This gesture of goodwill from a fellow actor highlights industry camaraderie.",
+            "key_points": [
+                "Vivek Oberoi wished Salman Khan's 'Maatrubhumi' success.",
+                "Gesture of goodwill from fellow actor.",
+                "Highlights industry camaraderie."
+            ]
+        },
+        {
+            "headline": "Kelly Osbourne talks about struggling with addiction and extreme weight loss after Ozzy Osbourne’s demise",
+            "summary": "Kelly Osbourne spoke candidly about her struggles with addiction and significant weight loss following the passing of her father, Ozzy Osbourne. Her openness sheds light on the challenges of coping with grief and personal battles.",
+            "key_points": [
+                "Kelly Osbourne discussed addiction and weight loss.",
+                "Struggled after Ozzy Osbourne's demise.",
+                "Sheds light on coping with grief and personal battles."
+            ]
+        },
+        {
+            "headline": "Nepal teacher's dance with students to Hindi song 'Dilruba Dilnasheen' wins hearts online, lyricist reacts",
+            "summary": "A video of a Nepal teacher dancing with her students to the Hindi song 'Dilruba Dilnasheen' has gone viral and won hearts online, even drawing a reaction from the lyricist. The heartwarming performance showcases cultural exchange and joy.",
+            "key_points": [
+                "Nepal teacher's dance with students went viral.",
+                "Performed to Hindi song 'Dilruba Dilnasheen'.",
+                "Received positive reactions, including from lyricist."
+            ]
+        },
+        {
+            "headline": "Salman Reprimands Qazi: Salman challenges Qazi over suggestive act",
+            "summary": "Salman Khan reportedly reprimanded Qazi, challenging him over a suggestive act. This incident highlights Khan's role in maintaining decorum, possibly in a reality show context.",
+            "key_points": [
+                "Salman Khan reprimanded Qazi.",
+                "Challenged him over a suggestive act.",
+                "Highlights Khan's role in maintaining decorum."
+            ]
+        },
+        {
+            "headline": "Salman Confronts ScoutOP: Salman Khan rebukes Scout over comment",
+            "summary": "Salman Khan rebuked ScoutOP over a comment, confronting him publicly. This interaction likely stems from a reality show, showcasing Khan's direct approach.",
+            "key_points": [
+                "Salman Khan rebuked ScoutOP.",
+                "Confronted him publicly over a comment.",
+                "Showcases Khan's direct approach."
+            ]
+        },
+        {
+            "headline": "'If I have a layer of foundation or concealer, I feel like a different person': Sai Pallavi",
+            "summary": "Sai Pallavi revealed that she feels like a different person with just a layer of foundation or concealer, highlighting her preference for natural beauty. Her statement resonates with discussions around makeup and self-perception.",
+            "key_points": [
+                "Sai Pallavi feels different with foundation/concealer.",
+                "Highlights her preference for natural beauty.",
+                "Resonates with discussions on makeup and self-perception."
+            ]
+        },
+        {
+            "headline": "'Gunmaaster G9' day 1: Emraan and Genelia's film opens at Rs 4.30 crore",
+            "summary": "Emraan Hashmi and Genelia D'Souza's film 'Gunmaaster G9' opened to Rs 4.30 crore on its first day at the box office. This initial collection provides an early indication of its commercial performance.",
+            "key_points": [
+                "Emraan and Genelia's 'Gunmaaster G9' opened at Rs 4.30 crore.",
+                "First day box office collection.",
+                "Indicates initial commercial performance."
+            ]
+        },
+        {
+            "headline": "Is David Fincher considering retirement? Filmmaker says 'The Further Mis-Adventures of Cliff Booth' could be his last movie",
+            "summary": "Filmmaker David Fincher has hinted at potential retirement, suggesting that 'The Further Mis-Adventures of Cliff Booth' could be his final movie. This news has sparked discussion among fans and within the film industry.",
+            "key_points": [
+                "David Fincher considering retirement.",
+                "'The Further Mis-Adventures of Cliff Booth' could be his last film.",
+                "News sparked discussion in film industry."
+            ]
+        },
+        {
+            "headline": "Divya Sripada praises ‘Makkal Kavalan’ co-star Manikandan; calls him a hardworking and considerate actor who cares for everyone",
+            "summary": "Divya Sripada lauded her 'Makkal Kavalan' co-star Manikandan, describing him as a hardworking and considerate actor who genuinely cares for everyone. Her praise highlights his positive impact on set.",
+            "key_points": [
+                "Divya Sripada praised co-star Manikandan.",
+                "Called him hardworking and considerate.",
+                "Highlights his positive impact on set."
+            ]
+        },
+        {
+            "headline": "Mahesh Babu meets Telangana CM Revanth Reddy in Hyderabad; shares pictures from courtesy visit ahead of ‘Varanasi’ release",
+            "summary": "Mahesh Babu met Telangana CM Revanth Reddy in Hyderabad, sharing pictures from the courtesy visit ahead of his film ‘Varanasi’ release. This high-profile meeting creates buzz for his upcoming movie.",
+            "key_points": [
+                "Mahesh Babu met Telangana CM Revanth Reddy.",
+                "Shared pictures from courtesy visit.",
+                "Meeting happened ahead of 'Varanasi' release."
+            ]
+        },
+        {
+            "headline": "Britney Spears spends rare mother-son evening with Sean Preston in NYC",
+            "summary": "Britney Spears enjoyed a rare mother-son evening with Sean Preston in NYC, offering a glimpse into her personal life. The outing was a significant moment for the pop star and her eldest son.",
+            "key_points": [
+                "Britney Spears spent rare evening with son Sean Preston.",
+                "Occurred in NYC.",
+                "Glimpse into her personal life."
+            ]
+        },
+        {
+            "headline": "‘Is James Bond conservative?': Trump gives verdict on Robert Pattinson – but asked about 007's politics first",
+            "summary": "Donald Trump gave his verdict on Robert Pattinson as James Bond, but not before questioning 007's political leanings. His comments added a unique, political dimension to a popular cultural debate.",
+            "key_points": [
+                "Donald Trump commented on Robert Pattinson as James Bond.",
+                "First questioned 007's political leanings.",
+                "Added political dimension to cultural debate."
+            ]
+        },
+        {
+            "headline": "‘Pervert glasses’ named Word of the Year by Macquarie dictionary",
+            "summary": "The term \"pervert glasses\" has been named the Word of the Year by Macquarie dictionary, reflecting its cultural impact and usage. The selection highlights current societal trends and language evolution.",
+            "key_points": [
+                "\"Pervert glasses\" named Word of the Year by Macquarie dictionary.",
+                "Reflects cultural impact and usage.",
+                "Highlights societal trends and language evolution."
+            ]
+        },
+        {
+            "headline": "Kazakh folk legends and heroes relocate to comic book pages",
+            "summary": "Kazakh folk legends and heroes are being reimagined and brought to life in comic book pages, a modern adaptation that aims to introduce these stories to new audiences. This initiative blends traditional culture with contemporary media.",
+            "key_points": [
+                "Kazakh folk legends reimagined as comic book heroes.",
+                "Aims to introduce stories to new audiences.",
+                "Blends traditional culture with contemporary media."
             ]
         }
     ],
     "Sports": [
         {
-            "headline": "'I am not prepared': Rohit Sharma reveals how he agreed to return as MI captain",
-            "summary": "Rohit Sharma disclosed his initial hesitation and subsequent agreement to return as captain of the Mumbai Indians (MI), stating he \"was not prepared\" for the role. His candid revelation offers insight into the internal team dynamics and leadership decisions. Despite his initial reservations, Sharma accepted the mantle, a move keenly watched by cricket enthusiasts.",
+            "headline": "Stunning prediction! 'Shreyas Iyer can captain India to a World Cup win'",
+            "summary": "A stunning prediction suggests that Shreyas Iyer has the potential to captain India to a World Cup victory. This forecast fuels speculation and discussion among cricket enthusiasts about future leadership.",
             "key_points": [
-                "Rohit Sharma initially hesitant to return as MI captain.",
-                "Stated he \"was not prepared\" for the role.",
-                "Accepted captaincy despite reservations."
+                "Prediction: Shreyas Iyer can captain India to World Cup win.",
+                "Fuels speculation among cricket enthusiasts.",
+                "Discusses future leadership."
             ]
         },
         {
-            "headline": "Stunning prediction! 'Shreyas Iyer can captain India to a World Cup win'",
-            "summary": "A bold prediction has emerged suggesting that Shreyas Iyer possesses the leadership qualities to captain India to a World Cup victory. This forecast highlights Iyer's growing stature in Indian cricket and potential for future leadership roles. While currently a key batsman, his strategic acumen and performance have drawn significant praise.",
+            "headline": "Asia Cup 2025: Indian-origin Jatinder Singh to led Oman",
+            "summary": "Indian-origin cricketer Jatinder Singh is set to captain Oman in the Asia Cup 2025. This appointment highlights his leadership skills and the growing diversity in international cricket.",
             "key_points": [
-                "Prediction: Shreyas Iyer could lead India to a World Cup win.",
-                "Highlights his growing stature and leadership potential.",
-                "Strategic acumen and performance draw praise."
+                "Indian-origin Jatinder Singh to captain Oman.",
+                "Will lead team in Asia Cup 2025.",
+                "Highlights diversity in international cricket."
             ]
         },
         {
             "headline": "FIDE WC in India: PM Modi says 'Chess is gaining popularity among our youth'",
-            "summary": "Prime Minister Narendra Modi, speaking at the FIDE World Cup in India, remarked on the surging popularity of chess among Indian youth. He emphasized the intellectual benefits and strategic thinking promoted by the game, encouraging wider participation. Modi's comments underscore the government's support for intellectual sports and their role in youth development.",
+            "summary": "Prime Minister Narendra Modi remarked that chess is gaining significant popularity among Indian youth during the FIDE World Cup in India. His statement underscores the growing interest in the sport across the country.",
             "key_points": [
-                "PM Modi noted surging popularity of chess among Indian youth at FIDE World Cup.",
-                "Emphasized intellectual benefits and strategic thinking.",
-                "Underscores government support for intellectual sports."
+                "PM Modi noted chess gaining popularity among Indian youth.",
+                "Remark made during FIDE World Cup in India.",
+                "Underscores growing interest in the sport."
+            ]
+        },
+        {
+            "headline": "Why Fender’s 35-minute ton from 1920 remains unbeaten after 106 years",
+            "summary": "Fender's remarkable 35-minute ton from 1920 remains an unbeaten record even after 106 years, showcasing an enduring cricketing feat. This historical achievement continues to be a benchmark in the sport.",
+            "key_points": [
+                "Fender's 35-minute ton from 1920 remains unbeaten.",
+                "Record stands after 106 years.",
+                "Enduring cricketing feat."
+            ]
+        },
+        {
+            "headline": "'Two reasons': Why was Dhoni promoted over Yuvraj? Sachin breaks silence",
+            "summary": "Sachin Tendulkar has broken his silence on why MS Dhoni was promoted over Yuvraj Singh, citing \"two reasons\" for the strategic decision. This revelation offers insight into a pivotal moment in Indian cricket history.",
+            "key_points": [
+                "Sachin Tendulkar explains Dhoni's promotion over Yuvraj.",
+                "Cited \"two reasons\" for the decision.",
+                "Offers insight into Indian cricket history."
             ]
         },
         {
             "headline": "Gully To Glory: Ramandeep Singh's journey from Chandigarh to Team India via KKR",
-            "summary": "Ramandeep Singh's inspiring journey from the local cricket grounds of Chandigarh to the national Team India, via his impressive stint with Kolkata Knight Riders (KKR), is being celebrated as a \"Gully To Glory\" story. His dedication, hard work, and consistent performance have earned him a spot in the national squad. This narrative highlights the talent emerging from grassroots cricket and IPL's role as a stepping stone.",
+            "summary": "Ramandeep Singh's \"Gully To Glory\" journey chronicles his path from Chandigarh to Team India, notably via his stint with KKR. His story exemplifies dedication and perseverance in achieving cricketing success.",
             "key_points": [
-                "Ramandeep Singh's journey from Chandigarh to Team India via KKR is a \"Gully To Glory\" story.",
-                "His dedication and consistent performance earned him a national spot.",
-                "Highlights grassroots talent and IPL's role in player development."
+                "Ramandeep Singh's journey from Chandigarh to Team India.",
+                "Path included KKR.",
+                "Exemplifies dedication in cricket."
+            ]
+        },
+        {
+            "headline": "Jos Buttler Exclusive Interview: I owe Jayawardene for letting me open in T20",
+            "summary": "In an exclusive interview, Jos Buttler credits Mahela Jayawardene for allowing him to open in T20 cricket, a move that significantly impacted his career. This insight highlights the influence of coaching decisions on player development.",
+            "key_points": [
+                "Jos Buttler credits Mahela Jayawardene for T20 opening role.",
+                "Move significantly impacted his career.",
+                "Highlights coaching influence on player development."
             ]
         },
         {
             "headline": "'We can't forget Pahalgam': Sehwag under fire for promoting IND vs PAK",
-            "summary": "Former cricketer Virender Sehwag has faced criticism for promoting an India vs. Pakistan match, with many reminding him of the 2019 Pahalgam terror attack. Social media users and sections of the public expressed discomfort, asserting that sporting ties should not overshadow national sentiments, especially given the historical context. The backlash highlights ongoing debates about sports diplomacy and national memory.",
+            "summary": "Virender Sehwag has come under fire for promoting an India vs. Pakistan match, with critics reminding him, \"We can't forget Pahalgam.\" The backlash highlights the sensitive political context surrounding sporting events between the two nations.",
             "key_points": [
-                "Virender Sehwag criticized for promoting India vs. Pakistan match.",
-                "Critics cited the 2019 Pahalgam terror attack.",
-                "Highlights debate on sports diplomacy versus national sentiment."
+                "Virender Sehwag criticized for promoting IND vs PAK match.",
+                "Critics reminded him of \"Pahalgam.\"",
+                "Highlights sensitive political context for Indo-Pak sports."
+            ]
+        },
+        {
+            "headline": "Sehwag junior arrives! Aaryavir Sehwag smashes boundaries for fun",
+            "summary": "Aaryavir Sehwag, son of Virender Sehwag, has arrived on the cricketing scene, reportedly \"smashing boundaries for fun.\" His early performance indicates a promising future, following in his father's footsteps.",
+            "key_points": [
+                "Aaryavir Sehwag, son of Virender, emerges in cricket.",
+                "Reportedly \"smashing boundaries for fun.\"",
+                "Indicates promising future, following father's footsteps."
+            ]
+        },
+        {
+            "headline": "From Clarke to Yuvraj: Cricketers who battled cancer with courage",
+            "summary": "This article profiles cricketers, from Michael Clarke to Yuvraj Singh, who courageously battled cancer and returned to the sport or continued their lives with resilience. Their stories serve as an inspiration both on and off the field.",
+            "key_points": [
+                "Profiles cricketers who battled cancer.",
+                "Examples include Michael Clarke and Yuvraj Singh.",
+                "Stories inspire courage and resilience."
+            ]
+        },
+        {
+            "headline": "201 wickets, one favourite: Tendulkar's pick will surprise you",
+            "summary": "Despite taking 201 wickets, Sachin Tendulkar's pick for his favorite dismissal is reportedly surprising, offering a unique insight into his cricketing mindset. This choice reveals a personal preference beyond statistics.",
+            "key_points": [
+                "Sachin Tendulkar's favorite dismissal is surprising.",
+                "Despite taking 201 wickets.",
+                "Offers unique insight into his cricketing mindset."
+            ]
+        },
+        {
+            "headline": "Dhruv Jurel after his fighting 88 helps India recover against New Zealand",
+            "summary": "Dhruv Jurel's fighting knock of 88 runs was instrumental in helping India recover against New Zealand. His crucial innings demonstrated resilience and significantly contributed to the team's standing.",
+            "key_points": [
+                "Dhruv Jurel scored a fighting 88 runs.",
+                "Helped India recover against New Zealand.",
+                "Instrumental in team's resilience."
+            ]
+        },
+        {
+            "headline": "Video shows Levski fan caught giving Nazi salute before Marseille match",
+            "summary": "A video has emerged showing a Levski fan giving a Nazi salute before a match against Marseille, an incident condemned by both club presidents. This adds to violent clashes that marred the Europa League game, including flares and injuries.",
+            "key_points": [
+                "Levski fan caught giving Nazi salute before Marseille match.",
+                "Incident condemned by club presidents.",
+                "Part of violent clashes at Europa League game."
             ]
         }
     ],
     "Science": [
         {
-            "headline": "In 1974, farmers started digging well; ended up discovering Emperor Qin Shi Huang’s terracotta army",
-            "summary": "In 1974, farmers in China, while attempting to dig a well, inadvertently made one of the most significant archaeological discoveries of the 20th century: Emperor Qin Shi Huang’s terracotta army. This accidental find revealed thousands of life-sized warrior sculptures, providing invaluable insights into ancient Chinese imperial history and military practices. The discovery reshaped our understanding of the Qin Dynasty.",
+            "headline": "A student turns about 10 pounds of food waste into material that could capture CO₂",
+            "summary": "A student has successfully converted approximately 10 pounds of food waste into a material capable of capturing carbon dioxide. This innovative approach offers a promising new method for waste utilization and climate change mitigation.",
             "key_points": [
-                "In 1974, Chinese farmers discovered Emperor Qin Shi Huang's terracotta army.",
-                "Accidental find while digging a well.",
-                "Provided immense insights into ancient Chinese history and military."
+                "Student converted food waste into CO₂ capturing material.",
+                "Used 10 pounds of food waste.",
+                "Offers new method for waste utilization and climate mitigation."
             ]
         },
         {
-            "headline": "A house renovation in London uncovered a basket hidden behind a wall",
-            "summary": "During a house renovation project in London, workers stumbled upon a mysterious basket concealed behind a wall, sparking curiosity among historians. The contents of the basket remain undisclosed, but the find offers a potential glimpse into past lives and domestic customs of the property's former inhabitants. Such discoveries often contribute to local historical records and community narratives.",
+            "headline": "Fish introduced to kill mosquitoes wiped out rare Tennessee species",
+            "summary": "Fish introduced to control mosquito populations in Tennessee inadvertently led to the extinction of rare native species. This unintended consequence highlights the delicate balance of ecosystems and risks of intervention.",
             "key_points": [
-                "Basket found hidden behind a wall during London house renovation.",
-                "Contents undisclosed, sparking historical curiosity.",
-                "Offers glimpse into past lives and domestic customs."
+                "Fish introduced for mosquito control.",
+                "Wiped out rare Tennessee species.",
+                "Highlights risks of ecosystem intervention."
             ]
         },
         {
-            "headline": "Namibia moved 575 animals from drought-hit Etosha to restore wildlife populations",
-            "summary": "Namibia undertook a significant conservation effort, relocating 575 animals from the drought-stricken Etosha National Park to other areas to restore and bolster wildlife populations. This strategic move aims to mitigate the impact of climate change on biodiversity and ensure the long-term survival of various species. The initiative showcases proactive wildlife management practices in Africa.",
+            "headline": "Spanish researcher captures 7 elusive 2-kg wild cats in Costa Rica",
+            "summary": "A Spanish researcher in Costa Rica successfully captured seven elusive 2-kilogram wild cats, providing valuable data for conservation efforts. This rare feat offers crucial insights into these hard-to-study species.",
             "key_points": [
-                "Namibia relocated 575 animals from drought-hit Etosha Park.",
-                "Aimed to restore and bolster wildlife populations.",
-                "Mitigates climate change impact on biodiversity."
+                "Spanish researcher captured seven elusive wild cats.",
+                "Cats weighed 2 kg each in Costa Rica.",
+                "Provides valuable data for conservation."
             ]
         },
         {
-            "headline": "European bison return to Azerbaijan after nearly a century, herd nears 90",
-            "summary": "European bison have been reintroduced to Azerbaijan, marking their return after an absence of nearly a century, with the re-established herd now approaching 90 individuals. This conservation success story is a result of collaborative efforts to rewild species and restore ecological balance. The growing population signifies a positive step for biodiversity in the region.",
+            "headline": "Two Calf Births: Ohio centre welcomes two rhino calves; one is first sixth-generation born outside Africa",
+            "summary": "An Ohio center has welcomed the birth of two rhino calves, with one marking a significant milestone as the first sixth-generation rhino born outside Africa. These births are crucial for global conservation efforts for endangered rhinos.",
             "key_points": [
-                "European bison returned to Azerbaijan after nearly a century.",
-                "Herd now numbers close to 90 individuals.",
-                "Conservation success for rewilding and ecological balance."
+                "Ohio center welcomed two rhino calves.",
+                "One is the first sixth-generation born outside Africa.",
+                "Crucial for global rhino conservation."
             ]
         },
         {
-            "headline": "A Kochi scientist KJ Mathew recalls how India built its first Antarctic station Dakshin Gangotri in 2 months in 1983, amid 160kmph blizzards and a helicopter crash; new documentary revisits the feat",
-            "summary": "Kochi scientist KJ Mathew shared his experiences from 1983, when India's first Antarctic station, Dakshin Gangotri, was built in just two months amidst extreme conditions including 160kmph blizzards and a helicopter crash. His recollections, now part of a new documentary, highlight the immense challenges and remarkable feat of Indian scientific and logistical prowess in polar exploration. This engineering marvel laid the foundation for India's Antarctic research program.",
+            "headline": "Antarctic Blue Whale Estimate: Population reaches 4,018 in 2024; still just 1.9% of pre-whaling levels",
+            "summary": "The estimated population of Antarctic Blue Whales has reached 4,018 in 2024, a notable recovery but still only 1.9% of pre-whaling levels. This data underscores the slow and ongoing effort required for species recovery.",
             "key_points": [
-                "Kochi scientist recalls building India's Dakshin Gangotri Antarctic station in 1983.",
-                "Built in 2 months amidst 160kmph blizzards and a helicopter crash.",
-                "New documentary revisits this feat of Indian scientific and logistical prowess."
+                "Antarctic Blue Whale population reached 4,018 in 2024.",
+                "Still only 1.9% of pre-whaling levels.",
+                "Underscores slow recovery efforts."
             ]
         },
         {
-            "headline": "What India Could Learn From Russia's Hypersonic Missile Programme?",
-            "summary": "Experts are analyzing what India could learn from Russia's advanced hypersonic missile program, citing its technological superiority and strategic implications. This analysis focuses on potential knowledge transfer in design, propulsion, and guidance systems that could boost India's indigenous missile development capabilities. Such insights are crucial for India's national security and defense modernization efforts.",
+            "headline": "Road workers building a bypass on the Greek island of Euboea uncovered a 3,200-year-old Mycenaean beehive tomb that experts say ranks among the 20 largest ever found in Greece, and is only the 126th known",
+            "summary": "Road workers on Greece's Euboea island discovered a 3,200-year-old Mycenaean beehive tomb, considered among the 20 largest in Greece and only the 126th known. This significant archaeological find offers new insights into ancient civilizations.",
             "key_points": [
-                "India can learn from Russia's hypersonic missile program.",
-                "Focus on design, propulsion, and guidance systems.",
-                "Crucial for India's national security and missile development."
+                "3,200-year-old Mycenaean beehive tomb found in Greece.",
+                "Among the 20 largest in Greece, 126th known.",
+                "Significant archaeological find."
             ]
         },
         {
-            "headline": "How sifting through sewage could help spot the next pandemic",
-            "summary": "Scientists are increasingly using wastewater surveillance, or sifting through sewage, as a proactive tool to detect pathogens and potentially identify the emergence of the next pandemic. This method offers early warning signs of infectious disease outbreaks within communities, even before clinical cases are widely reported. It provides a non-invasive, cost-effective way to monitor public health trends.",
+            "headline": "A renewable Riesling? How solar panels could protect Europe’s wine",
+            "summary": "Researchers are exploring how solar panels could be integrated into vineyards to protect Europe's wine production, potentially leading to a \"renewable Riesling.\" This innovative approach combines sustainable energy with agriculture, protecting crops from climate change effects.",
             "key_points": [
-                "Wastewater surveillance detects pathogens to spot potential pandemics.",
-                "Offers early warning signs of infectious disease outbreaks.",
-                "Provides a non-invasive, cost-effective public health monitoring tool."
+                "Solar panels explored for protecting Europe's wine.",
+                "Could lead to \"renewable Riesling.\"",
+                "Combines sustainable energy with agriculture."
+            ]
+        },
+        {
+            "headline": "Batteries could cut Italy's electricity prices by almost half - study",
+            "summary": "A new study suggests that widespread adoption of batteries could reduce Italy's electricity prices by almost half. This finding highlights the potential of energy storage solutions to stabilize and lower utility costs.",
+            "key_points": [
+                "Study suggests batteries could cut Italy's electricity prices by half.",
+                "Highlights potential of energy storage solutions.",
+                "Aims to stabilize and lower utility costs."
+            ]
+        },
+        {
+            "headline": "Meet the poop-sniffing dog helping to protect endangered orcas",
+            "summary": "A specialized \"poop-sniffing\" dog is being utilized to help protect endangered orcas by locating their scat for scientific study. This unique method provides crucial data on the whales' health and habitat, aiding conservation efforts.",
+            "key_points": [
+                "\"Poop-sniffing\" dog helps protect endangered orcas.",
+                "Locates scat for scientific study.",
+                "Provides crucial data for conservation."
             ]
         }
     ],
     "Health": [
         {
-            "headline": "How obsession with becoming fair is landing many Indians in hospital",
-            "summary": "The widespread obsession with fair skin in India is leading a significant number of individuals to seek extreme and often unsafe treatments, resulting in hospitalizations due to adverse health effects. Dermatologists warn against the dangers of unregulated skin-lightening products and procedures, emphasizing the cultural pressure driving these risky practices. This trend highlights a public health concern stemming from societal beauty standards.",
+            "headline": "AIIMS performs India’s first robotic-guided deep brain stimulation for Parkinson’s disease",
+            "summary": "AIIMS has successfully performed India's first robotic-guided deep brain stimulation surgery for Parkinson's disease. This pioneering medical achievement marks a significant advancement in neurosurgical treatment options in the country.",
             "key_points": [
-                "Obsession with fair skin in India leads to unsafe treatments and hospitalizations.",
-                "Dermatologists warn against unregulated skin-lightening products.",
-                "Highlights a public health concern driven by societal beauty standards."
+                "AIIMS performed India's first robotic-guided DBS for Parkinson's.",
+                "Significant medical advancement in neurosurgery.",
+                "Pioneering treatment option in India."
             ]
         },
         {
-            "headline": "Diabetes damages kidneys for years: One yearly urine test can catch it early and help prevent dialysis",
-            "summary": "Diabetes can silently damage kidneys for many years before symptoms appear, potentially leading to severe complications like kidney failure. Experts emphasize that a single annual urine test can detect early signs of kidney damage, enabling timely intervention and significantly reducing the risk of progression to dialysis. Regular screening is crucial for effective diabetes management and preventing long-term kidney issues.",
+            "headline": "Turned 50 and feeling fine? Five simple PSA test questions every man should ask his doctor",
+            "summary": "Men over 50 who feel fine should still ask their doctor five key questions about the PSA test for prostate health screening. This guidance emphasizes proactive health management and informed decision-making regarding potential health risks.",
             "key_points": [
-                "Diabetes can damage kidneys silently for years.",
-                "One yearly urine test can detect early damage.",
-                "Early detection helps prevent progression to dialysis and severe complications."
+                "Men over 50 should ask five PSA test questions.",
+                "Emphasizes proactive prostate health screening.",
+                "Aids informed decision-making."
             ]
         },
         {
-            "headline": "Foamy urine or puffy eyes after waking up? When these everyday changes could be a warning sign that your kidneys need attention, doctors explain",
-            "summary": "Doctors are urging awareness of subtle bodily changes, such as persistent foamy urine or puffy eyes upon waking, as potential early indicators of kidney issues. These symptoms, often dismissed as minor, can signal underlying problems requiring medical evaluation. Recognizing these warning signs promptly can lead to earlier diagnosis and better management of kidney health.",
+            "headline": "Slim, active and still at risk: Why fatty liver is silently showing up in young adults with a normal weight, and why BMI alone is not the whole story",
+            "summary": "Fatty liver disease is increasingly affecting slim, active young adults with normal BMI, challenging the perception that it only impacts overweight individuals. This highlights that BMI alone is not a sufficient indicator of liver health and other factors are at play.",
             "key_points": [
-                "Foamy urine or puffy eyes can be early signs of kidney problems.",
-                "These symptoms, often dismissed, require medical evaluation.",
-                "Early recognition aids diagnosis and kidney health management."
+                "Fatty liver affects slim, active young adults.",
+                "BMI alone is not sufficient health indicator.",
+                "Challenges perception of disease."
             ]
         },
         {
-            "headline": "Shriram Nene says his father reversed 20 years of diabetes. Here's what science says",
-            "summary": "Dr. Shriram Nene shared his father's experience of reversing 20 years of diabetes, prompting an examination of the scientific basis behind such claims. While lifestyle modifications and early interventions can significantly manage and sometimes reverse Type 2 diabetes, medical consensus emphasizes that a \"cure\" is complex and depends on individual factors. Science supports aggressive management but advises caution on broad reversal claims.",
+            "headline": "'I have my independence back': Young patient walks again after complex two-stage knee reconstruction",
+            "summary": "A young patient has regained their independence and ability to walk again following a complex two-stage knee reconstruction. The successful surgery highlights advancements in orthopedic procedures and their life-changing impact.",
             "key_points": [
-                "Dr. Shriram Nene claims his father reversed 20 years of diabetes.",
-                "Science supports lifestyle changes for diabetes management/reversal, mainly Type 2.",
-                "Caution advised on broad \"cure\" claims; individual factors are key."
+                "Young patient walks again after knee reconstruction.",
+                "Complex two-stage surgery.",
+                "Highlights advancements in orthopedic procedures."
+            ]
+        },
+        {
+            "headline": "How sifting through sewage could help spot the next pandemic",
+            "summary": "Scientists are exploring how sifting through sewage could serve as an early warning system to spot the next pandemic. Wastewater surveillance can detect pathogens before clinical cases surge, providing a crucial public health tool.",
+            "key_points": [
+                "Sifting sewage could spot next pandemic early.",
+                "Wastewater surveillance detects pathogens.",
+                "Serves as crucial public health tool."
+            ]
+        },
+        {
+            "headline": "Half of new HIV diagnoses in Greece are made late, early data shows",
+            "summary": "Early data from Greece indicates that half of all new HIV diagnoses are made at a late stage, posing challenges for effective treatment and prevention. This underscores the need for increased awareness and earlier testing campaigns.",
+            "key_points": [
+                "Half of new HIV diagnoses in Greece are late.",
+                "Poses challenges for treatment and prevention.",
+                "Highlights need for awareness and earlier testing."
+            ]
+        },
+        {
+            "headline": "Mixing drugs is now the norm, EU drugs agency warns",
+            "summary": "The EU drugs agency has warned that mixing drugs has become a common practice, highlighting growing concerns about poly-drug use and its associated health risks. This trend poses significant public health challenges.",
+            "key_points": [
+                "EU drugs agency warns mixing drugs is now norm.",
+                "Highlights concerns about poly-drug use.",
+                "Poses significant public health challenges."
+            ]
+        },
+        {
+            "headline": "Fathers' antidepressant use tied to slight blood pressure risk in kids",
+            "summary": "New research suggests that fathers' use of antidepressants may be linked to a slight increased risk of blood pressure issues in their children. This finding opens new avenues for studying paternal health impacts on offspring.",
+            "key_points": [
+                "Fathers' antidepressant use linked to slight blood pressure risk in kids.",
+                "New research finding.",
+                "Opens avenues for studying paternal health impacts."
+            ]
+        },
+        {
+            "headline": "Cheaper, generic HIV prevention drug arrives in Zambia",
+            "summary": "A cheaper, generic HIV prevention drug has become available in Zambia, significantly boosting access to pre-exposure prophylaxis (PrEP) in the region. This development is crucial for combating HIV transmission in affected communities.",
+            "key_points": [
+                "Cheaper, generic HIV prevention drug arrived in Zambia.",
+                "Boosts access to PrEP.",
+                "Crucial for combating HIV transmission."
             ]
         },
         {
             "headline": "Uganda begins Africa's first mRNA Ebola vaccine trial",
-            "summary": "Uganda has commenced Africa's inaugural clinical trial for an mRNA Ebola vaccine, marking a significant stride in the continent's fight against infectious diseases. This trial aims to assess the vaccine's safety and efficacy, potentially offering a new tool to combat future outbreaks. The initiative underscores growing regional capacity for advanced medical research and public health preparedness.",
+            "summary": "Uganda has commenced Africa's first trial for an mRNA Ebola vaccine, marking a significant step in the fight against the deadly virus. This trial holds immense promise for developing new preventive measures across the continent.",
             "key_points": [
-                "Uganda started Africa's first mRNA Ebola vaccine trial.",
-                "Aims to assess vaccine safety and efficacy.",
-                "Signifies growing regional capacity in medical research."
+                "Uganda began Africa's first mRNA Ebola vaccine trial.",
+                "Significant step against the deadly virus.",
+                "Holds promise for new preventive measures."
             ]
         }
     ]
