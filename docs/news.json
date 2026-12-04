@@ -1,204 +1,141 @@
 {
     "World": [
         {
-            "headline": "Three Indian nationals in custody, charged with stabbing a man outside London hotel",
-            "summary": "Three Indian nationals have been taken into custody and formally charged with stabbing a man outside a hotel in London. The incident has drawn international attention and remains under active police investigation.",
+            "headline": "Immigrant households received $264 billion in US welfare benefits, report estimates",
+            "summary": "A recent study estimates that immigrant-headed households in the United States received $264.2 billion in welfare benefits in 2023. The report notes that average costs are significantly higher for immigrant-headed households compared to native-headed ones.",
             "key_points": [
-                "Three Indian nationals arrested and charged.",
-                "Incident involved a stabbing outside a London hotel.",
-                "Local police are continuing their investigation into the motive."
+                "Total welfare benefits reached $264.2 billion in 2023.",
+                "Average costs for immigrant households were 76% higher.",
+                "Findings stem from a recent comprehensive demographic study."
             ]
         },
         {
-            "headline": "Rubio supports Polish plan to shoot down Russian missiles over Ukraine",
-            "summary": "US Secretary of State Marco Rubio stated he does not find the Polish proposal for NATO to shoot down Russian missiles before entering allied airspace controversial. He discussed the matter with NATO foreign ministers in Brussels.",
+            "headline": "Sheikh Hasina defers return; Dhaka calls her 'unwanted guest' in India",
+            "summary": "Former Bangladeshi Prime Minister Sheikh Hasina has deferred her return, while officials in Dhaka have increasingly referenced her presence in India with tension. The diplomatic situation continues to evolve amid shifting political landscapes.",
             "key_points": [
-                "US Secretary of State Marco Rubio backs the Polish proposal.",
-                "Proposal involves NATO shooting down incoming Russian missiles over allied airspace.",
-                "Discussions took place during a NATO foreign ministers meeting in Brussels."
-            ]
-        },
-        {
-            "headline": "Russian attack on Kyiv kills 8, wounds 27 and damages German embassy",
-            "summary": "A recent Russian military strike on Kyiv resulted in the deaths of at least 8 people and wounded 27 others. The attack also caused significant infrastructural damage, including parts of the German embassy.",
-            "key_points": [
-                "At least 8 people killed and 27 wounded in Kyiv strike.",
-                "German embassy building suffered damage during the attack.",
-                "Escalation raises further security and diplomatic concerns in Europe."
+                "Sheikh Hasina postpones her planned return.",
+                "Dhaka labels her presence diplomatically contentious.",
+                "Ties between the nations face fresh scrutiny."
             ]
         }
     ],
     "Business": [
         {
-            "headline": "RBI proposes doubling cut-off for wilful defaults",
-            "summary": "The Reserve Bank of India has proposed doubling the threshold limit for classifying borrowers as wilful defaulters. This move aims to streamline regulatory actions and provide better clarity for financial institutions.",
+            "headline": "Anthropic to set up first applied AI lab in India",
+            "summary": "Artificial intelligence startup Anthropic is expanding its global footprint by establishing its first applied AI laboratory in India. This move underscores the country's rising importance as a major hub for technological research and development.",
             "key_points": [
-                "RBI proposes doubling the cut-off threshold for wilful defaults.",
-                "Intends to refine banking regulations and borrower classification.",
-                "Impacts financial institutions and large corporate loan management."
+                "First applied AI lab by Anthropic in India.",
+                "Aims to tap into local tech talent and market growth.",
+                "Highlights India's expanding role in AI research."
             ]
         },
         {
-            "headline": "Jio Platforms, Accenture to pump $480 million into venture",
-            "summary": "Jio Platforms and Accenture have announced plans to invest a combined $480 million into a new technological venture. The partnership focuses on accelerating digital transformation and tech-driven market solutions.",
+            "headline": "Bitcoin falls over 5% as tech giants' warning on quantum computers sparks crypto fears",
+            "summary": "Cryptocurrency markets experienced a downturn as major tech companies issued warnings regarding the future threat of quantum computers to encryption. Bitcoin dropped by over 5% in response to the emerging tech security anxieties.",
             "key_points": [
-                "Combined investment totals $480 million.",
-                "Joint initiative between Jio Platforms and Accenture.",
-                "Aimed at scaling digital capabilities and tech innovations."
-            ]
-        },
-        {
-            "headline": "Fully electric cars outsell petrol in the EU: Which countries lead?",
-            "summary": "Data indicates that fully electric vehicles have surpassed petrol-powered car sales across the European Union. Several member states are spearheading this green transition through adoption incentives.",
-            "key_points": [
-                "EV sales outpace petrol cars in the EU for the first time.",
-                "Driven by aggressive regional green policies and consumer shifts.",
-                "Specific countries are leading the transition with high adoption rates."
+                "Bitcoin price dropped more than 5%.",
+                "Driven by tech warnings on quantum computing risks to encryption.",
+                "Sparks broader crypto market fears."
             ]
         }
     ],
     "Technology": [
         {
-            "headline": "German students build AI wristband that translates sign language into speech",
-            "summary": "Engineering students in Germany have developed an innovative AI-powered wristband capable of translating sign language into spoken words in real time. The assistive device aims to bridge communication gaps for the speech and hearing impaired.",
+            "headline": "Findings Against Meta: EU says Meta failed to curb scam ads; breach could bring 6% fine",
+            "summary": "The European Commission has issued findings against Meta, stating the company failed to adequately protect users from scam advertisements on Facebook and Instagram. The alleged violations could potentially result in substantial fines reaching up to 6% of annual turnover.",
             "key_points": [
-                "Created by German student inventors.",
-                "Translates sign language movements into speech instantly.",
-                "Leverages real-time artificial intelligence processing."
+                "EU targets Meta over insufficient scam ad moderation.",
+                "Concerns affect both Facebook and Instagram platforms.",
+                "Potential penalties could scale up to 6% of global turnover."
             ]
         },
         {
-            "headline": "OpenAI models crack UK's toughest hacking test in five hours",
-            "summary": "Advanced artificial intelligence models developed by OpenAI successfully passed a rigorous UK cybersecurity hacking test in just five hours. The feat highlights both the capability and potential security implications of advanced AI.",
+            "headline": "Trump Defends Nvidia CEO: Trump backs Huang amid chip probe; lawmakers widen export scrutiny",
+            "summary": "Donald Trump has publicly defended Nvidia CEO Jensen Huang as congressional investigations probe the company's export controls and alleged chip smuggling. Meanwhile, lawmakers are widening their scrutiny into sales routed through third-party firms.",
             "key_points": [
-                "OpenAI models cleared advanced UK cybersecurity challenge.",
-                "Test was completed in a record five hours.",
-                "Sparks discussions regarding AI capabilities in cybersecurity."
-            ]
-        },
-        {
-            "headline": "The environmental cost of AI: Can data centres become sustainable?",
-            "summary": "As artificial intelligence adoption accelerates globally, the massive energy consumption and carbon footprint of data centres have come under scrutiny. Experts are evaluating methods to achieve sustainable green operations.",
-            "key_points": [
-                "AI data centres consume unprecedented levels of energy.",
-                "Environmental concerns grow around carbon footprints.",
-                "Industry leaders are exploring renewable energy solutions."
+                "Trump expresses public support for Jensen Huang.",
+                "Congressional inquiries focus on export controls and alleged diversion.",
+                "Lawmakers widen scrutiny on third-party tech sales."
             ]
         }
     ],
     "Entertainment": [
         {
-            "headline": "Spotify Wrapped 2026: Who is the most-streamed artist in the world this year?",
-            "summary": "Spotify has released its annual Wrapped statistics, revealing the top-streamed artists and tracks globally for 2026. The list reflects major shifts in listener preferences and regional music trends.",
+            "headline": "'Ramayana' day 29: Ranbir, Yash film crosses Rs 1,881 cr worldwide",
+            "summary": "The cinematic epic 'Ramayana', starring Ranbir Kapoor and Yash, continues its strong box office run, crossing the Rs 1,881 crore milestone globally. The film achieved this milestone on its 29th day despite ongoing legal and certification discussions.",
             "key_points": [
-                "Global streaming data released for 2026.",
-                "Highlights top artists, tracks, and genre preferences.",
-                "Serves as an annual benchmark for the music industry."
+                "Global box office collection surpasses Rs 1,881 crore.",
+                "Marks day 29 of a stellar theatrical run.",
+                "Features prominent performances by Ranbir Kapoor and Yash."
             ]
         },
         {
-            "headline": "Anurag blames Rs 100 cr club for destroying Bollywood, calls Pan-India scam",
-            "summary": "Filmmaker Anurag has voiced strong criticism against the modern box office chase, claiming that the obsessive focus on the Rs 100 crore club has ruined Bollywood. He also dismissed the Pan-India film trend as a marketing scam.",
+            "headline": "'Gunmaaster G9' day 7 vs 'Yeh Prem Mol Liya': Emraan film closes week one at Rs 20.75 cr",
+            "summary": "Emraan Hashmi's action film 'Gunmaaster G9' wrapped up its first week with collections totaling Rs 20.75 crore. It competes at the box office alongside other releases like 'Yeh Prem Mol Liya' and Ayushmann Khurrana's starrers.",
             "key_points": [
-                "Critique targets the commercial focus on box office milestones.",
-                "Claims creative integrity is suffering due to financial targets.",
-                "Labels modern Pan-India film strategies as misleading."
-            ]
-        },
-        {
-            "headline": "'Panchayat' season 5 set for release: When and where to watch, all you need to know",
-            "summary": "The highly anticipated fifth season of the hit web series 'Panchayat' has officially announced its release details. Fans can expect the return of their favorite rural drama characters on streaming platforms.",
-            "key_points": [
-                "Season 5 release details announced.",
-                "Popularity of the franchise continues to draw massive viewership.",
-                "Streaming platform and launch schedule confirmed."
+                "Week one box office stands at Rs 20.75 crore for the Emraan film.",
+                "Worldwide gross reaches Rs 25.95 crore.",
+                "Faces stiff competition from contemporary romantic and comedy releases."
             ]
         }
     ],
     "Sports": [
         {
-            "headline": "Thomas Family and Career: Thomas wins RBC Heritage; wife supports return",
-            "summary": "Golfer Thomas secured a notable victory at the RBC Heritage, crediting family support and his wife's encouragement for his competitive return. The win marks a significant milestone in his professional career.",
+            "headline": "Woods Finishes Last: Tiger shoots 77 in return; Matt Fitzpatrick leads with 65",
+            "summary": "Tiger Woods struggled in his competitive return, shooting a round of 77 and finishing at the bottom of the leaderboard at the Hero World Challenge. Meanwhile, Matt Fitzpatrick took the tournament lead after firing a solid 65.",
             "key_points": [
-                "Thomas wins the prestigious RBC Heritage tournament.",
-                "Wife's support highlighted as a key factor in his career comeback.",
-                "Celebrates a major professional triumph."
+                "Tiger Woods shoots a 77 in his tournament return.",
+                "Finishes at the bottom of the leaderboard.",
+                "Matt Fitzpatrick claims the lead with an opening 65."
             ]
         },
         {
-            "headline": "Motherhood Shapes Osaka's Career: Parenting reshapes her tennis plans; retirement remains undecided",
-            "summary": "Naomi Osaka has opened up about how motherhood has fundamentally shifted her tennis career trajectory and personal goals. While her future retirement plans remain unconfirmed, parenting remains her top priority.",
+            "headline": "Oregon Signing: Sam Ngata makes commitment official after father’s death; he follows their shared plan",
+            "summary": "Sam Ngata has officially honored his late father's memory by confirming his football commitment to Oregon. The emotional signing follows a shared plan formulated before his father's passing.",
             "key_points": [
-                "Motherhood influences Naomi Osaka's professional decisions.",
-                "Tennis comeback plans balanced with family life.",
-                "Retirement timeline remains undecided."
-            ]
-        },
-        {
-            "headline": "Asia Cup 2025: Indian-origin Jatinder Singh to lead Oman",
-            "summary": "Jatinder Singh, a player of Indian origin, has been appointed to captain the Oman national cricket team for the upcoming Asia Cup. This marks a proud moment for expatriate sports representation.",
-            "key_points": [
-                "Indian-origin cricketer appointed captain of Oman.",
-                "Will lead the team into the Asia Cup tournament.",
-                "Highlights global dispersion and success of cricketing talent."
+                "Sam Ngata finalizes his commitment to play for Oregon.",
+                "Decision fulfills a shared plan with his late father, Haloti Ngata.",
+                "Marks an emotional milestone for the young athlete."
             ]
         }
     ],
     "Science": [
         {
-            "headline": "Wild wolf filmed pulling a submerged crab trap from the sea to steal its bait",
-            "summary": "Researchers captured rare footage of a wild wolf successfully hauling a submerged crab trap out of the coastal sea waters. The animal demonstrated exceptional problem-solving skills to access the bait inside.",
+            "headline": "Super El Niño starves Pacific seabirds and sea lions; disrupts food webs",
+            "summary": "A powerful Super El Niño event is severely disrupting Pacific Ocean food webs, leading to widespread starvation among seabirds and sea lions. Environmental experts warn the climatic phenomenon is lingering longer than initially predicted.",
             "key_points": [
-                "Rare footage documents wild wolf foraging behavior.",
-                "Wolf successfully retrieved a submerged marine crab trap.",
-                "Demonstrates high intelligence and adaptability in coastal wildlife."
+                "Super El Niño impacts marine ecosystems in the Pacific.",
+                "Seabirds and sea lions face food scarcity.",
+                "Disruption threatens delicate marine food webs."
             ]
         },
         {
-            "headline": "Perijove Covid variant spreads to 18 countries with 24 spike protein mutations",
-            "summary": "A new Covid-19 variant, PJ.2.1, featuring numerous spike protein mutations, has been detected across 18 nations. While health agencies are closely monitoring its cellular binding properties, vaccine effectiveness appears stable.",
+            "headline": "Dragon balls are real, at least inside a rare deep-sea creature",
+            "summary": "Scientists have discovered unusual spherical structures inside a rare deep-sea creature, playfully dubbed 'dragon balls' by researchers. The find offers new insights into deep-sea biology and adaptation.",
             "key_points": [
-                "PJ.2.1 variant identified in 18 countries.",
-                "Displays 24 unique spike protein mutations.",
-                "Current vaccines remain effective while health authorities monitor spread."
-            ]
-        },
-        {
-            "headline": "Goats learned to open a food box by copying another goat's technique",
-            "summary": "A scientific study on animal cognition revealed that goats can successfully learn complex tasks, such as opening a food box, purely by observing and copying another goat's method.",
-            "key_points": [
-                "Study highlights social learning capabilities in goats.",
-                "Subjects learned to open food containers via observation.",
-                "Demonstrates cognitive complexity among farm animals."
+                "Sphere-like structures discovered in deep-sea organisms.",
+                "Sparks renewed interest in deep-sea marine biology.",
+                "Shed light on unique biological adaptations."
             ]
         }
     ],
     "Health": [
         {
-            "headline": "Thirteen happiness researchers with about 600 years of combined experience shared secrets to a good life",
-            "summary": "A panel of long-term happiness researchers concluded that deep human connections are vastly more important for a fulfilling life than money or career success. The findings underscore the health and psychological benefits of strong relationships.",
+            "headline": "Europe is not ready for the next pandemic, experts warn",
+            "summary": "Public health experts have warned that European health systems remain insufficiently prepared for a future pandemic. Critical vulnerabilities in supply chains and medical stockpiles continue to pose significant risks.",
             "key_points": [
-                "Combined expertise of 13 researchers analyzed decades of data.",
-                "Human relationships identified as the core driver of happiness.",
-                "Financial success and wealth ranked secondary to emotional well-being."
+                "Experts highlight gaps in European pandemic preparedness.",
+                "Supply chain and stockpile vulnerabilities remain a concern.",
+                "Calls for urgent policy overhauls to strengthen health infrastructure."
             ]
         },
         {
-            "headline": "Even a mild winter can strain your heart, and cardiologists say don't ignore it",
-            "summary": "Cardiologists have issued warnings that even mild winter weather can place unexpected stress on the cardiovascular system. Experts advise individuals to monitor heart health closely during seasonal temperature drops.",
+            "headline": "Shahid Kapoor skips Baingan: Is eggplant really risky, or are you missing out on benefits?",
+            "summary": "A recent lifestyle debate sparked by celebrity dietary choices has brought eggplants under the scanner. Nutritionists weigh in on the potential risks versus the health benefits of including baingan in regular diets.",
             "key_points": [
-                "Mild winter weather poses hidden risks to heart health.",
-                "Cardiologists recommend vigilance and preventive care.",
-                "Temperature shifts can trigger cardiovascular strain."
-            ]
-        },
-        {
-            "headline": "60-year-old woman undergoes surgery to remove liver tumour: Why abdominal pain should not be ignored",
-            "summary": "Doctors successfully performed surgery on a 60-year-old woman to extract a complex liver tumour. Medical professionals emphasized that persistent abdominal pain should never be dismissed as minor discomfort.",
-            "key_points": [
-                "Successful surgical removal of a liver tumour in a 60-year-old patient.",
-                "Emphasizes the danger of ignoring chronic abdominal pain.",
-                "Highlights the importance of early medical diagnosis."
+                "Celebrity diet choices reignite debate over eggplants.",
+                "Experts analyze the nutritional value and potential risks of baingan.",
+                "Encourages informed dietary decision-making."
             ]
         }
     ]
