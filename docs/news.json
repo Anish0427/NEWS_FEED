@@ -1,141 +1,103 @@
 {
     "World": [
         {
-            "headline": "Immigrant households received $264 billion in US welfare benefits, report estimates",
-            "summary": "A recent study estimates that immigrant-headed households in the United States received $264.2 billion in welfare benefits in 2023. The report notes that average costs are significantly higher for immigrant-headed households compared to native-headed ones.",
+            "headline": "US F-16 jet crashes over Hormuz, pilot rescued safely",
+            "summary": "An American F-16 fighter jet went down near Iran in the Hormuz region, prompting a drone boat rescue. US President Donald Trump confirmed that the pilot was safely recovered and is in great shape.",
             "key_points": [
-                "Total welfare benefits reached $264.2 billion in 2023.",
-                "Average costs for immigrant households were 76% higher.",
-                "Findings stem from a recent comprehensive demographic study."
+                "F-16 jet crashed near Iran in the Hormuz strait.",
+                "Pilot was rescued by a drone boat and is in good condition.",
+                "The exact cause of the crash remains unclear."
             ]
         },
         {
-            "headline": "Sheikh Hasina defers return; Dhaka calls her 'unwanted guest' in India",
-            "summary": "Former Bangladeshi Prime Minister Sheikh Hasina has deferred her return, while officials in Dhaka have increasingly referenced her presence in India with tension. The diplomatic situation continues to evolve amid shifting political landscapes.",
+            "headline": "Munitions blast kills five at Russian nuclear research centre",
+            "summary": "A fatal explosion caused by munitions occurred at a Russian nuclear research facility, resulting in five deaths. Authorities are investigating the circumstances surrounding the blast.",
             "key_points": [
-                "Sheikh Hasina postpones her planned return.",
-                "Dhaka labels her presence diplomatically contentious.",
-                "Ties between the nations face fresh scrutiny."
+                "Munitions blast took place at a Russian nuclear research centre.",
+                "Five people were killed in the explosion.",
+                "Incident raises security concerns regarding Russian nuclear facilities."
             ]
         }
     ],
     "Business": [
         {
-            "headline": "Anthropic to set up first applied AI lab in India",
-            "summary": "Artificial intelligence startup Anthropic is expanding its global footprint by establishing its first applied AI laboratory in India. This move underscores the country's rising importance as a major hub for technological research and development.",
+            "headline": "RBI delivers 50 bps repo rate hike, increasing EMI burdens",
+            "summary": "The Reserve Bank of India raised the repo rate by 50 basis points, marking its largest increase in four years. This policy change will directly lead to higher EMIs for existing and new loan holders across the country.",
             "key_points": [
-                "First applied AI lab by Anthropic in India.",
-                "Aims to tap into local tech talent and market growth.",
-                "Highlights India's expanding role in AI research."
+                "RBI increased the repo rate by 50 bps.",
+                "Marked the biggest hike in four years.",
+                "Expected to cause significant rise in loan EMIs for consumers."
             ]
         },
         {
-            "headline": "Bitcoin falls over 5% as tech giants' warning on quantum computers sparks crypto fears",
-            "summary": "Cryptocurrency markets experienced a downturn as major tech companies issued warnings regarding the future threat of quantum computers to encryption. Bitcoin dropped by over 5% in response to the emerging tech security anxieties.",
+            "headline": "Christine Lagarde elected as head of World Economic Forum",
+            "summary": "Christine Lagarde has been officially elected to lead the World Economic Forum, stepping into a prominent role shaping global economic discourse and policy coordination.",
             "key_points": [
-                "Bitcoin price dropped more than 5%.",
-                "Driven by tech warnings on quantum computing risks to encryption.",
-                "Sparks broader crypto market fears."
+                "Christine Lagarde elected as WEF head.",
+                "Role involves guiding international economic collaboration and policy."
             ]
         }
     ],
     "Technology": [
         {
-            "headline": "Findings Against Meta: EU says Meta failed to curb scam ads; breach could bring 6% fine",
-            "summary": "The European Commission has issued findings against Meta, stating the company failed to adequately protect users from scam advertisements on Facebook and Instagram. The alleged violations could potentially result in substantial fines reaching up to 6% of annual turnover.",
+            "headline": "Nvidia CEO Jensen Huang grilled in US Senate hearing over chip smuggling and affair",
+            "summary": "Nvidia CEO Jensen Huang faced intense questioning during a US Senate hearing concerning chip smuggling to China. Lawmakers also questioned him regarding personal matters, including his relationship with Alice Huang.",
             "key_points": [
-                "EU targets Meta over insufficient scam ad moderation.",
-                "Concerns affect both Facebook and Instagram platforms.",
-                "Potential penalties could scale up to 6% of global turnover."
+                "Jensen Huang testified before a US Senate panel.",
+                "Faced inquiries regarding AI chip smuggling restrictions to China.",
+                "Questions also touched upon personal conduct and executive accountability."
             ]
         },
         {
-            "headline": "Trump Defends Nvidia CEO: Trump backs Huang amid chip probe; lawmakers widen export scrutiny",
-            "summary": "Donald Trump has publicly defended Nvidia CEO Jensen Huang as congressional investigations probe the company's export controls and alleged chip smuggling. Meanwhile, lawmakers are widening their scrutiny into sales routed through third-party firms.",
+            "headline": "EU ban on sexualised AI deepfakes takes effect",
+            "summary": "The European Union has officially implemented a ban targeting sexualised AI deepfakes, establishing stricter penalties and compliance measures for digital platforms hosting synthetic media.",
             "key_points": [
-                "Trump expresses public support for Jensen Huang.",
-                "Congressional inquiries focus on export controls and alleged diversion.",
-                "Lawmakers widen scrutiny on third-party tech sales."
+                "EU-wide ban on sexualised AI deepfakes comes into force.",
+                "Aims to curb non-consensual synthetic media and protect individuals.",
+                "Imposes heavy regulatory oversight on digital platforms."
             ]
         }
     ],
     "Entertainment": [
         {
-            "headline": "'Ramayana' day 29: Ranbir, Yash film crosses Rs 1,881 cr worldwide",
-            "summary": "The cinematic epic 'Ramayana', starring Ranbir Kapoor and Yash, continues its strong box office run, crossing the Rs 1,881 crore milestone globally. The film achieved this milestone on its 29th day despite ongoing legal and certification discussions.",
+            "headline": "Spotify Wrapped 2026 reveals world's most-streamed artists",
+            "summary": "Spotify has released its annual Wrapped analytics for 2026, highlighting the top-performing musicians and most-streamed tracks globally across the streaming platform.",
             "key_points": [
-                "Global box office collection surpasses Rs 1,881 crore.",
-                "Marks day 29 of a stellar theatrical run.",
-                "Features prominent performances by Ranbir Kapoor and Yash."
-            ]
-        },
-        {
-            "headline": "'Gunmaaster G9' day 7 vs 'Yeh Prem Mol Liya': Emraan film closes week one at Rs 20.75 cr",
-            "summary": "Emraan Hashmi's action film 'Gunmaaster G9' wrapped up its first week with collections totaling Rs 20.75 crore. It competes at the box office alongside other releases like 'Yeh Prem Mol Liya' and Ayushmann Khurrana's starrers.",
-            "key_points": [
-                "Week one box office stands at Rs 20.75 crore for the Emraan film.",
-                "Worldwide gross reaches Rs 25.95 crore.",
-                "Faces stiff competition from contemporary romantic and comedy releases."
+                "Spotify Wrapped 2026 officially launched globally.",
+                "Highlights top artists, albums, and tracks of the year.",
+                "Provides individualized listening stats for millions of users."
             ]
         }
     ],
     "Sports": [
         {
-            "headline": "Woods Finishes Last: Tiger shoots 77 in return; Matt Fitzpatrick leads with 65",
-            "summary": "Tiger Woods struggled in his competitive return, shooting a round of 77 and finishing at the bottom of the leaderboard at the Hero World Challenge. Meanwhile, Matt Fitzpatrick took the tournament lead after firing a solid 65.",
+            "headline": "Asia Cup 2025: Jatinder Singh to lead Oman squad",
+            "summary": "Indian-origin cricketer Jatinder Singh has been appointed to captain the Oman national cricket team for the upcoming Asia Cup 2025 tournament.",
             "key_points": [
-                "Tiger Woods shoots a 77 in his tournament return.",
-                "Finishes at the bottom of the leaderboard.",
-                "Matt Fitzpatrick claims the lead with an opening 65."
-            ]
-        },
-        {
-            "headline": "Oregon Signing: Sam Ngata makes commitment official after father’s death; he follows their shared plan",
-            "summary": "Sam Ngata has officially honored his late father's memory by confirming his football commitment to Oregon. The emotional signing follows a shared plan formulated before his father's passing.",
-            "key_points": [
-                "Sam Ngata finalizes his commitment to play for Oregon.",
-                "Decision fulfills a shared plan with his late father, Haloti Ngata.",
-                "Marks an emotional milestone for the young athlete."
+                "Jatinder Singh named captain of Oman for Asia Cup 2025.",
+                "Highlights the growing presence of Indian-origin talent in international cricket."
             ]
         }
     ],
     "Science": [
         {
-            "headline": "Super El Niño starves Pacific seabirds and sea lions; disrupts food webs",
-            "summary": "A powerful Super El Niño event is severely disrupting Pacific Ocean food webs, leading to widespread starvation among seabirds and sea lions. Environmental experts warn the climatic phenomenon is lingering longer than initially predicted.",
+            "headline": "Archaeologists uncover royal tombs with scores of dead in Mayan site",
+            "summary": "Researchers exploring a Mayan archaeological site have discovered royal tombs containing numerous remains, shedding new light on ancient burial customs and dynastic history.",
             "key_points": [
-                "Super El Niño impacts marine ecosystems in the Pacific.",
-                "Seabirds and sea lions face food scarcity.",
-                "Disruption threatens delicate marine food webs."
-            ]
-        },
-        {
-            "headline": "Dragon balls are real, at least inside a rare deep-sea creature",
-            "summary": "Scientists have discovered unusual spherical structures inside a rare deep-sea creature, playfully dubbed 'dragon balls' by researchers. The find offers new insights into deep-sea biology and adaptation.",
-            "key_points": [
-                "Sphere-like structures discovered in deep-sea organisms.",
-                "Sparks renewed interest in deep-sea marine biology.",
-                "Shed light on unique biological adaptations."
+                "Major archaeological discovery at a Mayan historical site.",
+                "Uncovered royal tombs containing scores of human remains.",
+                "Provides valuable insights into ancient Mayan civilization and leadership."
             ]
         }
     ],
     "Health": [
         {
-            "headline": "Europe is not ready for the next pandemic, experts warn",
-            "summary": "Public health experts have warned that European health systems remain insufficiently prepared for a future pandemic. Critical vulnerabilities in supply chains and medical stockpiles continue to pose significant risks.",
+            "headline": "US plans to establish federal definitions for ultra-processed foods",
+            "summary": "The United States administration is preparing to introduce the first federal definition for ultra-processed foods, outlining exemptions for specific items like certain yogurts and trail mixes.",
             "key_points": [
-                "Experts highlight gaps in European pandemic preparedness.",
-                "Supply chain and stockpile vulnerabilities remain a concern.",
-                "Calls for urgent policy overhauls to strengthen health infrastructure."
-            ]
-        },
-        {
-            "headline": "Shahid Kapoor skips Baingan: Is eggplant really risky, or are you missing out on benefits?",
-            "summary": "A recent lifestyle debate sparked by celebrity dietary choices has brought eggplants under the scanner. Nutritionists weigh in on the potential risks versus the health benefits of including baingan in regular diets.",
-            "key_points": [
-                "Celebrity diet choices reignite debate over eggplants.",
-                "Experts analyze the nutritional value and potential risks of baingan.",
-                "Encourages informed dietary decision-making."
+                "US government moves to officially define ultra-processed foods.",
+                "Certain items like specific yogurts and trail mixes expected to be exempt.",
+                "Aim is to better regulate dietary guidelines and consumer health education."
             ]
         }
     ]
