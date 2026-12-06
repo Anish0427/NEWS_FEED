@@ -1,103 +1,141 @@
 {
     "World": [
         {
-            "headline": "US F-16 jet crashes over Hormuz, pilot rescued safely",
-            "summary": "An American F-16 fighter jet went down near Iran in the Hormuz region, prompting a drone boat rescue. US President Donald Trump confirmed that the pilot was safely recovered and is in great shape.",
+            "headline": "US F-16 downed by friendly fire? Military probes crash near Strait of Hormuz",
+            "summary": "The US military is investigating a potential friendly fire incident after an F-16 crashed near the Strait of Hormuz. Officials report the pilot is in good shape following the rescue operation.",
             "key_points": [
-                "F-16 jet crashed near Iran in the Hormuz strait.",
-                "Pilot was rescued by a drone boat and is in good condition.",
-                "The exact cause of the crash remains unclear."
+                "Investigation launched into possible friendly fire.",
+                "Crash occurred near the Strait of Hormuz.",
+                "Pilot survived and is reported to be in good condition."
             ]
         },
         {
-            "headline": "Munitions blast kills five at Russian nuclear research centre",
-            "summary": "A fatal explosion caused by munitions occurred at a Russian nuclear research facility, resulting in five deaths. Authorities are investigating the circumstances surrounding the blast.",
+            "headline": "EU says recent Russian attacks on Ukraine could amount to war crimes",
+            "summary": "The European Union has condemned intensified Russian aerial attacks targeting Ukraine's energy network and infrastructure ahead of winter. Officials state these systematic strikes may constitute war crimes.",
             "key_points": [
-                "Munitions blast took place at a Russian nuclear research centre.",
-                "Five people were killed in the explosion.",
-                "Incident raises security concerns regarding Russian nuclear facilities."
+                "Intensified Russian aerial attacks target Ukrainian energy networks.",
+                "EU warns attacks could amount to war crimes.",
+                "Strikes occur as winter conditions set in."
             ]
         }
     ],
     "Business": [
         {
-            "headline": "RBI delivers 50 bps repo rate hike, increasing EMI burdens",
-            "summary": "The Reserve Bank of India raised the repo rate by 50 basis points, marking its largest increase in four years. This policy change will directly lead to higher EMIs for existing and new loan holders across the country.",
+            "headline": "SpiceJet posts Rs 705 crore loss in March quarter; auditor flags survival concerns",
+            "summary": "SpiceJet reported a massive standalone loss of Rs 705 crore for the March quarter, pushing its annual losses to Rs 1,842.76 crore. Auditors and financial observers have raised serious flags regarding the airline's future viability.",
             "key_points": [
-                "RBI increased the repo rate by 50 bps.",
-                "Marked the biggest hike in four years.",
-                "Expected to cause significant rise in loan EMIs for consumers."
+                "March quarter standalone loss stands at Rs 705 crore.",
+                "Total annual loss for FY26 reaches Rs 1,842.76 crore.",
+                "Auditors raise red flags over the airline's survival."
             ]
         },
         {
-            "headline": "Christine Lagarde elected as head of World Economic Forum",
-            "summary": "Christine Lagarde has been officially elected to lead the World Economic Forum, stepping into a prominent role shaping global economic discourse and policy coordination.",
+            "headline": "Indian stocks set to surge in 2027? Nifty could touch at 28,500, says Goldman Sachs",
+            "summary": "Global financial firm Goldman Sachs has projected a bullish outlook for Indian equities, estimating that the Nifty index could touch 28,500 by 2027. The forecast highlights continued strong investor interest and robust economic fundamentals.",
             "key_points": [
-                "Christine Lagarde elected as WEF head.",
-                "Role involves guiding international economic collaboration and policy."
+                "Goldman Sachs forecasts a bullish market for Indian stocks.",
+                "Nifty index projected to reach 28,500 by 2027.",
+                "Highlights strong domestic economic fundamentals."
             ]
         }
     ],
     "Technology": [
         {
-            "headline": "Nvidia CEO Jensen Huang grilled in US Senate hearing over chip smuggling and affair",
-            "summary": "Nvidia CEO Jensen Huang faced intense questioning during a US Senate hearing concerning chip smuggling to China. Lawmakers also questioned him regarding personal matters, including his relationship with Alice Huang.",
+            "headline": "Accepted all security norms of India, awaiting nod: Starlink",
+            "summary": "Satellite internet provider Starlink has stated that it has fully complied with all Indian security norms and is currently awaiting regulatory approval to launch its commercial services in the country.",
             "key_points": [
-                "Jensen Huang testified before a US Senate panel.",
-                "Faced inquiries regarding AI chip smuggling restrictions to China.",
-                "Questions also touched upon personal conduct and executive accountability."
+                "Starlink claims full compliance with Indian security norms.",
+                "Awaiting final regulatory approval from authorities.",
+                "Prepares for upcoming commercial rollout."
             ]
         },
         {
             "headline": "EU ban on sexualised AI deepfakes takes effect",
-            "summary": "The European Union has officially implemented a ban targeting sexualised AI deepfakes, establishing stricter penalties and compliance measures for digital platforms hosting synthetic media.",
+            "summary": "The European Union has officially enforced a new regulatory ban targeting non-consensual sexualised AI deepfakes. The move aims to curb online harassment and the misuse of generative artificial intelligence.",
             "key_points": [
-                "EU-wide ban on sexualised AI deepfakes comes into force.",
-                "Aims to curb non-consensual synthetic media and protect individuals.",
-                "Imposes heavy regulatory oversight on digital platforms."
+                "EU implements a ban on sexualised AI deepfakes.",
+                "Aim is to combat online harassment and misuse of generative tech.",
+                "Strict penalties expected for non-compliance."
             ]
         }
     ],
     "Entertainment": [
         {
-            "headline": "Spotify Wrapped 2026 reveals world's most-streamed artists",
-            "summary": "Spotify has released its annual Wrapped analytics for 2026, highlighting the top-performing musicians and most-streamed tracks globally across the streaming platform.",
+            "headline": "Salman Khan, Shah Rukh Khan and Amitabh Bachchan's Mumbai homes under tighter security",
+            "summary": "Mumbai police have ramped up security around the iconic residences of Bollywood superstars Salman Khan, Shah Rukh Khan, and Amitabh Bachchan. The precautionary measure follows recent security assessments and threat perceptions.",
             "key_points": [
-                "Spotify Wrapped 2026 officially launched globally.",
-                "Highlights top artists, albums, and tracks of the year.",
-                "Provides individualized listening stats for millions of users."
+                "Enhanced security deployed around top Bollywood stars' homes.",
+                "Affects residences of Salman Khan, Shah Rukh Khan, and Amitabh Bachchan.",
+                "Implemented as a precautionary police measure."
+            ]
+        },
+        {
+            "headline": "'Mayan Chapter 2' officially announced after first film's success",
+            "summary": "Following the box office success of the original movie, makers have officially greenlit 'Mayan Chapter 2'. Pre-production is already underway, promising a grander cinematic scale for the sequel.",
+            "key_points": [
+                "Sequel 'Mayan Chapter 2' officially announced.",
+                "Greenlit following the success of the first film.",
+                "Pre-production is currently underway."
             ]
         }
     ],
     "Sports": [
         {
-            "headline": "Asia Cup 2025: Jatinder Singh to lead Oman squad",
-            "summary": "Indian-origin cricketer Jatinder Singh has been appointed to captain the Oman national cricket team for the upcoming Asia Cup 2025 tournament.",
+            "headline": "Gulveer Singh, Vithya Ramraj win TOISA 2026 honours in Athletics after record-breaking seasons",
+            "summary": "Athletes Gulveer Singh and Vithya Ramraj have been honored at TOISA 2026 for their stellar, record-breaking performances in track and field. Their achievements mark a high point for Indian athletics on the competitive stage.",
             "key_points": [
-                "Jatinder Singh named captain of Oman for Asia Cup 2025.",
-                "Highlights the growing presence of Indian-origin talent in international cricket."
+                "Gulveer Singh and Vithya Ramraj win TOISA 2026 awards.",
+                "Honored for record-breaking seasons in athletics.",
+                "Recognizes excellence in Indian track and field."
+            ]
+        },
+        {
+            "headline": "Sri Lanka parliament passes law to pave way for new cricket administration",
+            "summary": "Sri Lanka's parliament has passed a new legislative bill aimed at overhauling the country's cricket administration. The move follows persistent corruption allegations and seeks to restore governance integrity to the sport.",
+            "key_points": [
+                "Sri Lankan parliament passes cricket administration reform bill.",
+                "Aims to address corruption allegations in the sport.",
+                "Seeks to overhaul and restore governing integrity."
             ]
         }
     ],
     "Science": [
         {
-            "headline": "Archaeologists uncover royal tombs with scores of dead in Mayan site",
-            "summary": "Researchers exploring a Mayan archaeological site have discovered royal tombs containing numerous remains, shedding new light on ancient burial customs and dynastic history.",
+            "headline": "Texas researchers turn discarded oyster shells into coastal protection",
+            "summary": "Researchers in Texas have developed an innovative method to repurpose discarded oyster shells into natural coastal barriers. This sustainable approach helps mitigate erosion and protects local marine ecosystems.",
             "key_points": [
-                "Major archaeological discovery at a Mayan historical site.",
-                "Uncovered royal tombs containing scores of human remains.",
-                "Provides valuable insights into ancient Mayan civilization and leadership."
+                "Texas researchers recycle discarded oyster shells.",
+                "Shells are used to build natural coastal barriers.",
+                "Aids in erosion control and marine ecosystem protection."
+            ]
+        },
+        {
+            "headline": "3,700-year-old skeletons reveal ancient Indonesians removed teeth to bond",
+            "summary": "Anthropological findings from 3,700-year-old skeletal remains in Indonesia indicate an ancient cultural practice of intentional tooth removal. Researchers suggest these modifications served social bonding and ritualistic purposes.",
+            "key_points": [
+                "Discovery made from 3,700-year-old Indonesian skeletons.",
+                "Reveals intentional removal of teeth as an ancient practice.",
+                "Indicates cultural significance tied to social bonding."
             ]
         }
     ],
     "Health": [
         {
-            "headline": "US plans to establish federal definitions for ultra-processed foods",
-            "summary": "The United States administration is preparing to introduce the first federal definition for ultra-processed foods, outlining exemptions for specific items like certain yogurts and trail mixes.",
+            "headline": "Up all night, every night: Could years of working the night shift quietly affect prostate health?",
+            "summary": "Recent health discussions highlight the potential long-term impacts of chronic night shift work on men's health. Medical experts suggest that circadian rhythm disruptions over years could pose silent risks to prostate well-being.",
             "key_points": [
-                "US government moves to officially define ultra-processed foods.",
-                "Certain items like specific yogurts and trail mixes expected to be exempt.",
-                "Aim is to better regulate dietary guidelines and consumer health education."
+                "Examines long-term effects of chronic night shift work.",
+                "Focuses on potential risks to men's prostate health.",
+                "Highlights the impact of circadian rhythm disruptions."
+            ]
+        },
+        {
+            "headline": "Lung cancer is not just a smoker's disease: Why a stubborn cough deserves a doctor's visit",
+            "summary": "Health advocates are raising awareness that lung cancer can affect non-smokers as well. Medical professionals emphasize that persistent, stubborn coughs should never be ignored and warrant a timely checkup.",
+            "key_points": [
+                "Lung cancer can develop in individuals who do not smoke.",
+                "Persistent or stubborn coughs serve as a key warning sign.",
+                "Early medical consultation is strongly advised."
             ]
         }
     ]
