@@ -1,141 +1,87 @@
 {
     "World": [
         {
-            "headline": "US F-16 downed by friendly fire? Military probes crash near Strait of Hormuz",
-            "summary": "The US military is investigating a potential friendly fire incident after an F-16 crashed near the Strait of Hormuz. Officials report the pilot is in good shape following the rescue operation.",
+            "headline": "Trump bars South Africa from G20 summit as nearly two-year diplomatic rift widens",
+            "summary": "President Trump has barred South Africa from the upcoming G20 summit, intensifying an already strained diplomatic relationship between the nations. The exclusion highlights ongoing friction over various geopolitical policies and past grievances.",
             "key_points": [
-                "Investigation launched into possible friendly fire.",
-                "Crash occurred near the Strait of Hormuz.",
-                "Pilot survived and is reported to be in good condition."
+                "South Africa has been officially excluded from the G20 summit by the US.",
+                "The decision reflects a widening diplomatic rift between the two countries over the past two years.",
+                "Geopolitical tensions and policy disagreements are central to the exclusion."
             ]
         },
         {
-            "headline": "EU says recent Russian attacks on Ukraine could amount to war crimes",
-            "summary": "The European Union has condemned intensified Russian aerial attacks targeting Ukraine's energy network and infrastructure ahead of winter. Officials state these systematic strikes may constitute war crimes.",
+            "headline": "Massive 2,000kg car bomb used in Pakistan mine attack that killed nine",
+            "summary": "A devastating attack utilizing a massive 2,000kg car bomb in Pakistan has left nine people dead. Authorities are investigating the group behind the violence, which has roots tracing back to Syria.",
             "key_points": [
-                "Intensified Russian aerial attacks target Ukrainian energy networks.",
-                "EU warns attacks could amount to war crimes.",
-                "Strikes occur as winter conditions set in."
+                "A 2,000kg car bomb was detonated in a deadly mine attack in Pakistan.",
+                "The incident resulted in nine fatalities.",
+                "Security forces are probing the origins and motives of the militant group involved."
             ]
         }
     ],
     "Business": [
         {
-            "headline": "SpiceJet posts Rs 705 crore loss in March quarter; auditor flags survival concerns",
-            "summary": "SpiceJet reported a massive standalone loss of Rs 705 crore for the March quarter, pushing its annual losses to Rs 1,842.76 crore. Auditors and financial observers have raised serious flags regarding the airline's future viability.",
+            "headline": "Bitcoin sinks to near three-year low: Why Warren Buffett never believed in crypto",
+            "summary": "Bitcoin has plummeted to near a three-year low, renewing scrutiny over its market valuation and safety. Warren Buffett's enduring skepticism is back in the spotlight, as he has long argued that cryptocurrencies lack intrinsic value compared to traditional income-generating assets.",
             "key_points": [
-                "March quarter standalone loss stands at Rs 705 crore.",
-                "Total annual loss for FY26 reaches Rs 1,842.76 crore.",
-                "Auditors raise red flags over the airline's survival."
-            ]
-        },
-        {
-            "headline": "Indian stocks set to surge in 2027? Nifty could touch at 28,500, says Goldman Sachs",
-            "summary": "Global financial firm Goldman Sachs has projected a bullish outlook for Indian equities, estimating that the Nifty index could touch 28,500 by 2027. The forecast highlights continued strong investor interest and robust economic fundamentals.",
-            "key_points": [
-                "Goldman Sachs forecasts a bullish market for Indian stocks.",
-                "Nifty index projected to reach 28,500 by 2027.",
-                "Highlights strong domestic economic fundamentals."
+                "Bitcoin values have dropped significantly to a near three-year low.",
+                "Warren Buffett has consistently avoided crypto due to its lack of intrinsic value.",
+                "Buffett favors traditional investments that offer steady, predictable earnings streams."
             ]
         }
     ],
     "Technology": [
         {
-            "headline": "Accepted all security norms of India, awaiting nod: Starlink",
-            "summary": "Satellite internet provider Starlink has stated that it has fully complied with all Indian security norms and is currently awaiting regulatory approval to launch its commercial services in the country.",
+            "headline": "GTA VI: How a game rewrote entertainment history",
+            "summary": "After a 13-year wait, Grand Theft Auto VI launched and shattered industry records. It earned more on its opening day than major Hollywood blockbusters achieve throughout their entire theatrical runs.",
             "key_points": [
-                "Starlink claims full compliance with Indian security norms.",
-                "Awaiting final regulatory approval from authorities.",
-                "Prepares for upcoming commercial rollout."
-            ]
-        },
-        {
-            "headline": "EU ban on sexualised AI deepfakes takes effect",
-            "summary": "The European Union has officially enforced a new regulatory ban targeting non-consensual sexualised AI deepfakes. The move aims to curb online harassment and the misuse of generative artificial intelligence.",
-            "key_points": [
-                "EU implements a ban on sexualised AI deepfakes.",
-                "Aim is to combat online harassment and misuse of generative tech.",
-                "Strict penalties expected for non-compliance."
+                "GTA VI took 13 years of development before finally launching.",
+                "The game surpassed the entire theatrical run earnings of major Hollywood films on launch day alone.",
+                "The release marks a historic milestone in the entertainment industry."
             ]
         }
     ],
     "Entertainment": [
         {
-            "headline": "Salman Khan, Shah Rukh Khan and Amitabh Bachchan's Mumbai homes under tighter security",
-            "summary": "Mumbai police have ramped up security around the iconic residences of Bollywood superstars Salman Khan, Shah Rukh Khan, and Amitabh Bachchan. The precautionary measure follows recent security assessments and threat perceptions.",
+            "headline": "Drummer Kevin Godley passes away at 81",
+            "summary": "Renowned musician and 10cc songwriter and drummer Kevin Godley has died at the age of 81. Tributes have poured in from across the music community remembering his artistic contributions.",
             "key_points": [
-                "Enhanced security deployed around top Bollywood stars' homes.",
-                "Affects residences of Salman Khan, Shah Rukh Khan, and Amitabh Bachchan.",
-                "Implemented as a precautionary police measure."
-            ]
-        },
-        {
-            "headline": "'Mayan Chapter 2' officially announced after first film's success",
-            "summary": "Following the box office success of the original movie, makers have officially greenlit 'Mayan Chapter 2'. Pre-production is already underway, promising a grander cinematic scale for the sequel.",
-            "key_points": [
-                "Sequel 'Mayan Chapter 2' officially announced.",
-                "Greenlit following the success of the first film.",
-                "Pre-production is currently underway."
+                "Kevin Godley passed away at the age of 81.",
+                "He was widely known as a talented songwriter and drummer for the band 10cc.",
+                "The music world mourns the loss of the iconic artist."
             ]
         }
     ],
     "Sports": [
         {
-            "headline": "Gulveer Singh, Vithya Ramraj win TOISA 2026 honours in Athletics after record-breaking seasons",
-            "summary": "Athletes Gulveer Singh and Vithya Ramraj have been honored at TOISA 2026 for their stellar, record-breaking performances in track and field. Their achievements mark a high point for Indian athletics on the competitive stage.",
+            "headline": "Age fraud allegations rock Bihar cricket: Yuvraj, Ritvij among six players suspended",
+            "summary": "Bihar cricket has been hit by age fraud allegations resulting in the suspension of six players, including Yuvraj and Ritvij. Yuvraj recently represented Bihar in a BCCI-organized Cooch Behar Trophy match.",
             "key_points": [
-                "Gulveer Singh and Vithya Ramraj win TOISA 2026 awards.",
-                "Honored for record-breaking seasons in athletics.",
-                "Recognizes excellence in Indian track and field."
-            ]
-        },
-        {
-            "headline": "Sri Lanka parliament passes law to pave way for new cricket administration",
-            "summary": "Sri Lanka's parliament has passed a new legislative bill aimed at overhauling the country's cricket administration. The move follows persistent corruption allegations and seeks to restore governance integrity to the sport.",
-            "key_points": [
-                "Sri Lankan parliament passes cricket administration reform bill.",
-                "Aims to address corruption allegations in the sport.",
-                "Seeks to overhaul and restore governing integrity."
+                "Six cricket players in Bihar have been suspended amid age fraud allegations.",
+                "Player Yuvraj recently participated in a BCCI-organized Cooch Behar Trophy match against Uttarakhand.",
+                "The scandal deals a heavy blow to regional cricket administration and fair play."
             ]
         }
     ],
     "Science": [
         {
-            "headline": "Texas researchers turn discarded oyster shells into coastal protection",
-            "summary": "Researchers in Texas have developed an innovative method to repurpose discarded oyster shells into natural coastal barriers. This sustainable approach helps mitigate erosion and protects local marine ecosystems.",
+            "headline": "Dinosaur bones found in Wyoming quarry up for auction for up to $9 million",
+            "summary": "A remarkably well-preserved 21-foot Stegosaurus named Rocky, discovered in a Wyoming quarry in 2023, is heading to auction. Experts estimate the fossil could fetch up to $9 million.",
             "key_points": [
-                "Texas researchers recycle discarded oyster shells.",
-                "Shells are used to build natural coastal barriers.",
-                "Aids in erosion control and marine ecosystem protection."
-            ]
-        },
-        {
-            "headline": "3,700-year-old skeletons reveal ancient Indonesians removed teeth to bond",
-            "summary": "Anthropological findings from 3,700-year-old skeletal remains in Indonesia indicate an ancient cultural practice of intentional tooth removal. Researchers suggest these modifications served social bonding and ritualistic purposes.",
-            "key_points": [
-                "Discovery made from 3,700-year-old Indonesian skeletons.",
-                "Reveals intentional removal of teeth as an ancient practice.",
-                "Indicates cultural significance tied to social bonding."
+                "A 21-foot Stegosaurus named Rocky was discovered in Wyoming in 2023.",
+                "The complete dinosaur skeleton is now slated for public auction.",
+                "Estimated auction values range up to $9 million."
             ]
         }
     ],
     "Health": [
         {
-            "headline": "Up all night, every night: Could years of working the night shift quietly affect prostate health?",
-            "summary": "Recent health discussions highlight the potential long-term impacts of chronic night shift work on men's health. Medical experts suggest that circadian rhythm disruptions over years could pose silent risks to prostate well-being.",
+            "headline": "Always tired and told to take iron? Why tablets alone won't fix India's anaemia problem",
+            "summary": "Health experts highlight that simply taking iron supplements is insufficient to tackle India's widespread anaemia crisis. Dietary factors, underlying infections, and holistic nutritional approaches must be addressed for effective treatment.",
             "key_points": [
-                "Examines long-term effects of chronic night shift work.",
-                "Focuses on potential risks to men's prostate health.",
-                "Highlights the impact of circadian rhythm disruptions."
-            ]
-        },
-        {
-            "headline": "Lung cancer is not just a smoker's disease: Why a stubborn cough deserves a doctor's visit",
-            "summary": "Health advocates are raising awareness that lung cancer can affect non-smokers as well. Medical professionals emphasize that persistent, stubborn coughs should never be ignored and warrant a timely checkup.",
-            "key_points": [
-                "Lung cancer can develop in individuals who do not smoke.",
-                "Persistent or stubborn coughs serve as a key warning sign.",
-                "Early medical consultation is strongly advised."
+                "Iron tablets alone fail to comprehensively resolve India's pervasive anaemia issue.",
+                "Medical experts emphasize the need to address underlying dietary and health causes.",
+                "A holistic approach to nutrition is vital for effective long-term management."
             ]
         }
     ]
