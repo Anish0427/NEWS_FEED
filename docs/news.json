@@ -1,87 +1,141 @@
 {
     "World": [
         {
-            "headline": "Trump bars South Africa from G20 summit as nearly two-year diplomatic rift widens",
-            "summary": "President Trump has barred South Africa from the upcoming G20 summit, intensifying an already strained diplomatic relationship between the nations. The exclusion highlights ongoing friction over various geopolitical policies and past grievances.",
+            "headline": "Cabinet approves ₹30,000 crore plans and new heritage policy",
+            "summary": "The Indian Cabinet has approved comprehensive plans worth ₹30,000 crore under Sagarmala 2.0 to boost infrastructure. Additionally, a new national heritage policy has been introduced targeting ₹10,000 crore in economic value.",
             "key_points": [
-                "South Africa has been officially excluded from the G20 summit by the US.",
-                "The decision reflects a widening diplomatic rift between the two countries over the past two years.",
-                "Geopolitical tensions and policy disagreements are central to the exclusion."
+                "Sagarmala 2.0 gets ₹30,000 crore funding for major coastal security and infrastructure development.",
+                "Heritage policy targets ₹10,000 crore to unlock heritage tourism.",
+                "Aims to enhance maritime logistics and connectivity from an Indian perspective."
             ]
         },
         {
-            "headline": "Massive 2,000kg car bomb used in Pakistan mine attack that killed nine",
-            "summary": "A devastating attack utilizing a massive 2,000kg car bomb in Pakistan has left nine people dead. Authorities are investigating the group behind the violence, which has roots tracing back to Syria.",
+            "headline": "Far-right parties make major gains in European elections and state governance",
+            "summary": "Far-right and right-wing parties have secured unprecedented victories in European states like Germany and Spain. The political shift signals a growing 'remigration' and nationalist wave across Europe.",
             "key_points": [
-                "A 2,000kg car bomb was detonated in a deadly mine attack in Pakistan.",
-                "The incident resulted in nine fatalities.",
-                "Security forces are probing the origins and motives of the militant group involved."
+                "Far-right AfD takes state power in Germany for the first time since WWII.",
+                "European liberal policies are shifting toward stricter migration controls.",
+                "Potential policy shifts could impact international student and diaspora communities globally."
             ]
         }
     ],
     "Business": [
         {
-            "headline": "Bitcoin sinks to near three-year low: Why Warren Buffett never believed in crypto",
-            "summary": "Bitcoin has plummeted to near a three-year low, renewing scrutiny over its market valuation and safety. Warren Buffett's enduring skepticism is back in the spotlight, as he has long argued that cryptocurrencies lack intrinsic value compared to traditional income-generating assets.",
+            "headline": "ADB raises India's FY27 GDP forecast to 7.1%",
+            "summary": "Providing a fresh boost to India's growth outlook, the Asian Development Bank (ADB) has raised India's GDP forecast for FY27 to 7.1%. Softening crude oil prices and robust domestic demand contributed to the upward revision.",
             "key_points": [
-                "Bitcoin values have dropped significantly to a near three-year low.",
-                "Warren Buffett has consistently avoided crypto due to its lack of intrinsic value.",
-                "Buffett favors traditional investments that offer steady, predictable earnings streams."
+                "ADB upgrades India's FY27 GDP forecast to 7.1%.",
+                "Driven by strong domestic economic indicators and softening global crude prices.",
+                "Reflects strong economic resilience amidst global trade volatilities."
+            ]
+        },
+        {
+            "headline": "GQG sells 3% stake in Adani Power for over ₹10,000 crore",
+            "summary": "Global investment firm GQG Partners has divested a 3% stake in Adani Power through open market transactions. The block deal amounted to over ₹10,000 crore, drawing significant attention from market analysts.",
+            "key_points": [
+                "GQG Partners sells a 3% stake in Adani Power.",
+                "Transaction value exceeds ₹10,000 crore.",
+                "Highlights ongoing portfolio realignments by major institutional investors in Indian equities."
             ]
         }
     ],
     "Technology": [
         {
-            "headline": "GTA VI: How a game rewrote entertainment history",
-            "summary": "After a 13-year wait, Grand Theft Auto VI launched and shattered industry records. It earned more on its opening day than major Hollywood blockbusters achieve throughout their entire theatrical runs.",
+            "headline": "Spotify cuts 5% of staff globally and plans further job reductions",
+            "summary": "Music streaming giant Spotify has announced it is cutting 5% of its global workforce, with an additional 250 job cuts planned for next year. The leadership emphasizes structural efficiency to navigate future economic landscapes.",
             "key_points": [
-                "GTA VI took 13 years of development before finally launching.",
-                "The game surpassed the entire theatrical run earnings of major Hollywood films on launch day alone.",
-                "The release marks a historic milestone in the entertainment industry."
+                "Spotify cuts 5% of its workforce immediately.",
+                "An additional 250 layoffs planned for the upcoming year.",
+                "Reflects broader tech industry trends toward lean operations and cost optimization."
+            ]
+        },
+        {
+            "headline": "Anthropic restricts Claude AI from breaking encryption",
+            "summary": "AI research firm Anthropic has updated its safety guidelines to explicitly ban the use of its Claude AI models for breaking encryption. The measure is designed to curb potential cybersecurity vulnerabilities and misuse.",
+            "key_points": [
+                "Anthropic updates policy to prohibit encryption-breaking prompts.",
+                "Aims to prevent malicious exploitation of advanced code generation.",
+                "Highlights intensifying regulatory and ethical oversight in generative AI."
             ]
         }
     ],
     "Entertainment": [
         {
-            "headline": "Drummer Kevin Godley passes away at 81",
-            "summary": "Renowned musician and 10cc songwriter and drummer Kevin Godley has died at the age of 81. Tributes have poured in from across the music community remembering his artistic contributions.",
+            "headline": "Comic legend Frank Miller passes away at age 69",
+            "summary": "Renowned comic book author and artist Frank Miller, celebrated for transforming iconic franchises like 'Batman', 'Sin City', and '300', has died at 69. His gritty storytelling style permanently reshaped modern pop culture.",
             "key_points": [
-                "Kevin Godley passed away at the age of 81.",
-                "He was widely known as a talented songwriter and drummer for the band 10cc.",
-                "The music world mourns the loss of the iconic artist."
+                "Frank Miller passes away at the age of 69.",
+                "Known for revolutionary works like 'The Dark Knight Returns' and 'Sin City'.",
+                "Left an indelible mark on the comic book and cinematic industries."
+            ]
+        },
+        {
+            "headline": "Punjab and Haryana HC orders removal of Salman's song video from YouTube",
+            "summary": "Following an official order from the Punjab and Haryana High Court, the promotional video for Salman Khan's song 'Madirapan' has been removed from YouTube. The legal intervention addressed local regulatory concerns.",
+            "key_points": [
+                "High Court issues directive on the song video 'Madirapan'.",
+                "Content successfully removed from YouTube following the ruling.",
+                "Highlights strict judicial scrutiny on media and streaming content in India."
             ]
         }
     ],
     "Sports": [
         {
-            "headline": "Age fraud allegations rock Bihar cricket: Yuvraj, Ritvij among six players suspended",
-            "summary": "Bihar cricket has been hit by age fraud allegations resulting in the suspension of six players, including Yuvraj and Ritvij. Yuvraj recently represented Bihar in a BCCI-organized Cooch Behar Trophy match.",
+            "headline": "D Gukesh faces critical challenge as Sindarov leads FIDE World Chess Championship",
+            "summary": "Defending champion D Gukesh is facing immense pressure in the 14-game FIDE World Chess match against Javokhir Sindarov. Sindarov currently holds a 7-5 lead, sitting just half a point away from capturing the world title.",
             "key_points": [
-                "Six cricket players in Bihar have been suspended amid age fraud allegations.",
-                "Player Yuvraj recently participated in a BCCI-organized Cooch Behar Trophy match against Uttarakhand.",
-                "The scandal deals a heavy blow to regional cricket administration and fair play."
+                "Javokhir Sindarov leads D Gukesh 7-5 in the world championship match.",
+                "Gukesh seeks a resilient comeback with only two games remaining.",
+                "Extremely high stakes for Indian chess following Gukesh's rise."
+            ]
+        },
+        {
+            "headline": "Atiqa Mir secures historic FIA triumph, entering fast lane of motorsports",
+            "summary": "Young racing sensation Atiqa Mir has clinched a historic victory in her FIA event, marking a major milestone for representation in international motorsports. Her performance has drawn widespread acclaim across the sporting community.",
+            "key_points": [
+                "Atiqa Mir wins a historic FIA racing event.",
+                "Positions herself as a rising star in professional motorsports.",
+                "Inspires a new generation of racers from South Asia on the global stage."
             ]
         }
     ],
     "Science": [
         {
-            "headline": "Dinosaur bones found in Wyoming quarry up for auction for up to $9 million",
-            "summary": "A remarkably well-preserved 21-foot Stegosaurus named Rocky, discovered in a Wyoming quarry in 2023, is heading to auction. Experts estimate the fossil could fetch up to $9 million.",
+            "headline": "Mongolia's Gobi Desert fossils reveal three new dinosaur species",
+            "summary": "Paleontologists exploring Mongolia's Gobi Desert have uncovered fossil remains belonging to three previously unknown dinosaur species. The discovery sheds new light on prehistoric ecosystems and evolutionary timelines in Asia.",
             "key_points": [
-                "A 21-foot Stegosaurus named Rocky was discovered in Wyoming in 2023.",
-                "The complete dinosaur skeleton is now slated for public auction.",
-                "Estimated auction values range up to $9 million."
+                "Three new dinosaur species discovered in the Gobi Desert.",
+                "Provides critical data on prehistoric biodiversity and Asian paleontology.",
+                "Excavation teams utilized advanced dating methods to verify the fossil ages."
+            ]
+        },
+        {
+            "headline": "MIT study links drained peatlands to nearly 3% of human-caused global warming",
+            "summary": "A comprehensive study conducted by MIT researchers has revealed that drained peatlands account for nearly 3% of total human-caused global warming. The findings underscore the urgent need for wetland restoration and conservation.",
+            "key_points": [
+                "MIT study quantifies the climate impact of drained peatlands.",
+                "Responsible for approximately 3% of anthropogenic global greenhouse emissions.",
+                "Calls for prioritized ecological restoration of wetlands to curb climate change."
             ]
         }
     ],
     "Health": [
         {
-            "headline": "Always tired and told to take iron? Why tablets alone won't fix India's anaemia problem",
-            "summary": "Health experts highlight that simply taking iron supplements is insufficient to tackle India's widespread anaemia crisis. Dietary factors, underlying infections, and holistic nutritional approaches must be addressed for effective treatment.",
+            "headline": "Nipah outbreak puts Telangana on high alert with comprehensive guidelines",
+            "summary": "Health authorities in Telangana have issued a high alert following a Nipah virus scare. The state government has released a 10-point advisory and precautionary measures to manage potential outbreaks and ensure public safety.",
             "key_points": [
-                "Iron tablets alone fail to comprehensively resolve India's pervasive anaemia issue.",
-                "Medical experts emphasize the need to address underlying dietary and health causes.",
-                "A holistic approach to nutrition is vital for effective long-term management."
+                "Telangana placed on alert due to a potential Nipah outbreak threat.",
+                "Health department issues standard operating procedures and diagnostic protocols.",
+                "Emphasizes immediate quarantine and monitoring mechanisms."
+            ]
+        },
+        {
+            "headline": "EU countries back regular heart health checks to combat cardiovascular diseases",
+            "summary": "In an effort to curb rising cardiovascular illnesses, European Union member states have formally backed implementing regular mandatory heart health checks. The initiative focuses on early preventative screening and lifestyle interventions.",
+            "key_points": [
+                "EU nations endorse regular cardiovascular screening initiatives.",
+                "Aims to reduce mortality rates through early detection of heart conditions.",
+                "Highlights a collective public health shift toward preventative care."
             ]
         }
     ]
