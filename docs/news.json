@@ -1,141 +1,96 @@
 {
     "World": [
         {
-            "headline": "India-B’desh Ganga pact lapses, not for the first time",
-            "summary": "The 30-year Farakka water-sharing treaty between India and Bangladesh has ended without immediate renewal talks underway. The true test of this diplomatic lapse will begin on January 1st when the lean season starts.",
+            "headline": "'Palestine not feasible in coming years': Israel's new foreign min Lapid",
+            "summary": "Israel's newly appointed foreign minister, Yair Lapid, has stated that the establishment of a Palestinian state is not feasible in the coming years. This political stance comes amidst shifting diplomatic relations and ongoing regional tensions in the Middle East.",
             "key_points": [
-                "The 30-year Farakka treaty has officially ended with no renewal talks currently active.",
-                "Both neighbors previously went through eight straight dry seasons without a sharing deal from 1989 to 1996.",
-                "The upcoming lean season starting January 1st will test the bilateral water management framework."
-            ]
-        },
-        {
-            "headline": "Serbia blast at factory: How series of explosions killed at least 11, injured over 1,600",
-            "summary": "A powerful series of explosions at the Prva Iskra Baric defense and explosives factory near Belgrade left at least 11 dead and over 1,600 injured. The massive blasts triggered widespread damage, forced the evacuation of local residents, and drew intense global emergency responses.",
-            "key_points": [
-                "A devastating explosion occurred at an explosives factory near Belgrade, Serbia.",
-                "At least 11 individuals lost their lives, with over 1,600 people sustaining injuries.",
-                "The disaster caused widespread infrastructural damage and led to the emergency evacuation of thousands of residents."
+                "Israel's foreign minister rejects Palestinian statehood viability in the near future.",
+                "Remarks highlight ongoing diplomatic challenges in the region.",
+                "Comes amidst broader geopolitical realignment involving Israel and neighboring states."
             ]
         }
     ],
     "Business": [
         {
-            "headline": "India, Canada sign pact to ease movement of students, skilled workers and professionals",
-            "summary": "India and Canada have finalized a new agreement aimed at facilitating smoother movement for students, skilled workers, and various professionals between the two nations. This pact seeks to bolster bilateral ties and ease previous immigration and transit frictions.",
+            "headline": "India-Canada FTA: Textiles, auto components likely to gain most from tariff cuts",
+            "summary": "The proposed India-Canada Free Trade Agreement is expected to significantly benefit the textiles and auto components sectors through major tariff reductions. Stakeholders anticipate boosted bilateral trade volumes and enhanced market access for Indian exporters.",
             "key_points": [
-                "The pact facilitates easier travel and mobility for Indian and Canadian students.",
-                "Skilled professionals will benefit from streamlined bureaucratic procedures.",
-                "The agreement signifies a strengthening of economic and educational ties."
+                "Textiles and auto components identified as primary beneficiaries of the tariff cuts.",
+                "Expected to boost Indian exports to the Canadian market.",
+                "Aims to strengthen bilateral economic ties between India and Canada."
             ]
         },
         {
-            "headline": "IMF approves $1.2 billion funding for Pakistan even as economic risks remain high",
-            "summary": "The International Monetary Fund has approved a $1.2 billion financial package for Pakistan to support its struggling economy. Despite this capital infusion, experts note that significant underlying financial and macroeconomic risks continue to remain high.",
+            "headline": "Stock market outlook: Inflation data, crude oil & FII flows to guide markets this week",
+            "summary": "Indian stock markets are set to be guided by upcoming consumer and wholesale inflation figures, crude oil price fluctuations, and foreign institutional investor (FII) flows. Global economic cues, including central bank policies, will also heavily influence investor sentiment.",
             "key_points": [
-                "The IMF approved a $1.2 billion funding arrangement for Pakistan.",
-                "Economic risks and structural vulnerabilities remain high despite the bailout.",
-                "The funding is intended to stabilize fiscal management and external balances."
+                "Key domestic triggers include CPI and WPI inflation data.",
+                "Global crude oil prices and FII behavior will dictate market momentum.",
+                "Investors will also monitor international central bank policy directions."
             ]
         }
     ],
     "Technology": [
         {
-            "headline": "Is your bank password safe? Understanding quantum computing and the future of encryption",
-            "summary": "As quantum computing rapidly advances, traditional encryption methods used to protect bank passwords and sensitive data face unprecedented threats. Experts are exploring post-quantum cryptography to secure digital financial systems against future quantum attacks.",
+            "headline": "Tecno Spark Go 3 Pro review: Durable design, but a few compromises",
+            "summary": "The newly reviewed Tecno Spark Go 3 Pro offers a remarkably durable design for its budget segment, though users must accept a few compromises in performance and features. It targets budget-conscious consumers looking for longevity over heavy computing.",
             "key_points": [
-                "Quantum computing threatens to crack standard cryptographic algorithms currently used in banking.",
-                "Financial institutions must transition to post-quantum encryption to secure consumer data.",
-                "The timeline for quantum supremacy accelerates the urgency for global cybersecurity upgrades."
-            ]
-        },
-        {
-            "headline": "Jensen Huang's ties with Trump slowed US probes into Nvidia chip smuggling: Report",
-            "summary": "According to a recent report, federal investigations into illegal Nvidia chip smuggling to China were delayed due to concerns over CEO Jensen Huang's political ties. The regulatory slowdown left numerous high-profile smuggling cases unresolved.",
-            "key_points": [
-                "US probes into Nvidia chip smuggling operations toward China faced bureaucratic delays.",
-                "Investigators reportedly hesitated due to concerns regarding Jensen Huang's political connections.",
-                "The slowdown resulted in dozens of unresolved cases and delayed export-control enforcement."
+                "Praised for its robust and durable build quality in the budget category.",
+                "Comes with notable performance and feature compromises typical of entry-level devices.",
+                "Aimed at value-seeking smartphone buyers."
             ]
         }
     ],
     "Entertainment": [
         {
-            "headline": "Joshua outboxes Tyson Fury to claim third heavyweight crown",
-            "summary": "Anthony Joshua delivered a masterclass performance in the ring, outboxing Tyson Fury to capture his historic third heavyweight crown. The blockbuster bout captivated sports fans globally as Joshua cemented his legacy in boxing history.",
+            "headline": "Aarya Babbar Urges People To Move On: Aarya says family has no bitterness; asks public to move on",
+            "summary": "Actor Aarya Babbar has publicly addressed past controversies, stating that his family holds no bitterness and urging the public and media to move on. He emphasized focusing on positive future endeavors rather than lingering on old issues.",
             "key_points": [
-                "Anthony Joshua defeated Tyson Fury via a tactical boxing display.",
-                "The victory marks Joshua's historic third heavyweight championship win.",
-                "The high-profile match drew immense global viewership and critical acclaim."
-            ]
-        },
-        {
-            "headline": "Veteran cinematographer Pravin Bhatt, father of filmmaker Vikram Bhatt, passes away at 90",
-            "summary": "Renowned veteran cinematographer Pravin Bhatt has passed away at the age of 90. He is widely remembered for his iconic visual work in Indian cinema and as the father of filmmaker Vikram Bhatt.",
-            "key_points": [
-                "Veteran cinematographer Pravin Bhatt passed away at age 90.",
-                "He contributed significantly to the visual aesthetics of classic Indian cinema.",
-                "He was the father of prominent Bollywood filmmaker Vikram Bhatt."
+                "Aarya Babbar requests an end to public discussions regarding past grievances.",
+                "States that his family harbors no resentment or bitterness.",
+                "Calls for the media and public to focus on the present."
             ]
         }
     ],
     "Sports": [
         {
-            "headline": "Tushar Deshpande: 'I want to create fear in batters' minds'",
-            "summary": "Indian fast bowler Tushar Deshpande has opened up about his aggressive bowling philosophy and aspirations on the pitch. He emphasized his primary goal of instilling fear and pressure in opposing batsmen through sheer pace and accuracy.",
+            "headline": "Rohit Sets ODI Age Record: Rohit Sharma scores 116 against Sri Lanka; becomes oldest Full Member ODI centurion",
+            "summary": "Indian cricket captain Rohit Sharma scored a brilliant 116 against Sri Lanka, making him the oldest centurion in One Day Internationals for a Full Member nation. His commanding knock anchored India's innings in the ongoing series opener.",
             "key_points": [
-                "Tushar Deshpande discussed his mindset and tactical approach to fast bowling.",
-                "He aims to dominate opposing batters by establishing psychological pressure.",
-                "The exclusive interview highlights his drive for excellence in domestic and international cricket."
+                "Rohit Sharma scored 116 runs against Sri Lanka.",
+                "Became the oldest Full Member nation player to score an ODI century.",
+                "Strengthened India's batting position in the opening match of the series."
             ]
         },
         {
-            "headline": "FIDE WC in India: PM Modi says 'Chess is gaining popularity among our youth'",
-            "summary": "Prime Minister Narendra Modi has highlighted the rising popularity of chess among Indian youth following the announcement of the FIDE World Cup hosting rights. He emphasized the country's growing stature as a global hub for chess talent.",
+            "headline": "Ashwin Seeks IPL Exit Rules: Ashwin urges compensation for withdrawals; proposes 3-month notice",
+            "summary": "Veteran cricketer R. Ashwin has called for structured regulations regarding player withdrawals in the Indian Premier League, proposing a mandatory three-month notice period and appropriate compensation mechanisms to maintain tournament stability.",
             "key_points": [
-                "India is set to host a major FIDE chess championship event.",
-                "PM Modi noted a substantial surge in chess popularity among the nation's youth.",
-                "The development underscores India's rising prominence in international mind sports."
+                "Ashwin proposes a 3-month notice rule for IPL player withdrawals.",
+                "Suggests implementing compensation frameworks for last-minute changes.",
+                "Aims to protect franchise planning and tournament integrity."
             ]
         }
     ],
     "Science": [
         {
-            "headline": "A North American bird once found in huge numbers was last confirmed alive in 1963",
-            "summary": "Ornithologists look back at the tragic decline of a once-abundant North American bird species whose last confirmed live specimen was recorded in 1963. The species serves as a stark reminder of rapid ecological changes and extinction risks.",
+            "headline": "New study reveals hidden cause of Parkinson's, offers hope for future treatments",
+            "summary": "A recent scientific study has uncovered a previously hidden cellular mechanism driving the onset of Parkinson's disease. Researchers believe this breakthrough will pave the way for more targeted and effective therapeutic treatments in the future.",
             "key_points": [
-                "A historically abundant North American bird species is now functionally extinct.",
-                "The last confirmed live sighting of the bird occurred in 1963.",
-                "Scientists continue to study its disappearance to prevent similar ecological tragedies."
-            ]
-        },
-        {
-            "headline": "Hobnailed Shoeprint Find: Print reveals Roman bathhouse workers; site may date back 3,000 years",
-            "summary": "Archaeologists have uncovered ancient hobnailed shoeprints that provide direct clues about Roman bathhouse workers. The historical site, rich with artifacts, could date back as far as 3,000 years.",
-            "key_points": [
-                "Ancient hobnailed shoeprints were discovered at a historical excavation site.",
-                "The prints offer direct insight into the daily lives and movement of Roman workers.",
-                "Initial estimates suggest parts of the site may date back approximately 3,000 years."
+                "Identifies a novel cellular trigger responsible for Parkinson's disease progression.",
+                "Provides a roadmap for developing targeted pharmacological interventions.",
+                "Brings renewed hope to patients and the global neurological research community."
             ]
         }
     ],
     "Health": [
         {
-            "headline": "Can obesity increase cancer risk? Doctors explain the link and ways to lower the risk",
-            "summary": "Medical experts have detailed the complex biochemical links connecting obesity to an increased risk of developing various forms of cancer. Doctors advise maintaining a balanced lifestyle, regular physical activity, and proper nutrition to mitigate these long-term health risks.",
+            "headline": "Psychology says forcing children to finish meals may affect eating habits",
+            "summary": "Psychological studies indicate that pressuring children to clean their plates can disrupt their natural internal hunger and satiety cues. Experts warn this practice may foster unhealthy long-term eating disorders or aversion to specific foods.",
             "key_points": [
-                "Clinical research establishes a strong correlation between chronic obesity and higher cancer incidence.",
-                "Inflammation and hormonal imbalances are primary drivers linking excess weight to cellular damage.",
-                "Lifestyle modifications like diet and exercise remain crucial preventative strategies."
-            ]
-        },
-        {
-            "headline": "7 tuberculosis warning signs every Indian should watch for, from evening fever to night sweats",
-            "summary": "Health professionals have outlined seven critical warning signs of tuberculosis that individuals should monitor closely, including persistent evening fevers and heavy night sweats. Early detection remains vital for effective treatment and containment.",
-            "key_points": [
-                "Tuberculosis remains a significant public health concern requiring early symptom recognition.",
-                "Key warning signs include chronic evening fevers, unexplained weight loss, and night sweats.",
-                "Prompt medical consultation and diagnostics are essential for successful recovery."
+                "Forcing children to finish meals interferes with natural hunger regulation.",
+                "Linked to potential eating difficulties and poor dietary habits in later life.",
+                "Encourages mindful feeding approaches that respect a child's appetite."
             ]
         }
     ]
