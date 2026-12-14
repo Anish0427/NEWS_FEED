@@ -1,96 +1,141 @@
 {
     "World": [
         {
-            "headline": "'Palestine not feasible in coming years': Israel's new foreign min Lapid",
-            "summary": "Israel's newly appointed foreign minister, Yair Lapid, has stated that the establishment of a Palestinian state is not feasible in the coming years. This political stance comes amidst shifting diplomatic relations and ongoing regional tensions in the Middle East.",
+            "headline": "Ceasefires to Take Effect in Ukraine During Christmas and New Year Holidays: MoD",
+            "summary": "Russia has proposed ceasefires with Ukraine during the Christmas and New Year holidays, according to Kremlin aides. The move is part of ongoing international efforts led by figures like US Special Envoy Witkoff to explore peace paths through late December 2026.",
             "key_points": [
-                "Israel's foreign minister rejects Palestinian statehood viability in the near future.",
-                "Remarks highlight ongoing diplomatic challenges in the region.",
-                "Comes amidst broader geopolitical realignment involving Israel and neighboring states."
+                "Proposed Christmas and New Year holiday ceasefires between Russia and Ukraine.",
+                "Diplomatic talks involving US mediators continue into 2027.",
+                "Military actions and infrastructure strikes continue to affect supply lines despite peace talks."
+            ]
+        },
+        {
+            "headline": "Ongoing explosions hinder access to Serbia explosives factory site",
+            "summary": "Ongoing secondary explosions are severely hindering emergency access following a massive blast at the Prva Iskra explosives factory in Barič, Serbia. Residents have returned to scenes of devastation as authorities tighten safety and security protocols.",
+            "key_points": [
+                "Explosions continue at the Prva Iskra factory site in Serbia, halting rescue operations.",
+                "The plant manufactures high-grade military and industrial explosives.",
+                "Local authorities have closed off the area as devastation is assessed."
             ]
         }
     ],
     "Business": [
         {
-            "headline": "India-Canada FTA: Textiles, auto components likely to gain most from tariff cuts",
-            "summary": "The proposed India-Canada Free Trade Agreement is expected to significantly benefit the textiles and auto components sectors through major tariff reductions. Stakeholders anticipate boosted bilateral trade volumes and enhanced market access for Indian exporters.",
+            "headline": "Myntra faces potential $535 million penalty in India over alleged e-commerce rule violations",
+            "summary": "Fashion e-commerce major Myntra is facing a massive potential penalty of up to $535 million in India following allegations of regulatory e-commerce rule violations. The ongoing regulatory scrutiny poses a significant financial and operational challenge for the firm.",
             "key_points": [
-                "Textiles and auto components identified as primary beneficiaries of the tariff cuts.",
-                "Expected to boost Indian exports to the Canadian market.",
-                "Aims to strengthen bilateral economic ties between India and Canada."
+                "Myntra faces a $535 million potential penalty in India.",
+                "The investigation focuses on alleged violations of local e-commerce regulations.",
+                "The case highlights mounting compliance pressures on online retail giants in the country."
             ]
         },
         {
-            "headline": "Stock market outlook: Inflation data, crude oil & FII flows to guide markets this week",
-            "summary": "Indian stock markets are set to be guided by upcoming consumer and wholesale inflation figures, crude oil price fluctuations, and foreign institutional investor (FII) flows. Global economic cues, including central bank policies, will also heavily influence investor sentiment.",
+            "headline": "India exports rise 10.2% in November, trade deficit widens to $33.54 billion",
+            "summary": "India's merchandise exports grew by 10.2% in November 2026, driven by robust sector performances. However, rising import demands widened the overall trade deficit to $33.54 billion during the same period.",
             "key_points": [
-                "Key domestic triggers include CPI and WPI inflation data.",
-                "Global crude oil prices and FII behavior will dictate market momentum.",
-                "Investors will also monitor international central bank policy directions."
+                "Merchandise exports recorded a 10.2% increase in November.",
+                "Trade deficit widened to $33.54 billion due to high import values.",
+                "Economic indicators point to expanding global trade footprint alongside growing domestic consumption."
             ]
         }
     ],
     "Technology": [
         {
-            "headline": "Tecno Spark Go 3 Pro review: Durable design, but a few compromises",
-            "summary": "The newly reviewed Tecno Spark Go 3 Pro offers a remarkably durable design for its budget segment, though users must accept a few compromises in performance and features. It targets budget-conscious consumers looking for longevity over heavy computing.",
+            "headline": "Microsoft services see 10-hour-plus disruption second time in almost a month",
+            "summary": "Microsoft's Azure Storage suffered a severe 10-hour outage globally and across India, driven by memory corruption issues that caused server agent failures. The recurring disruption triggered widespread cancellations for major carriers like IndiGo and prompted enterprises to re-evaluate their cloud dependencies.",
             "key_points": [
-                "Praised for its robust and durable build quality in the budget category.",
-                "Comes with notable performance and feature compromises typical of entry-level devices.",
-                "Aimed at value-seeking smartphone buyers."
+                "Second major Microsoft cloud and Azure storage disruption in a month.",
+                "Memory corruption caused storage request processing failures across industries.",
+                "Triggered flight chaos for IndiGo and massive enterprise downtime."
+            ]
+        },
+        {
+            "headline": "EU gives France greenlight to ban under-15s from social media",
+            "summary": "The European Union has granted official approval for France to implement a sweeping ban preventing children under the age of 15 from accessing social media platforms. The legislative measure aims to protect young users from online harms and addictive algorithms.",
+            "key_points": [
+                "EU greenlights France's under-15 social media ban policy.",
+                "Aims to curb digital addiction and protect minors from online harm.",
+                "Expected to set a regulatory precedent across European member states."
             ]
         }
     ],
     "Entertainment": [
         {
-            "headline": "Aarya Babbar Urges People To Move On: Aarya says family has no bitterness; asks public to move on",
-            "summary": "Actor Aarya Babbar has publicly addressed past controversies, stating that his family holds no bitterness and urging the public and media to move on. He emphasized focusing on positive future endeavors rather than lingering on old issues.",
+            "headline": "SRK's 'King' trailer delayed? Reported Microsoft and Meta outage disrupts launch on Dec 14",
+            "summary": "The highly anticipated trailer release for Shah Rukh Khan's movie 'King' faced an unexpected delay due to a massive, simultaneous global outage affecting Microsoft and Meta platforms on December 14. Fans and studios had to recalibrate promotional rollout schedules.",
             "key_points": [
-                "Aarya Babbar requests an end to public discussions regarding past grievances.",
-                "States that his family harbors no resentment or bitterness.",
-                "Calls for the media and public to focus on the present."
+                "Trailer launch for SRK's 'King' postponed due to major tech outages.",
+                "Microsoft and Meta platform disruptions crippled digital promotional channels.",
+                "Makers are expected to announce a revised premiere date shortly."
+            ]
+        },
+        {
+            "headline": "Legendary TV star Lee Majors, known for The Six Million Dollar Man and The Fall Guy, dies aged 87",
+            "summary": "Iconic American television actor Lee Majors, globally renowned for his starring roles in 'The Six Million Dollar Man' and 'The Fall Guy', has passed away at the age of 87. Tributes poured in from generations of fans and entertainment industry peers.",
+            "key_points": [
+                "Lee Majors passes away at age 87.",
+                "Famous for iconic 1970s and 1980s TV roles including Steve Austin.",
+                "Remembered globally as a defining action star of classic television."
             ]
         }
     ],
     "Sports": [
         {
-            "headline": "Rohit Sets ODI Age Record: Rohit Sharma scores 116 against Sri Lanka; becomes oldest Full Member ODI centurion",
-            "summary": "Indian cricket captain Rohit Sharma scored a brilliant 116 against Sri Lanka, making him the oldest centurion in One Day Internationals for a Full Member nation. His commanding knock anchored India's innings in the ongoing series opener.",
+            "headline": "Gavaskar urges tougher player pull-out rules and pro-rata pay to protect international fixtures",
+            "summary": "Indian cricket legend Sunil Gavaskar has strongly called upon the BCCI and IPL franchises to implement strict penalties for overseas players who pull out after committing to tournaments. He proposed two-year bans for abrupt retirements, pro-rata pay structures, and medical oversight.",
             "key_points": [
-                "Rohit Sharma scored 116 runs against Sri Lanka.",
-                "Became the oldest Full Member nation player to score an ODI century.",
-                "Strengthened India's batting position in the opening match of the series."
+                "Sunil Gavaskar recommends strict penalties for player pull-outs in the IPL.",
+                "Proposes two-year bans for premature retirements before returning to auctions.",
+                "Highlights concerns regarding the growing 11-week league calendar burden."
             ]
         },
         {
-            "headline": "Ashwin Seeks IPL Exit Rules: Ashwin urges compensation for withdrawals; proposes 3-month notice",
-            "summary": "Veteran cricketer R. Ashwin has called for structured regulations regarding player withdrawals in the Indian Premier League, proposing a mandatory three-month notice period and appropriate compensation mechanisms to maintain tournament stability.",
+            "headline": "Vaibhav Sooryavanshi makes history with record-breaking List A century",
+            "summary": "Young batting sensation Vaibhav Sooryavanshi has etched his name in the record books by smashing a sensational, record-breaking List A century. His stellar performance drew widespread acclaim from experts and selectors alike.",
             "key_points": [
-                "Ashwin proposes a 3-month notice rule for IPL player withdrawals.",
-                "Suggests implementing compensation frameworks for last-minute changes.",
-                "Aims to protect franchise planning and tournament integrity."
+                "Vaibhav Sooryavanshi hits a historic List A century.",
+                "Showcases exceptional domestic form and potential for higher national honors.",
+                "Receives widespread applause across the Indian cricketing fraternity."
             ]
         }
     ],
     "Science": [
         {
-            "headline": "New study reveals hidden cause of Parkinson's, offers hope for future treatments",
-            "summary": "A recent scientific study has uncovered a previously hidden cellular mechanism driving the onset of Parkinson's disease. Researchers believe this breakthrough will pave the way for more targeted and effective therapeutic treatments in the future.",
+            "headline": "New global observatory aims to flag AI-enabled biological threats",
+            "summary": "International researchers and institutions have launched a new global observatory specifically tasked with monitoring, identifying, and flagging emerging AI-enabled biological and chemical threats. The initiative seeks to prevent malicious dual-use applications of advanced artificial intelligence.",
             "key_points": [
-                "Identifies a novel cellular trigger responsible for Parkinson's disease progression.",
-                "Provides a roadmap for developing targeted pharmacological interventions.",
-                "Brings renewed hope to patients and the global neurological research community."
+                "Launch of a dedicated international observatory for AI-enabled bio-threats.",
+                "Focuses on tracking dual-use risks stemming from advanced machine learning models.",
+                "Aims to establish global safety guardrails against synthetic biology misuse."
+            ]
+        },
+        {
+            "headline": "Madrid hospital performs world-first lung transplant on six-month-old infant",
+            "summary": "Medical specialists at a Madrid hospital have successfully completed a world-first lung transplant procedure on a six-month-old infant. The breakthrough operation marks a monumental milestone in pediatric thoracic surgery and post-operative care.",
+            "key_points": [
+                "World's first lung transplant successfully performed on a six-month-old infant in Madrid.",
+                "Demonstrates significant advancements in pediatric organ matching and microsurgery.",
+                "The infant is recovering under intensive medical observation."
             ]
         }
     ],
     "Health": [
         {
-            "headline": "Psychology says forcing children to finish meals may affect eating habits",
-            "summary": "Psychological studies indicate that pressuring children to clean their plates can disrupt their natural internal hunger and satiety cues. Experts warn this practice may foster unhealthy long-term eating disorders or aversion to specific foods.",
+            "headline": "56-day-old baby undergoes successful surgery to remove 800-gm tumor",
+            "summary": "Doctors successfully performed a complex surgical procedure on a 56-day-old infant to remove an 800-gram tumor, which constituted nearly one-fifth of the baby's total body weight. The successful intervention has given the newborn a new lease on life.",
             "key_points": [
-                "Forcing children to finish meals interferes with natural hunger regulation.",
-                "Linked to potential eating difficulties and poor dietary habits in later life.",
-                "Encourages mindful feeding approaches that respect a child's appetite."
+                "Surgeons remove an 800-gm tumor from a 56-day-old baby.",
+                "The tumor accounted for nearly 20% of the infant's total body mass.",
+                "Highlights exceptional advancements in neonatal and pediatric surgical care in India."
+            ]
+        },
+        {
+            "headline": "FSSAI orders recall of India Gate basmati rice batch after fungicide found in sample",
+            "summary": "India's food safety authority, FSSAI, has issued an official recall order for a specific batch of India Gate basmati rice following the detection of unpermitted fungicide levels in tested samples. Consumers and retailers have been advised to check batch numbers.",
+            "key_points": [
+                "FSSAI mandates recall of a specific India Gate basmati rice batch.",
+                "Fungicide residues detected exceeding permissible safety thresholds in lab tests.",
+                "Regulatory authorities ramp up quality checks across packaged food brands."
             ]
         }
     ]
