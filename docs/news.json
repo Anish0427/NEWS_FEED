@@ -1,141 +1,105 @@
 {
     "World": [
         {
-            "headline": "Ceasefires to Take Effect in Ukraine During Christmas and New Year Holidays: MoD",
-            "summary": "Russia has proposed ceasefires with Ukraine during the Christmas and New Year holidays, according to Kremlin aides. The move is part of ongoing international efforts led by figures like US Special Envoy Witkoff to explore peace paths through late December 2026.",
+            "headline": "Trump claims Greenland ‘forever’, says US took over Venezuela in ‘48 minutes’ at G20 summit",
+            "summary": "At the G20 summit, US President Donald Trump made notable remarks regarding Greenland and Venezuela, capturing global attention. His comments have sparked diplomatic discussions and reactions from international leaders.",
             "key_points": [
-                "Proposed Christmas and New Year holiday ceasefires between Russia and Ukraine.",
-                "Diplomatic talks involving US mediators continue into 2027.",
-                "Military actions and infrastructure strikes continue to affect supply lines despite peace talks."
+                "Trump asserted claims over Greenland indefinitely.",
+                "He stated that the US took over Venezuela in 48 minutes.",
+                "The remarks were made during the G20 summit."
             ]
         },
         {
-            "headline": "Ongoing explosions hinder access to Serbia explosives factory site",
-            "summary": "Ongoing secondary explosions are severely hindering emergency access following a massive blast at the Prva Iskra explosives factory in Barič, Serbia. Residents have returned to scenes of devastation as authorities tighten safety and security protocols.",
+            "headline": "Russia and Ukraine Begin Largest-Ever POW Exchange: Russian Presidential Aide",
+            "summary": "Russia and Ukraine have commenced their largest-ever prisoner of war (POW) exchange, involving thousands of planned releases. The initiative signals a notable development amidst ongoing conflict dynamics.",
             "key_points": [
-                "Explosions continue at the Prva Iskra factory site in Serbia, halting rescue operations.",
-                "The plant manufactures high-grade military and industrial explosives.",
-                "Local authorities have closed off the area as devastation is assessed."
+                "Largest POW exchange between Russia and Ukraine begins.",
+                "Involves thousands of planned releases.",
+                "Announced by a Russian presidential aide."
             ]
         }
     ],
     "Business": [
         {
-            "headline": "Myntra faces potential $535 million penalty in India over alleged e-commerce rule violations",
-            "summary": "Fashion e-commerce major Myntra is facing a massive potential penalty of up to $535 million in India following allegations of regulatory e-commerce rule violations. The ongoing regulatory scrutiny poses a significant financial and operational challenge for the firm.",
+            "headline": "US and India sign €465 billion trade deal on sidelines of G20 summit",
+            "summary": "The United States and India have signed a massive trade agreement worth €465 billion on the sidelines of the G20 summit. This deal is expected to significantly boost market access, bilateral trade, and economic cooperation.",
             "key_points": [
-                "Myntra faces a $535 million potential penalty in India.",
-                "The investigation focuses on alleged violations of local e-commerce regulations.",
-                "The case highlights mounting compliance pressures on online retail giants in the country."
+                "Trade agreement valued at €465 billion.",
+                "Signed on the sidelines of the G20 summit.",
+                "Aims to enhance US-India bilateral trade and economic cooperation."
             ]
         },
         {
-            "headline": "India exports rise 10.2% in November, trade deficit widens to $33.54 billion",
-            "summary": "India's merchandise exports grew by 10.2% in November 2026, driven by robust sector performances. However, rising import demands widened the overall trade deficit to $33.54 billion during the same period.",
+            "headline": "The art of making a deal: Meet one of world’s toughest trade negotiators - and he’s from India",
+            "summary": "An in-depth look at a prominent Indian trade negotiator recognized globally for handling tough international agreements. The profile highlights the strategic approach India takes in modern trade negotiations.",
             "key_points": [
-                "Merchandise exports recorded a 10.2% increase in November.",
-                "Trade deficit widened to $33.54 billion due to high import values.",
-                "Economic indicators point to expanding global trade footprint alongside growing domestic consumption."
+                "Focuses on a leading Indian trade negotiator.",
+                "Highlights the rigorous nature of international trade deals.",
+                "Reflects India's growing influence in global economic diplomacy."
             ]
         }
     ],
     "Technology": [
         {
-            "headline": "Microsoft services see 10-hour-plus disruption second time in almost a month",
-            "summary": "Microsoft's Azure Storage suffered a severe 10-hour outage globally and across India, driven by memory corruption issues that caused server agent failures. The recurring disruption triggered widespread cancellations for major carriers like IndiGo and prompted enterprises to re-evaluate their cloud dependencies.",
+            "headline": "Nvidia chips sought for China's military AI research despite US export restrictions",
+            "summary": "A recent analysis revealed that Chinese military-linked groups have continued seeking Nvidia chips despite strict US export controls. These units were requested for data-centre chips to power military AI and research applications.",
             "key_points": [
-                "Second major Microsoft cloud and Azure storage disruption in a month.",
-                "Memory corruption caused storage request processing failures across industries.",
-                "Triggered flight chaos for IndiGo and massive enterprise downtime."
-            ]
-        },
-        {
-            "headline": "EU gives France greenlight to ban under-15s from social media",
-            "summary": "The European Union has granted official approval for France to implement a sweeping ban preventing children under the age of 15 from accessing social media platforms. The legislative measure aims to protect young users from online harms and addictive algorithms.",
-            "key_points": [
-                "EU greenlights France's under-15 social media ban policy.",
-                "Aims to curb digital addiction and protect minors from online harm.",
-                "Expected to set a regulatory precedent across European member states."
+                "Chinese military-linked entities sought Nvidia chips despite US restrictions.",
+                "Requests focused on AI, drone control, and simulation applications.",
+                "Highlights challenges in enforcing international tech export controls."
             ]
         }
     ],
     "Entertainment": [
         {
-            "headline": "SRK's 'King' trailer delayed? Reported Microsoft and Meta outage disrupts launch on Dec 14",
-            "summary": "The highly anticipated trailer release for Shah Rukh Khan's movie 'King' faced an unexpected delay due to a massive, simultaneous global outage affecting Microsoft and Meta platforms on December 14. Fans and studios had to recalibrate promotional rollout schedules.",
+            "headline": "'Avengers: Doomsday': Early reviews divide viewers",
+            "summary": "Early reviews for the upcoming Marvel film 'Avengers: Doomsday' have surfaced, showing a clear division among audiences and critics. The movie continues to generate immense hype ahead of its official release.",
             "key_points": [
-                "Trailer launch for SRK's 'King' postponed due to major tech outages.",
-                "Microsoft and Meta platform disruptions crippled digital promotional channels.",
-                "Makers are expected to announce a revised premiere date shortly."
-            ]
-        },
-        {
-            "headline": "Legendary TV star Lee Majors, known for The Six Million Dollar Man and The Fall Guy, dies aged 87",
-            "summary": "Iconic American television actor Lee Majors, globally renowned for his starring roles in 'The Six Million Dollar Man' and 'The Fall Guy', has passed away at the age of 87. Tributes poured in from generations of fans and entertainment industry peers.",
-            "key_points": [
-                "Lee Majors passes away at age 87.",
-                "Famous for iconic 1970s and 1980s TV roles including Steve Austin.",
-                "Remembered globally as a defining action star of classic television."
+                "Early reviews for 'Avengers: Doomsday' show mixed reactions.",
+                "Audience and critic opinions are currently divided.",
+                "Builds anticipation for the major cinematic release."
             ]
         }
     ],
     "Sports": [
         {
-            "headline": "Gavaskar urges tougher player pull-out rules and pro-rata pay to protect international fixtures",
-            "summary": "Indian cricket legend Sunil Gavaskar has strongly called upon the BCCI and IPL franchises to implement strict penalties for overseas players who pull out after committing to tournaments. He proposed two-year bans for abrupt retirements, pro-rata pay structures, and medical oversight.",
+            "headline": "Matheesha Pathirana becomes most expensive player in IPL history at Rs 28 crore",
+            "summary": "Sri Lankan bowler Matheesha Pathirana was bought by Mumbai Indians for a record-breaking Rs 28 crore at the IPL 2027 auction. This makes him the most expensive player in the history of the tournament, surpassing previous records.",
             "key_points": [
-                "Sunil Gavaskar recommends strict penalties for player pull-outs in the IPL.",
-                "Proposes two-year bans for premature retirements before returning to auctions.",
-                "Highlights concerns regarding the growing 11-week league calendar burden."
+                "Pathirana sold to Mumbai Indians for Rs 28 crore.",
+                "Becomes the most expensive player in IPL history.",
+                "Surpasses previous record held by Rishabh Pant."
             ]
         },
         {
-            "headline": "Vaibhav Sooryavanshi makes history with record-breaking List A century",
-            "summary": "Young batting sensation Vaibhav Sooryavanshi has etched his name in the record books by smashing a sensational, record-breaking List A century. His stellar performance drew widespread acclaim from experts and selectors alike.",
+            "headline": "Rohit Sharma scripts history, becomes oldest player to hit back-to-back ODI centuries",
+            "summary": "Indian cricket star Rohit Sharma achieved a historic milestone by becoming the oldest player to score back-to-back ODI centuries. His stellar performance continues to showcase his enduring dominance in international cricket.",
             "key_points": [
-                "Vaibhav Sooryavanshi hits a historic List A century.",
-                "Showcases exceptional domestic form and potential for higher national honors.",
-                "Receives widespread applause across the Indian cricketing fraternity."
+                "Rohit Sharma hits back-to-back ODI centuries.",
+                "Becomes the oldest player to achieve this milestone.",
+                "Reinforces his legendary status in Indian cricket."
             ]
         }
     ],
     "Science": [
         {
-            "headline": "New global observatory aims to flag AI-enabled biological threats",
-            "summary": "International researchers and institutions have launched a new global observatory specifically tasked with monitoring, identifying, and flagging emerging AI-enabled biological and chemical threats. The initiative seeks to prevent malicious dual-use applications of advanced artificial intelligence.",
+            "headline": "AI can now recreate the smell of your beach honeymoon or even a sister’s hug",
+            "summary": "Researchers and tech innovators have developed artificial intelligence systems capable of recreating specific, highly personal scents. This breakthrough bridges digital technology with human olfactory memory.",
             "key_points": [
-                "Launch of a dedicated international observatory for AI-enabled bio-threats.",
-                "Focuses on tracking dual-use risks stemming from advanced machine learning models.",
-                "Aims to establish global safety guardrails against synthetic biology misuse."
-            ]
-        },
-        {
-            "headline": "Madrid hospital performs world-first lung transplant on six-month-old infant",
-            "summary": "Medical specialists at a Madrid hospital have successfully completed a world-first lung transplant procedure on a six-month-old infant. The breakthrough operation marks a monumental milestone in pediatric thoracic surgery and post-operative care.",
-            "key_points": [
-                "World's first lung transplant successfully performed on a six-month-old infant in Madrid.",
-                "Demonstrates significant advancements in pediatric organ matching and microsurgery.",
-                "The infant is recovering under intensive medical observation."
+                "AI technology adapted to recreate specific real-world smells.",
+                "Demonstrated through personalized scents like memories and hugs.",
+                "Represents a novel intersection of AI and human sensory experience."
             ]
         }
     ],
     "Health": [
         {
-            "headline": "56-day-old baby undergoes successful surgery to remove 800-gm tumor",
-            "summary": "Doctors successfully performed a complex surgical procedure on a 56-day-old infant to remove an 800-gram tumor, which constituted nearly one-fifth of the baby's total body weight. The successful intervention has given the newborn a new lease on life.",
+            "headline": "Kashmir's cold wave is driving a heart attack surge: What doctors want you to know",
+            "summary": "Medical professionals have reported a significant surge in heart attack cases amid Kashmir's harsh cold wave. Doctors are advising vulnerable populations on preventative care during extreme drop in temperatures.",
             "key_points": [
-                "Surgeons remove an 800-gm tumor from a 56-day-old baby.",
-                "The tumor accounted for nearly 20% of the infant's total body mass.",
-                "Highlights exceptional advancements in neonatal and pediatric surgical care in India."
-            ]
-        },
-        {
-            "headline": "FSSAI orders recall of India Gate basmati rice batch after fungicide found in sample",
-            "summary": "India's food safety authority, FSSAI, has issued an official recall order for a specific batch of India Gate basmati rice following the detection of unpermitted fungicide levels in tested samples. Consumers and retailers have been advised to check batch numbers.",
-            "key_points": [
-                "FSSAI mandates recall of a specific India Gate basmati rice batch.",
-                "Fungicide residues detected exceeding permissible safety thresholds in lab tests.",
-                "Regulatory authorities ramp up quality checks across packaged food brands."
+                "Cold wave in Kashmir correlates with a surge in heart attacks.",
+                "Doctors issue health advisories for high-risk individuals.",
+                "Emphasizes the cardiovascular risks of extreme winter weather."
             ]
         }
     ]
