@@ -1,105 +1,141 @@
 {
     "World": [
         {
-            "headline": "Trump claims Greenland ‘forever’, says US took over Venezuela in ‘48 minutes’ at G20 summit",
-            "summary": "At the G20 summit, US President Donald Trump made notable remarks regarding Greenland and Venezuela, capturing global attention. His comments have sparked diplomatic discussions and reactions from international leaders.",
+            "headline": "US Congress almost unanimously overrides Trump's Epstein files veto",
+            "summary": "The United States Congress has voted to override Donald Trump's veto regarding the controversial Epstein files. Lawmakers from both parties united to ensure the documents are made public.",
             "key_points": [
-                "Trump asserted claims over Greenland indefinitely.",
-                "He stated that the US took over Venezuela in 48 minutes.",
-                "The remarks were made during the G20 summit."
+                "Congress successfully overrode the presidential veto.",
+                "Lawmakers emphasized the public's right to transparency regarding the Epstein files.",
+                "The move highlights a rare moment of deep bipartisan consensus against the executive branch."
             ]
         },
         {
-            "headline": "Russia and Ukraine Begin Largest-Ever POW Exchange: Russian Presidential Aide",
-            "summary": "Russia and Ukraine have commenced their largest-ever prisoner of war (POW) exchange, involving thousands of planned releases. The initiative signals a notable development amidst ongoing conflict dynamics.",
+            "headline": "EU seals landmark India trade deal as Zelenskyy offers to step down",
+            "summary": "The European Union has finalized a major free trade agreement with India, hailed as a historic geopolitical moment. Simultaneously, Ukrainian President Volodymyr Zelenskyy has offered to step down under specific conditions for peace.",
             "key_points": [
-                "Largest POW exchange between Russia and Ukraine begins.",
-                "Involves thousands of planned releases.",
-                "Announced by a Russian presidential aide."
+                "The EU-India trade agreement is expected to significantly boost bilateral economic cooperation.",
+                "Indian policymakers view the deal as a major accelerator for domestic growth.",
+                "Zelenskyy's offer introduces a new variable into ongoing diplomatic efforts surrounding the Ukraine conflict."
             ]
         }
     ],
     "Business": [
         {
-            "headline": "US and India sign €465 billion trade deal on sidelines of G20 summit",
-            "summary": "The United States and India have signed a massive trade agreement worth €465 billion on the sidelines of the G20 summit. This deal is expected to significantly boost market access, bilateral trade, and economic cooperation.",
+            "headline": "India-US trade deal: Trump claims zero tariffs, $600 billion in purchases; what New Delhi has said",
+            "summary": "Donald Trump announced a massive trade understanding between the US and India featuring zero tariffs and substantial American purchases. New Delhi has responded by highlighting the strategic and balanced nature of the agreements.",
             "key_points": [
-                "Trade agreement valued at €465 billion.",
-                "Signed on the sidelines of the G20 summit.",
-                "Aims to enhance US-India bilateral trade and economic cooperation."
+                "Trump claims the new trade framework involves $600 billion in targeted purchases.",
+                "Indian officials emphasize that the deal acts as a vital safety clutch and economic accelerator.",
+                "Negotiations address long-standing market access and tariff concerns for both nations."
             ]
         },
         {
-            "headline": "The art of making a deal: Meet one of world’s toughest trade negotiators - and he’s from India",
-            "summary": "An in-depth look at a prominent Indian trade negotiator recognized globally for handling tough international agreements. The profile highlights the strategic approach India takes in modern trade negotiations.",
+            "headline": "Rupee rebounds to 92.15 against dollar on trade optimism, foreign inflows",
+            "summary": "The Indian Rupee recovered ground against the US dollar, trading at 92.15. The rebound was driven by renewed trade optimism and steady foreign institutional capital inflows.",
             "key_points": [
-                "Focuses on a leading Indian trade negotiator.",
-                "Highlights the rigorous nature of international trade deals.",
-                "Reflects India's growing influence in global economic diplomacy."
+                "The Rupee gained strength following positive sentiment surrounding international trade pacts.",
+                "Foreign capital inflows helped stabilize local currency markets.",
+                "Analysts remain watchful of global commodity prices and Federal Reserve monetary policy."
             ]
         }
     ],
     "Technology": [
         {
-            "headline": "Nvidia chips sought for China's military AI research despite US export restrictions",
-            "summary": "A recent analysis revealed that Chinese military-linked groups have continued seeking Nvidia chips despite strict US export controls. These units were requested for data-centre chips to power military AI and research applications.",
+            "headline": "Trump’s new H-1B wage rule explained: The road to a US job gets steep for Indian techies",
+            "summary": "The United States has introduced stringent new wage rules for H-1B visa holders, significantly raising the financial barrier for foreign professionals. This policy change heavily impacts Indian technology workers aiming for US employment.",
             "key_points": [
-                "Chinese military-linked entities sought Nvidia chips despite US restrictions.",
-                "Requests focused on AI, drone control, and simulation applications.",
-                "Highlights challenges in enforcing international tech export controls."
+                "The new rules shift selection criteria towards higher wage tiers.",
+                "Indian IT professionals and tech companies face increased operational hurdles.",
+                "The adjustment is expected to alter recruitment pipelines for Silicon Valley firms hiring from India."
+            ]
+        },
+        {
+            "headline": "New York passes bill that Amazon said will make it exit the city, and cut thousands of jobs",
+            "summary": "New York state legislators have passed a controversial new bill that tech giant Amazon warned could force its withdrawal from the city. The legislation is projected to impact thousands of local jobs.",
+            "key_points": [
+                "Amazon threatened to completely exit New York if the bill becomes law.",
+                "Lawmakers defended the legislation as necessary for local labor protections.",
+                "The decision puts thousands of warehouse and corporate jobs at immediate risk."
             ]
         }
     ],
     "Entertainment": [
         {
-            "headline": "'Avengers: Doomsday': Early reviews divide viewers",
-            "summary": "Early reviews for the upcoming Marvel film 'Avengers: Doomsday' have surfaced, showing a clear division among audiences and critics. The movie continues to generate immense hype ahead of its official release.",
+            "headline": "South Indian stars with no lead release in 2026: Mahesh Babu, Kamal Haasan and others",
+            "summary": "Several major South Indian cinema icons, including Mahesh Babu and Kamal Haasan, have no scheduled lead role releases in 2026. Fans have expressed disappointment as high-profile productions experience extended delays.",
             "key_points": [
-                "Early reviews for 'Avengers: Doomsday' show mixed reactions.",
-                "Audience and critic opinions are currently divided.",
-                "Builds anticipation for the major cinematic release."
+                "Top actors like Mahesh Babu and Kamal Haasan are missing from 2026 release calendars.",
+                "Extended post-production timelines and meticulous project planning are primary reasons for the drought.",
+                "Exhibitors and fans anticipate a heavy slate of releases once these major films finally hit theaters."
+            ]
+        },
+        {
+            "headline": "Bigg Boss 20: Finale airs December 20; stream at 9 PM IST",
+            "summary": "The grand finale of reality television show Bigg Boss 20 is scheduled to air on December 20. Remaining contestants are making their final push for the coveted winner's trophy.",
+            "key_points": [
+                "The finale broadcast is scheduled for 9 PM IST.",
+                "Five finalists remain in the running for the title.",
+                "Streaming platforms expect record viewership numbers for the season closer."
             ]
         }
     ],
     "Sports": [
         {
-            "headline": "Matheesha Pathirana becomes most expensive player in IPL history at Rs 28 crore",
-            "summary": "Sri Lankan bowler Matheesha Pathirana was bought by Mumbai Indians for a record-breaking Rs 28 crore at the IPL 2027 auction. This makes him the most expensive player in the history of the tournament, surpassing previous records.",
+            "headline": "Bengal mine tragedy: Unlisted miners, fresh blast fears deepen crisis; toll hits 36",
+            "summary": "The death toll in the devastating West Bengal coal mine disaster has climbed to 36 as rescue operations continue. Prime Minister Modi has directed agencies to handle body retrievals with dignity and keep families updated.",
             "key_points": [
-                "Pathirana sold to Mumbai Indians for Rs 28 crore.",
-                "Becomes the most expensive player in IPL history.",
-                "Surpasses previous record held by Rishabh Pant."
+                "The death toll reached 36 amid fears of secondary explosions.",
+                "Prime Minister Modi held high-level review meetings upon returning from his foreign tour.",
+                "Authorities are facing criticism regarding safety protocols and the presence of unlisted miners."
             ]
         },
         {
-            "headline": "Rohit Sharma scripts history, becomes oldest player to hit back-to-back ODI centuries",
-            "summary": "Indian cricket star Rohit Sharma achieved a historic milestone by becoming the oldest player to score back-to-back ODI centuries. His stellar performance continues to showcase his enduring dominance in international cricket.",
+            "headline": "No school for 7 years, then grind: How Rakshitta became India’s new women’s champion",
+            "summary": "Rakshitta has overcome extraordinary personal hardships, including a seven-year hiatus from formal schooling, to clinch the national women's sports championship title through relentless dedication.",
             "key_points": [
-                "Rohit Sharma hits back-to-back ODI centuries.",
-                "Becomes the oldest player to achieve this milestone.",
-                "Reinforces his legendary status in Indian cricket."
+                "Rakshitta persevered through a seven-year break from traditional education.",
+                "Her rigorous training regimen proved critical in securing the national championship.",
+                "Her journey serves as an inspirational milestone for aspiring athletes across India."
             ]
         }
     ],
     "Science": [
         {
-            "headline": "AI can now recreate the smell of your beach honeymoon or even a sister’s hug",
-            "summary": "Researchers and tech innovators have developed artificial intelligence systems capable of recreating specific, highly personal scents. This breakthrough bridges digital technology with human olfactory memory.",
+            "headline": "Research finds that 78% of nutritional content shared by influencers was misinformation",
+            "summary": "A comprehensive scientific study revealed that more than three-quarters of nutritional health advice shared by online influencers lacks empirical backing. Researchers warn consumers against following unregulated diet trends.",
             "key_points": [
-                "AI technology adapted to recreate specific real-world smells.",
-                "Demonstrated through personalized scents like memories and hugs.",
-                "Represents a novel intersection of AI and human sensory experience."
+                "Roughly 78% of influencer-driven health and nutrition claims contained misleading information.",
+                "Medical experts warn of potential health hazards stemming from fad diets.",
+                "The study calls for stricter digital guidelines regarding medical and nutritional content."
+            ]
+        },
+        {
+            "headline": "New short-armed dinosaur challenges theories about the evolution of modern birds",
+            "summary": "Paleontologists have uncovered the fossil remains of a previously unknown short-armed dinosaur species. The discovery sheds new light on skeletal adaptation and challenges existing theories regarding avian evolution.",
+            "key_points": [
+                "The newly discovered dinosaur species features unusually short anatomical arms.",
+                "Researchers used advanced imaging to map skeletal similarities to early birds.",
+                "The findings prompt a re-evaluation of how theropod limbs evolved into wings."
             ]
         }
     ],
     "Health": [
         {
-            "headline": "Kashmir's cold wave is driving a heart attack surge: What doctors want you to know",
-            "summary": "Medical professionals have reported a significant surge in heart attack cases amid Kashmir's harsh cold wave. Doctors are advising vulnerable populations on preventative care during extreme drop in temperatures.",
+            "headline": "Newborn jaundice: What is normal, what is not, and the signs every parent should watch for",
+            "summary": "Medical professionals have issued updated guidelines regarding newborn jaundice, outlining the clear boundary between benign physiological conditions and dangerous pathological symptoms.",
             "key_points": [
-                "Cold wave in Kashmir correlates with a surge in heart attacks.",
-                "Doctors issue health advisories for high-risk individuals.",
-                "Emphasizes the cardiovascular risks of extreme winter weather."
+                "Mild jaundice is common in newborns, but persistent yellowing requires prompt clinical intervention.",
+                "Parents are advised to monitor feeding habits and lethargy closely.",
+                "Early phototherapy treatments successfully prevent severe neurological complications."
+            ]
+        },
+        {
+            "headline": "Bengaluru surgeons rebuild 17-year-old's chest with titanium ribs after removing Ewing sarcoma tumour",
+            "summary": "In a complex surgical procedure, doctors in Bengaluru successfully removed a malignant Ewing sarcoma tumour from a 17-year-old patient. Surgeons reconstructed the chest wall using customized 3D-printed titanium ribs.",
+            "key_points": [
+                "The patient suffered from a rare and aggressive Ewing sarcoma chest wall tumour.",
+                "Surgeons utilized modern 3D-printed titanium implants for structural reconstruction.",
+                "The successful operation highlights India's advancing capabilities in complex oncological surgeries."
             ]
         }
     ]
