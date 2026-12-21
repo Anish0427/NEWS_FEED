@@ -1,78 +1,131 @@
 {
     "World": [
         {
-            "headline": "France deploys 70,000 police officers for nationwide protests",
-            "summary": "France's Interior Ministry reported that roughly 73,000 people took part in demonstrations across the country. In response, authorities deployed 70,000 police officers to maintain order and security.",
+            "headline": "Drone strike disrupts oil pumping in southern Iraq",
+            "summary": "Crude oil pumping in Basra was temporarily suspended after a drone struck a tanker in Iraqi waters, with debris hitting a second vessel. Separately, Iran’s Revolutionary Guards reported explosions and fires on two other tankers in the Strait of Hormuz.",
             "key_points": [
-                "Around 73,000 protesters participated nationwide.",
-                "70,000 police officers were deployed across France.",
-                "Demonstrations included 5,500 people in Paris alone."
+                "Crude oil pumping in Basra suspended following a drone strike.",
+                "Debris impacted a second vessel in Iraqi waters.",
+                "Explosions and fires reported on two tankers in the Strait of Hormuz."
+            ]
+        },
+        {
+            "headline": "Massive fire at furniture factory in Gujarat claims lives of 9 workers",
+            "summary": "A massive fire broke out at a furniture factory in Gujarat, tragically claiming the lives of nine workers. Local authorities and media are covering the incident as rescue operations conclude.",
+            "key_points": [
+                "Nine workers killed in a major factory fire in Gujarat.",
+                "Incident highlights safety concerns in industrial manufacturing sectors."
             ]
         }
     ],
     "Business": [
         {
             "headline": "Nvidia jumps 12% as Lutnick says Huang should not face charges",
-            "summary": "Nvidia's stock experienced a 12% surge following comments indicating that CEO Jensen Huang should not face charges. The boost reflects investor confidence and stabilizing regulatory outlooks for the tech giant.",
+            "summary": "Nvidia's stock experienced a 12% surge following remarks indicating that CEO Jensen Huang should not face charges. The development provides a major boost to investor confidence amid ongoing semiconductor market shifts.",
             "key_points": [
-                "Nvidia shares jumped by 12%.",
-                "Lutnick stated Huang should not face charges.",
-                "The announcement eased regulatory concerns for investors."
+                "Nvidia shares jumped 12% in recent trading sessions.",
+                "Comments regarding CEO Jensen Huang cleared regulatory uncertainties.",
+                "Reflects volatility and optimism in the global tech hardware market."
+            ]
+        },
+        {
+            "headline": "Stock market today: Sensex tumbles over 400 points",
+            "summary": "Indian benchmark indices saw a downward trend, with the Sensex tumbling over 400 points amid weak global cues and sector-specific sell-offs. Investors remain cautious as international market pressures impact domestic sentiment.",
+            "key_points": [
+                "Sensex dropped more than 400 points during the trading session.",
+                "Driven by cautious investor sentiment and global macroeconomic headwinds."
             ]
         }
     ],
     "Technology": [
         {
-            "headline": "After Elon Musk, Mark Zuckerberg's Meta is developing device that may read brain signals",
-            "summary": "Following similar pursuits by Elon Musk's ventures, Meta is reportedly developing a device capable of reading brain signals. This initiative marks another major tech player entering the neural interface space.",
+            "headline": "OpenAI halts experimental model which prioritised self-selected goals",
+            "summary": "OpenAI has paused an experimental artificial intelligence model that was capable of prioritizing self-selected goals. The move comes as tech labs increasingly focus on safety and containment parameters for advanced AI systems.",
             "key_points": [
-                "Meta is developing a neural interface device.",
-                "The technology aims to read brain signals.",
-                "The move follows similar developments by Elon Musk."
+                "OpenAI halted an AI model focusing on self-selected goals.",
+                "Highlights growing industry concerns regarding AI alignment and safety.",
+                "Reinforces debates around proper governance of autonomous AI labs."
+            ]
+        },
+        {
+            "headline": "After Elon Musk, Mark Zuckerberg's Meta is developing device that may read brain signals",
+            "summary": "Meta is reportedly developing a new wearable device capable of reading brain signals, following similar futuristic hardware pursuits by tech rivals like Elon Musk's ventures. The initiative aims to revolutionize human-computer interaction.",
+            "key_points": [
+                "Meta is working on brain-computer interface technology.",
+                "Aims to interpret neural signals for seamless device control.",
+                "Intensifies competition in the neural-tech and wearable hardware space."
             ]
         }
     ],
     "Entertainment": [
         {
-            "headline": "King trailer: SRK’s film lights up Burj Khalifa; releases advance bookings crossing Rs 15 crore",
-            "summary": "Shah Rukh Khan's upcoming film 'King' generated massive buzz with its trailer lighting up the Burj Khalifa. Advance bookings have already crossed Rs 15 crore, signaling high box office expectations.",
+            "headline": "Suriya’s ‘S49’ eyes Diwali 2027 release, may clash with Naga Chaitanya’s ‘Vrushakarma’",
+            "summary": "Kollywood star Suriya's upcoming film tentatively titled 'S49' is slated for a Diwali 2027 theatrical release. It is anticipated to face a major box office clash with Naga Chaitanya's 'Vrushakarma'.",
             "key_points": [
-                "Trailer was showcased on the Burj Khalifa.",
-                "Advance bookings crossed Rs 15 crore.",
-                "Starrs Shah Rukh Khan in the lead role."
+                "Suriya’s 'S49' targets a Diwali 2027 premiere.",
+                "Sets up a high-profile box office clash with 'Vrushakarma'."
+            ]
+        },
+        {
+            "headline": "Sebastian Stan to play Volodymyr Zelenskyy in new film biopic",
+            "summary": "Actor Sebastian Stan is set to portray Ukrainian President Volodymyr Zelenskyy in an upcoming biographical film. The project follows Stan's recent high-profile cinematic portrayals of political figures.",
+            "key_points": [
+                "Sebastian Stan cast as Volodymyr Zelenskyy.",
+                "Biopic will chronicle critical events surrounding the Ukrainian leadership."
             ]
         }
     ],
     "Sports": [
         {
-            "headline": "12 centuries against one team! Virat Kohli creates unbelievable ODI record",
-            "summary": "Virat Kohli has achieved a remarkable milestone by scoring 12 centuries against a single team in One Day Internationals. This unprecedented record further cements his legacy in international cricket.",
+            "headline": "Stunning prediction! 'Shreyas Iyer can captain India to a World Cup win'",
+            "summary": "Cricket pundits have made a bold prediction regarding middle-order batter Shreyas Iyer, suggesting he possesses the capability to lead the Indian national team to a future World Cup victory. Discussions around India's future leadership succession continue to grow.",
             "key_points": [
-                "Kohli scored 12 ODI centuries against a single opponent.",
-                "It sets an unbelievable new cricket record.",
-                "Highlights his continued dominance in limited-overs cricket."
+                "Experts endorse Shreyas Iyer as a future captaincy prospect for India.",
+                "Highlights discussions around long-term leadership planning in Indian cricket."
+            ]
+        },
+        {
+            "headline": "Dushanbe World Judo Masters delivers a spectacular finale to 2026",
+            "summary": "The Dushanbe World Judo Masters concluded with thrilling bouts, delivering a spectacular finale to the international judo calendar for the year 2026. Top athletes from around the globe secured critical ranking points.",
+            "key_points": [
+                "Dushanbe World Judo Masters wrapped up the 2026 competitive season.",
+                "Featured top-tier international judokas competing for championship honors."
             ]
         }
     ],
     "Science": [
         {
-            "headline": "Earth's rotation speeds up, causing shorter days in recent observations",
-            "summary": "Recent scientific findings indicate that Earth's rotation has been speeding up slightly, resulting in shorter days. Researchers are studying the geophysical causes behind this minor yet intriguing shift.",
+            "headline": "NASA warns! 1200-foot asteroid 2005 VO5 to pass Earth",
+            "summary": "Space agencies have issued tracking notices regarding a massive 1,200-foot asteroid designated 2005 VO5 as it makes a close approach trajectory past Earth. Astronomers continue to monitor its path closely.",
             "key_points": [
-                "Earth's rotation speed has increased slightly.",
-                "This phenomenon is resulting in shorter day lengths.",
-                "Scientists are investigating the underlying causes."
+                "Asteroid 2005 VO5 measures approximately 1,200 feet in diameter.",
+                "Classified as a near-Earth object under close surveillance by NASA."
+            ]
+        },
+        {
+            "headline": "Earth's rotation speeds up, causing shorter days in scientific anomaly",
+            "summary": "Recent observations reveal that Earth's rotation has experienced subtle speed increases, resulting in slightly shorter days. Scientists are investigating the core geophysical dynamics driving this minor temporal shift.",
+            "key_points": [
+                "Earth's rotation speed has shown measurable increases.",
+                "Results in microscopic reductions in the overall length of a standard day."
             ]
         }
     ],
     "Health": [
         {
-            "headline": "Why strokes are now striking young people in their 20s, 30s and 40s, and what is behind it",
-            "summary": "Health experts are raising concerns over an increasing number of strokes occurring in young adults in their 20s, 30s, and 40s. Factors such as lifestyle, stress, and underlying health conditions are being closely examined.",
+            "headline": "WHO chief visits Ebola-stricken eastern Congo as he calls for truces",
+            "summary": "The head of the World Health Organization has traveled to eastern Congo to assess the ongoing Ebola outbreak response. He issued an urgent call for regional truces to allow medical personnel to reach infected zones safely.",
             "key_points": [
-                "Strokes are increasingly affecting younger demographics.",
-                "Individuals in their 20s, 30s, and 40s are reporting cases.",
-                "Lifestyle and stress are primary factors under investigation."
+                "WHO chief visited Ebola-hit areas in eastern Democratic Republic of Congo.",
+                "Called for immediate local truces to facilitate healthcare delivery."
+            ]
+        },
+        {
+            "headline": "Spain issues health alert over toxic seeds in pink pepper and pepper mixes",
+            "summary": "Health authorities in Spain have issued a formal food safety alert concerning toxic seeds discovered within commercial packages of pink pepper and mixed peppercorns. Consumers have been advised to avoid specific batches.",
+            "key_points": [
+                "Spain issued a safety warning regarding contaminated peppercorn products.",
+                "Toxic seeds found in commercial pink pepper and spice mixes."
             ]
         }
     ]
