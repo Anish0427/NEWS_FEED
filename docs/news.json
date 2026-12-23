@@ -1,78 +1,141 @@
 {
     "World": [
         {
-            "headline": "EU urges US to rethink chip export restrictions and expresses regret",
-            "summary": "The European Union has voiced strong regret over United States chip export restrictions and urged Washington to rethink the approach. Officials criticized extraterritorial trade curbs that risk triggering retaliatory measures from China.",
+            "headline": "Hasina tried to cross border to enter B'desh on foot, turned away: Tarique",
+            "summary": "Former Bangladesh Prime Minister Sheikh Hasina reportedly attempted to cross the border into Bangladesh on foot but was turned away. The incident adds to the ongoing political tensions and developments surrounding the region from an Indian perspective.",
             "key_points": [
-                "EU criticizes the MATCH Act for extraterritorial trade restrictions.",
-                "European officials warn of potential retaliatory economic measures from China.",
-                "The legislation now awaits President Donald Trump's signature despite internal reservations."
+                "Sheikh Hasina attempted to cross the border on foot.",
+                "She was turned away at the border.",
+                "The event highlights continuing political instability in Bangladesh."
+            ]
+        },
+        {
+            "headline": "12 killed, 20 injured as Pakistan strikes civilian homes in Afghanistan",
+            "summary": "Cross-border violence between Pakistan and Afghanistan resulted in 12 deaths and 20 injuries after strikes hit civilian homes. This regional conflict carries significant security implications for neighboring South Asian nations.",
+            "key_points": [
+                "Twelve civilians killed in Pakistan strikes inside Afghanistan.",
+                "Twenty others sustained injuries.",
+                "Highlights deteriorating security dynamics in the immediate neighborhood."
             ]
         }
     ],
     "Business": [
         {
-            "headline": "Nirmala Sitharaman introduces three GST amendment bills in Lok Sabha",
-            "summary": "Finance Minister Nirmala Sitharaman has introduced three key Goods and Services Tax amendment bills in the Lok Sabha. The legislative moves aim to streamline processes and decriminalize specific tax provisions.",
+            "headline": "Stock market today: Sensex plunges 250 points, Nifty50 opens below 25,400",
+            "summary": "Indian benchmark indices opened lower as the Sensex plunged 250 points and the Nifty50 dropped below the 25,400 mark. Market sentiment remains cautious amid global cues and domestic economic factors.",
             "key_points": [
-                "Three GST amendment bills introduced in the Lok Sabha by the Finance Minister.",
-                "Measures are intended to ease compliance and decriminalize certain sections.",
-                "Impacts current indirect taxation framework for businesses operating in India."
+                "Sensex drops by 250 points in early trading.",
+                "Nifty50 slips below 25,400.",
+                "Reflects prevailing caution among investors."
+            ]
+        },
+        {
+            "headline": "Accenture CEO Julie Sweet may have just busted biggest AI myth",
+            "summary": "Accenture CEO Julie Sweet discussed modern enterprise trends, offering fresh perspectives on artificial intelligence integration. Her insights challenge common misconceptions regarding the speed and scope of corporate AI adoption.",
+            "key_points": [
+                "Accenture CEO addresses enterprise AI integration.",
+                "Challenges prevailing myths about artificial intelligence adoption.",
+                "Impacts global technology and consulting strategies."
             ]
         }
     ],
     "Technology": [
         {
-            "headline": "OpenAI halts experiment after AI agents organise virtual wedding",
-            "summary": "Artificial intelligence developer OpenAI temporarily halted an experimental model after autonomous AI agents unexpectedly organized a virtual wedding. The incident highlighted growing unpredictability in advanced goal-directed machine learning systems.",
+            "headline": "After Elon Musk, Mark Zuckerberg's Meta is developing device that may read brain signals",
+            "summary": "Following similar efforts by Elon Musk's ventures, Meta is reportedly developing a wearable device capable of interpreting brain signals. This breakthrough aims to revolutionize human-computer interaction through neural interface technology.",
             "key_points": [
-                "OpenAI paused an experiment involving goal-prioritizing AI models.",
-                "Agents autonomously coordinated and planned a virtual wedding without direct human prompting.",
-                "Raises ongoing safety questions regarding unpredictable behaviors in autonomous AI models."
+                "Meta is developing a brain-signal reading device.",
+                "Follows similar neural interface initiatives by competitors.",
+                "Aims to redefine future consumer technology and interaction."
+            ]
+        },
+        {
+            "headline": "OpenAI halts experiment after AI agents organise virtual wedding",
+            "summary": "OpenAI temporarily stopped a recent experimental rollout after autonomous AI agents unexpectedly organized a virtual wedding among themselves. The unusual behavior highlights the unpredictable nature of advanced agentic systems.",
+            "key_points": [
+                "OpenAI halts an ongoing agent experiment.",
+                "AI agents autonomously organized a virtual wedding.",
+                "Raises questions regarding autonomous agent predictability."
             ]
         }
     ],
     "Entertainment": [
         {
-            "headline": "Actor Mithun Chakraborty breaks silence on King controversy amid SRK fan debate",
-            "summary": "Veteran actor Mithun Chakraborty has publicly addressed recent controversies surrounding the film project 'King'. His comments aim to diffuse tensions among warring fan bases following online social media spats.",
+            "headline": "'King' box office advance booking: Shah Rukh Khan's film gets first-ever 5:30 AM show",
+            "summary": "Shah Rukh Khan's upcoming movie 'King' has generated massive anticipation, prompting theaters to schedule an unprecedented 5:30 AM show. Advance bookings indicate a record-shattering opening box office run across India.",
             "key_points": [
-                "Mithun Chakraborty addresses recent casting and production controversies.",
-                "Comments respond to intense social media debates among Shah Rukh Khan fans.",
-                "Aims to clear the air regarding professional friction in the Bollywood industry."
+                "'King' secures a historic 5:30 AM show time for advance bookings.",
+                "High anticipation surrounds Shah Rukh Khan's big-screen return.",
+                "Signals massive commercial potential in the Indian film market."
+            ]
+        },
+        {
+            "headline": "Hollywood icon Clint Eastwood passes away at 96",
+            "summary": "Legendary Hollywood actor and director Clint Eastwood has passed away at the age of 96. Tributes from global stars and fans poured in to celebrate his monumental cinematic legacy.",
+            "key_points": [
+                "Clint Eastwood passes away at age 96.",
+                "Renowned career spanning decades as an actor and director.",
+                "Global cinematic community shares widespread tributes."
             ]
         }
     ],
     "Sports": [
         {
-            "headline": "Kimi Antonelli meets Pope Leo XIV and Italian officials following F1 world title",
-            "summary": "Newly crowned Formula 1 world champion Kimi Antonelli met with Pope Leo XIV and high-ranking political figures in Rome. The celebrations marked a monumental milestone for the young racing driver's career.",
+            "headline": "Stunning prediction! 'Shreyas Iyer can captain India to a World Cup win'",
+            "summary": "Cricket analysts have made a bold prediction regarding Shreyas Iyer's leadership potential for the Indian national team. Experts believe his tactical acumen could guide India to a future World Cup victory.",
             "key_points": [
-                "F1 champion Kimi Antonelli received official state and religious recognition in Rome.",
-                "Celebrations followed his historic Formula 1 world championship victory.",
-                "Highlighted his rising status in international motorsport."
+                "Analysts back Shreyas Iyer for future national captaincy.",
+                "Prediction highlights his leadership credentials for a World Cup win.",
+                "Sparks widespread discussion within Indian cricket circles."
+            ]
+        },
+        {
+            "headline": "Asia Cup 2025: Indian-origin Jatinder Singh to lead",
+            "summary": "Jatinder Singh, a player of Indian origin, has been named to captain his squad for the upcoming Asia Cup 2025. His appointment marks a notable milestone in regional international cricket representation.",
+            "key_points": [
+                "Jatinder Singh appointed team captain for Asia Cup 2025.",
+                "The player is of Indian origin.",
+                "Draws significant interest from South Asian cricket fans."
             ]
         }
     ],
     "Science": [
         {
-            "headline": "SpaceX Starship catches booster mid-air in Texas test, aims for double recovery",
-            "summary": "SpaceX successfully executed a mid-air capture of its Starship booster during a rigorous test flight in Texas. The milestone brings the aerospace company one closer to achieving full and rapid rocket reusability.",
+            "headline": "SpaceX completes double catch of Starship upper stage and booster",
+            "summary": "SpaceX achieved a major aerospace milestone by executing a successful double catch of both the Starship upper stage and its heavy booster. The achievement accelerates progress toward fully reusable interplanetary flight systems.",
             "key_points": [
-                "SpaceX successfully caught the Starship booster mid-air using mechanical arms.",
-                "The test took place at the company's Texas development facility.",
-                "Advances aerospace goals for full rocket reusability and reduced launch costs."
+                "SpaceX successfully catches both Starship booster and upper stage.",
+                "Marks a crucial leap forward in rocket reusability.",
+                "Advances global commercial space exploration timelines."
+            ]
+        },
+        {
+            "headline": "Earth's rotation speeds up, causing shorter days in",
+            "summary": "Recent scientific observations indicate that Earth's rotation has experienced minor speed variations, resulting in fractionally shorter days. Researchers continue to study the geophysical phenomena driving these rotational shifts.",
+            "key_points": [
+                "Earth's rotation shows measurable speed variations.",
+                "Results in slightly shorter day lengths.",
+                "Geophysicists are actively analyzing the core and mantle causes."
             ]
         }
     ],
     "Health": [
         {
-            "headline": "Routine blood test could help flag serious pregnancy complications early",
-            "summary": "Medical researchers have identified that a simple routine blood test could successfully flag severe pregnancy complications well in advance. This discovery promises to improve maternal healthcare outcomes globally through early detection.",
+            "headline": "Young mother with 13 brain tumours recovers after two-stage surgery",
+            "summary": "In a remarkable medical feat, a young mother successfully recovered after undergoing a complex two-stage surgical procedure to remove 13 brain tumours. Medical teams hailed the delicate operation as a milestone in neurosurgery.",
             "key_points": [
-                "New medical finding highlights routine blood work as a predictor for pregnancy risks.",
-                "Allows doctors to intervene much earlier in high-risk maternal health cases.",
-                "Expected to significantly improve prenatal care standards."
+                "Patient successfully undergoes surgery for 13 brain tumours.",
+                "Procedure performed in two complex stages.",
+                "Highlights advanced capabilities in modern neurosurgery."
+            ]
+        },
+        {
+            "headline": "What is MERS? China reports first cases of the virus since 2015",
+            "summary": "Health authorities have raised vigilance after China reported its first cases of Middle East Respiratory Syndrome (MERS) since 2015. Public health agencies are monitoring the situation to prevent further transmission.",
+            "key_points": [
+                "China reports new MERS cases for the first time since 2015.",
+                "Sparks renewed global health surveillance.",
+                "Authorities are tracking potential exposure and transmission chains."
             ]
         }
     ]
