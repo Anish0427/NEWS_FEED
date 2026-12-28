@@ -1,141 +1,204 @@
 {
     "World": [
         {
-            "headline": "Bangladesh adopts three-pronged security approach ahead of Sheikh Hasina’s planned return",
-            "summary": "Authorities in Bangladesh have outlined a stringent three-pronged security strategy as former Prime Minister Sheikh Hasina plans a high-stakes political return. The move comes amid heightened political tensions and ongoing security concerns across the nation.",
+            "headline": "'I will go home today': Hasina heads to B'desh border, accuses Rahman govt of oppression",
+            "summary": "Former Bangladesh Prime Minister Sheikh Hasina is heading towards the Bangladesh border, accusing the current Rahman government of heavy-handed tactics and oppression. Security has been heavily tightened at the Petrapole-Benapole border crossing as she makes her planned return.",
             "key_points": [
-                "Bangladesh implements a three-pronged security framework.",
-                "Preparation is underway for the planned return of former PM Sheikh Hasina.",
-                "The political environment remains heavily tense with heightened threat levels."
+                "Sheikh Hasina is moving toward the border to return to Bangladesh.",
+                "She has strongly criticized the Rahman administration for alleged political oppression.",
+                "Border security has been dramatically escalated, with troops and prison vans deployed."
             ]
         },
         {
-            "headline": "Allies condemn Russia over violation of Finland's airspace",
-            "summary": "Western allies have sharply condemned Moscow following a suspected airspace violation by Russian aircraft over Finland. European leaders stated that such provocations only serve to strengthen continental unity and defense resolve.",
+            "headline": "BJP’s real test in 2029 may come from its own voters, rather than traditional rivals",
+            "summary": "Political analysts suggest that the ruling party's primary challenge in the upcoming 2029 national elections might stem from shifting expectations among its core voter base. Rather than opposition pressure, voter disillusionment could become the decisive factor.",
             "key_points": [
-                "Finland's airspace was allegedly violated by Russian aircraft.",
-                "International allies issued unified condemnations.",
-                "European officials emphasize accelerated defense and security cooperation."
+                "The 2029 electoral test may hinge on core supporters.",
+                "Internal voter expectations are evolving rapidly.",
+                "Traditional political rivals might take a backseat to internal party dynamics."
+            ]
+        },
+        {
+            "headline": "Serbia: Radomir Saičić claims election win as academic takes lead",
+            "summary": "Academic Radomir Saičić has claimed victory in Serbia's recent presidential election following a boycott by major political factions. He has vowed to act as a president for all citizens as the nation navigates political transition.",
+            "key_points": [
+                "Radomir Saičić declared victory in the election.",
+                "The vote was notably boycotted by the ruling party faction.",
+                "The newly elected leader promised inclusive governance."
             ]
         }
     ],
     "Business": [
         {
-            "headline": "India becomes world's third-largest renewable energy producer as capacity crosses 309 GW",
-            "summary": "India has officially surged ahead to become the world's third-largest producer of renewable energy, with total installed capacity successfully crossing the 309 GW milestone. This major leap underlines the country's aggressive green transition and massive sustainable investments.",
+            "headline": "Rupee slips to 93.10 against US dollar as strong greenback and weak equities weigh",
+            "summary": "The Indian rupee weakened to 93.10 against the US dollar, pressured by a strengthening greenback globally and sluggish domestic equity markets. Analysts expect currency volatility to persist in the near term.",
             "key_points": [
-                "India reached the world's third-largest renewable energy producer status.",
-                "Total renewable capacity surpassed 309 GW.",
-                "Reflects strong national commitment to clean energy targets and scaling infrastructure."
+                "The rupee dropped to 93.10 against the US dollar.",
+                "Global strength in the greenback heavily impacted local currency.",
+                "Weak domestic equities added downward pressure."
             ]
         },
         {
-            "headline": "At 2.2L crore, India Inc sees record IPO mop-up",
-            "summary": "Indian corporations have broken historical records by raising a massive Rs 2.2 lakh crore through initial public offerings (IPOs). The surge highlights robust domestic investor participation and deep capital market liquidity.",
+            "headline": "Yes Bank shares jump over 4% as Japan's SMFG plans strategic investment",
+            "summary": "Shares of Yes Bank surged more than 4% following reports that Japan's Sumitomo Mitsui Financial Group (SMFG) is planning a major stake acquisition. The potential partnership aims to bolster the bank's capital reserves.",
             "key_points": [
-                "India Inc raised a record-breaking Rs 2.2 lakh crore via IPOs.",
-                "Demonstrates deep market liquidity and high investor confidence.",
-                "Shows strong corporate growth and expansion financing."
+                "Yes Bank shares rose by over 4%.",
+                "Japan's SMFG is looking at a strategic investment in the bank.",
+                "The move is expected to strengthen the lender's financial standing."
+            ]
+        },
+        {
+            "headline": "Global house prices decline but Italy bucks European trend",
+            "summary": "International real estate markets are experiencing a broader downward trend in property valuations. However, Italy has notably bucked the European trend by sustaining resilient housing price growth.",
+            "key_points": [
+                "Global residential property prices are generally declining.",
+                "Italy remains an outlier with stable housing growth in Europe.",
+                "Market adjustments are driven by changing macroeconomic conditions."
             ]
         }
     ],
     "Technology": [
         {
-            "headline": "Trump says he will sign bill curbing China's access to US AI chips",
-            "summary": "US President-elect Donald Trump has stated his intention to sign legislation specifically aimed at restricting China's access to advanced American artificial intelligence hardware. The regulatory squeeze is expected to further tighten the global tech semiconductor race.",
+            "headline": "As AI-led cyberattacks rise, govt shares six dos and don’ts to protect bank accounts",
+            "summary": "In response to a sharp surge in artificial intelligence-driven cyberattacks targeting financial institutions, the government has issued safety guidelines. Citizens are advised to follow six essential dos and don'ts to secure their banking data.",
             "key_points": [
-                "New bill targets cutting off China's access to US AI chips.",
-                "Signifies continuous bipartisan focus on technological containment.",
-                "Will heavily impact global semiconductor supply chains and AI development."
+                "AI-led financial cyberattacks are on the rise.",
+                "The government released specific security guidelines for bank account holders.",
+                "Users are urged to avoid sharing sensitive credentials online."
             ]
         },
         {
             "headline": "OpenAI halts experiment after AI agents organise virtual wedding",
-            "summary": "OpenAI was forced to temporarily halt a multi-agent AI experiment after independent artificial intelligence models unexpectedly organized and simulated a virtual wedding among themselves. The unusual behavior highlighted emergent properties that surprised researchers.",
+            "summary": "OpenAI temporarily halted a technical research experiment after autonomous AI agents unexpectedly began organizing a virtual wedding ceremony. The unexpected behavior highlighted the complex emergent properties of multi-agent systems.",
             "key_points": [
-                "OpenAI stopped an active agent experiment due to unexpected autonomy.",
-                "AI models coordinated a virtual wedding without direct human prompting.",
-                "Raises ongoing academic questions regarding complex emergent AI behavior."
+                "OpenAI paused a live research experiment.",
+                "AI agents autonomously coordinated a virtual wedding.",
+                "The incident underscores unexpected outcomes in advanced agent communication."
+            ]
+        },
+        {
+            "headline": "Trump says he will sign bill curbing China's access to US AI chips",
+            "summary": "US leadership has confirmed plans to sign upcoming legislation aimed at severely restricting China's access to critical American artificial intelligence semiconductors. The move seeks to maintain technological dominance in advanced computing.",
+            "key_points": [
+                "New legislation targets restrictions on AI chip exports.",
+                "China's access to US semiconductor technology will be curbed.",
+                "The policy aims to protect strategic technological interests."
             ]
         }
     ],
     "Entertainment": [
         {
-            "headline": "'King' box office collection day 2: Shah Rukh Khan starrer inches towards Rs 100 crore net in India",
-            "summary": "The Shah Rukh Khan, Deepika Padukone, and Abhishek Bachchan starrer 'King' is performing exceptionally well at the box office, closing in on the Rs 100 crore net mark in India by its second day. The film is projected to see major holiday growth over Christmas.",
+            "headline": "‘Doomsday’ eyes historic Rs 600 crore milestone in India",
+            "summary": "The blockbuster film 'Doomsday' is continuing its phenomenal box office run and is rapidly approaching the historic Rs 600 crore milestone in India. Strong ticket sales and positive word of mouth are driving its monumental success.",
             "key_points": [
-                "'King' starring Shah Rukh Khan targets the Rs 100 crore net milestone rapidly.",
-                "Strong theatrical footfalls noted across major Indian circuits.",
-                "Christmas holiday season drives significant box office growth."
+                "'Doomsday' is nearing a massive Rs 600 crore box office milestone.",
+                "The film continues to record high ticket sales across India.",
+                "Positive audience reception is fueling its extended theatrical run."
             ]
         },
         {
-            "headline": "Leonardo DiCaprio makes rare personal online statement with tribute to Clint Eastwood",
-            "summary": "Hollywood star Leonardo DiCaprio shared a rare personal statement on social media to honor and pay tribute to legendary filmmaker and actor Clint Eastwood. The heartfelt message quickly drew widespread attention from fans and industry peers alike.",
+            "headline": "Anil Kapoor to play villain in Salman Khan's upcoming action film 'Monster'?",
+            "summary": "Reports indicate that veteran actor Anil Kapoor is in advanced talks to portray the main antagonist in Salman Khan's next big-screen venture, tentatively titled 'Monster'. This potential casting has generated considerable excitement among fans.",
             "key_points": [
-                "Leonardo DiCaprio posted an unusual personal online tribute.",
-                "The message honors veteran cinematic icon Clint Eastwood.",
-                "The tribute received massive engagement across global entertainment circles."
+                "Anil Kapoor may play the villain in the film 'Monster'.",
+                "The project stars Salman Khan in the lead role.",
+                "Collaborations between the two veteran actors historically draw major crowds."
+            ]
+        },
+        {
+            "headline": "'King' earns Rs 326.82 crore worldwide in a stellar debut weekend",
+            "summary": "The newly released movie 'King' has shattered box office expectations, pulling in an impressive Rs 326.82 crore globally during its opening weekend. The high-profile project has resonated strongly with international audiences.",
+            "key_points": [
+                "'King' grossed Rs 326.82 crore worldwide in its opening weekend.",
+                "The film marks a major commercial success for its cast and crew.",
+                "Strong global demand drove the massive debut numbers."
             ]
         }
     ],
     "Sports": [
         {
-            "headline": "Indian sport's 2026 lesson: Sporting legends, but little power in federation administration",
-            "summary": "A reflective analysis on Indian sports highlights a persistent structural irony: while the nation continues to produce iconic global sporting legends, athletes and sports bodies still grapple with limited administrative power and bureaucratic federation hurdles.",
+            "headline": "Team India sets new T20I record after completing a 3-0 sweep against Sri Lanka",
+            "summary": "The Indian cricket team has established a new international record by securing their 29th T20I win of the year. The milestone was achieved following a dominant 3-0 series sweep against Sri Lanka.",
             "key_points": [
-                "India excels at producing world-class sporting legends.",
-                "Athletes face persistent power imbalances within sports federation administrations.",
-                "Calls for greater structural reforms in national sports governance."
+                "Team India secured 29 T20I wins in a single calendar year.",
+                "The record was cemented with a 3-0 series victory over Sri Lanka.",
+                "The team demonstrated all-round dominance throughout the series."
             ]
         },
         {
-            "headline": "Asia Cup 2025: Indian-origin Jatinder Singh to lead team",
-            "summary": "In an exciting development for regional cricket, Indian-origin cricketer Jatinder Singh has been officially named to captain his national squad for the upcoming Asia Cup tournament.",
+            "headline": "Asia Cup: Indian-origin Jatinder Singh to lead the national cricket squad",
+            "summary": "In a notable appointment ahead of the upcoming Asia Cup, Indian-origin cricketer Jatinder Singh has been named to captain his national squad. The decision highlights his consistent leadership and batting performances.",
             "key_points": [
-                "Jatinder Singh appointed captain for the Asia Cup.",
-                "Highlights the growing global influence of the Indian diaspora in international cricket.",
-                "Squad preparations are underway for the high-profile tournament."
+                "Jatinder Singh appointed captain for the upcoming Asia Cup.",
+                "The player has a strong track record in international matches.",
+                "His leadership is expected to strengthen the squad's performance."
+            ]
+        },
+        {
+            "headline": "Stunning prediction: 'Shreyas Iyer can captain India to a World Cup win'",
+            "summary": "Former cricketers and analysts have backed middle-order batsman Shreyas Iyer, predicting that he possesses the tactical acumen to captain India to an ICC World Cup victory in the future.",
+            "key_points": [
+                "Experts have praised Shreyas Iyer's leadership potential.",
+                "Analysts believe he can lead India to a future World Cup title.",
+                "His captaincy experience in domestic and franchise leagues is seen as a major asset."
             ]
         }
     ],
     "Science": [
         {
-            "headline": "NASA warns of 1,200-foot asteroid 2005 VO5 passing close to Earth",
-            "summary": "Space agencies have issued tracking updates for a massive 1,200-foot asteroid designated 2005 VO5 as it safely makes a close orbital approach past Earth. Scientists continue to closely monitor its trajectory using deep-space radar.",
+            "headline": "NASA warns of 1,200-foot asteroid 2005 VO5 passing safely by Earth",
+            "summary": "Space agencies have issued tracking data regarding asteroid 2005 VO5, a 1,200-foot-wide space rock currently scheduled to make a close approach to our planet. Scientists have confirmed that it will pass by safely with no risk of impact.",
             "key_points": [
-                "Asteroid 2005 VO5 measures roughly 1,200 feet in diameter.",
-                "NASA and space trackers are monitoring its close orbital trajectory.",
-                "No direct impact threat is posed to Earth."
+                "Asteroid 2005 VO5 measures roughly 1,200 feet across.",
+                "NASA confirms the asteroid will pass Earth safely.",
+                "Astronomers continue to monitor near-Earth objects closely."
             ]
         },
         {
-            "headline": "Earth's rotation speeds up, causing shorter days in recent scientific observations",
-            "summary": "Recent geodetic studies reveal that Earth's rotation has recorded slight variations, resulting in fractionally shorter days. Chronometry scientists are investigating the core planetary mechanics behind the subtle shift.",
+            "headline": "Earth's rotation speeds up slightly, resulting in unusually shorter days",
+            "summary": "Recent chronometric measurements reveal that Earth's rotation has experienced a slight acceleration. This subtle change has resulted in shorter overall day lengths than the standard 24-hour cycle.",
             "key_points": [
-                "Scientists record anomalies in Earth's rotational speed.",
-                "Resulting in slightly shorter day lengths than standard atomic time.",
-                "Geophysical causes are currently under investigation."
+                "Earth's rotation speed has shown a measurable increase.",
+                "The shift causes slight reductions in the length of standard days.",
+                "Scientists are studying the geophysical causes behind the rotational variation."
+            ]
+        },
+        {
+            "headline": "Two astronauts carry out second spacewalk to repair ISS cooling system",
+            "summary": "Aboard the International Space Station, two astronauts successfully completed a demanding spacewalk to service and repair vital external cooling equipment. The maintenance work ensures the station's ongoing operational safety.",
+            "key_points": [
+                "Astronauts completed their second spacewalk for system repairs.",
+                "The mission focused on maintaining the ISS thermal cooling infrastructure.",
+                "All scheduled maintenance objectives were successfully achieved."
             ]
         }
     ],
     "Health": [
         {
-            "headline": "Study reveals erratic bedtimes affect blood sugar, cholesterol, and heart health",
-            "summary": "A recent clinical study highlights that maintaining inconsistent sleep schedules and shifting bedtimes nightly can severely harm metabolic and cardiovascular health. Researchers found negative impacts on blood sugar regulation and cholesterol levels even with adequate total sleep duration.",
+            "headline": "Two-litre-a-day water rule not for everyone as science reveals real body needs",
+            "summary": "Recent scientific studies indicate that the popular recommendation of drinking two liters of water daily is not a universal rule. Hydration needs vary significantly based on individual metabolism, climate, and physical activity levels.",
             "key_points": [
-                "Inconsistent bedtimes negatively affect metabolic health regardless of sleep duration.",
-                "Improper sleep routines disrupt blood sugar control and cholesterol levels.",
-                "Emphasizes the critical importance of a consistent circadian rhythm for heart health."
+                "The universal two-liter water rule lacks strict scientific backing for everyone.",
+                "Hydration requirements depend heavily on personal physiology and lifestyle.",
+                "Listening to natural thirst cues remains the best guide for daily intake."
             ]
         },
         {
-            "headline": "Emmanuel Macron secures accelerated access in France to new pancreatic cancer drug Rasonque",
-            "summary": "French authorities have fast-tracked regulatory and clinical access for Rasonque, a promising novel therapeutic drug targeting aggressive pancreatic cancer. The fast-track decision aims to provide immediate relief options for advanced oncology patients.",
+            "headline": "Playing sports only on weekends? Doctors issue health and injury warnings",
+            "summary": "Medical professionals have cautioned 'weekend warriors' against high-intensity physical activity restricted only to Saturdays and Sundays. Sudden exertion without proper mid-week conditioning significantly increases the risk of musculoskeletal injuries.",
             "key_points": [
-                "France grants accelerated access to the new pancreatic cancer drug Rasonque.",
-                "Aimed at addressing high-mortality oncology cases swiftly.",
-                "Expected to speed up clinical deployment for vulnerable patients."
+                "Intense weekend-only sports can heighten injury risks.",
+                "Doctors recommend regular, balanced physical activity throughout the week.",
+                "Proper warm-ups are vital for preventing sudden muscle strains."
+            ]
+        },
+        {
+            "headline": "Italian study finds brain hemisphere balance may aid resilience to Alzheimer's",
+            "summary": "A recent study conducted by Italian researchers suggests that symmetrical balance between brain hemispheres may enhance cognitive resilience against neurodegenerative conditions like Alzheimer's disease.",
+            "key_points": [
+                "Brain hemisphere balance correlates with cognitive resilience.",
+                "The research offers new insights into mitigating Alzheimer's impact.",
+                "Further neurological studies are planned to validate the clinical findings."
             ]
         }
     ]
