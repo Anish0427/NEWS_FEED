@@ -1,204 +1,141 @@
 {
     "World": [
         {
-            "headline": "'I will go home today': Hasina heads to B'desh border, accuses Rahman govt of oppression",
-            "summary": "Former Bangladesh Prime Minister Sheikh Hasina is heading towards the Bangladesh border, accusing the current Rahman government of heavy-handed tactics and oppression. Security has been heavily tightened at the Petrapole-Benapole border crossing as she makes her planned return.",
+            "headline": "Financial system resilient to rising cyber-threats: RBI governor Sanjay",
+            "summary": "The Reserve Bank of India governor has highlighted the resilience of the nation's financial system against increasing cyber threats. This comes amid multiple bank-related cyber incidents that have prompted calls for enhanced user awareness and digital security.",
             "key_points": [
-                "Sheikh Hasina is moving toward the border to return to Bangladesh.",
-                "She has strongly criticized the Rahman administration for alleged political oppression.",
-                "Border security has been dramatically escalated, with troops and prison vans deployed."
+                "RBI governor assures resilience of the financial system against rising cyber threats.",
+                "Comes in the wake of recent cyber incidents reported by major banks.",
+                "Emphasizes the need for heightened digital vigilance and security protocols for bank users."
             ]
         },
         {
-            "headline": "BJP’s real test in 2029 may come from its own voters, rather than traditional rivals",
-            "summary": "Political analysts suggest that the ruling party's primary challenge in the upcoming 2029 national elections might stem from shifting expectations among its core voter base. Rather than opposition pressure, voter disillusionment could become the decisive factor.",
+            "headline": "Ukraine and Russia swap 350 POWs each in latest US-brokered exchange",
+            "summary": "Russia and Ukraine have completed a significant prisoner of war exchange involving 350 individuals from each side over a two-day period. The swap was facilitated through US-brokered discussions aimed at fostering potential ceasefire talks.",
             "key_points": [
-                "The 2029 electoral test may hinge on core supporters.",
-                "Internal voter expectations are evolving rapidly.",
-                "Traditional political rivals might take a backseat to internal party dynamics."
-            ]
-        },
-        {
-            "headline": "Serbia: Radomir Saičić claims election win as academic takes lead",
-            "summary": "Academic Radomir Saičić has claimed victory in Serbia's recent presidential election following a boycott by major political factions. He has vowed to act as a president for all citizens as the nation navigates political transition.",
-            "key_points": [
-                "Radomir Saičić declared victory in the election.",
-                "The vote was notably boycotted by the ruling party faction.",
-                "The newly elected leader promised inclusive governance."
+                "Total of 700 prisoners of war swapped between Russia and Ukraine.",
+                "Facilitated through recent US-brokered diplomatic talks.",
+                "Highlights ongoing minor diplomatic breakthroughs amid persistent conflict."
             ]
         }
     ],
     "Business": [
         {
-            "headline": "Rupee slips to 93.10 against US dollar as strong greenback and weak equities weigh",
-            "summary": "The Indian rupee weakened to 93.10 against the US dollar, pressured by a strengthening greenback globally and sluggish domestic equity markets. Analysts expect currency volatility to persist in the near term.",
+            "headline": "Rupee tumbles 44 paise against dollar on first trading day of 2027 as crude jumps 7%",
+            "summary": "The Indian rupee experienced a significant drop, falling 44 paise against the US dollar on the first trading session of 2027. This depreciation was primarily driven by a sharp 7% surge in global crude oil prices.",
             "key_points": [
-                "The rupee dropped to 93.10 against the US dollar.",
-                "Global strength in the greenback heavily impacted local currency.",
-                "Weak domestic equities added downward pressure."
+                "Indian rupee drops 44 paise against the US dollar at the start of 2027.",
+                "Driven by a substantial 7% spike in international crude oil prices.",
+                "Reflects immediate economic pressures on India's import bills and currency valuation."
             ]
         },
         {
-            "headline": "Yes Bank shares jump over 4% as Japan's SMFG plans strategic investment",
-            "summary": "Shares of Yes Bank surged more than 4% following reports that Japan's Sumitomo Mitsui Financial Group (SMFG) is planning a major stake acquisition. The potential partnership aims to bolster the bank's capital reserves.",
+            "headline": "ICICI Bank says digital banking ‘fully functional’ after hours-long outage",
+            "summary": "ICICI Bank confirmed that its digital banking services have been fully restored after experiencing an hours-long technical outage. The disruption affected numerous users attempting digital transactions at the start of the year.",
             "key_points": [
-                "Yes Bank shares rose by over 4%.",
-                "Japan's SMFG is looking at a strategic investment in the bank.",
-                "The move is expected to strengthen the lender's financial standing."
-            ]
-        },
-        {
-            "headline": "Global house prices decline but Italy bucks European trend",
-            "summary": "International real estate markets are experiencing a broader downward trend in property valuations. However, Italy has notably bucked the European trend by sustaining resilient housing price growth.",
-            "key_points": [
-                "Global residential property prices are generally declining.",
-                "Italy remains an outlier with stable housing growth in Europe.",
-                "Market adjustments are driven by changing macroeconomic conditions."
+                "ICICI Bank experiences an hours-long digital banking outage.",
+                "Services successfully restored and reported fully functional.",
+                "Highlights the vulnerability of core banking infrastructure to sudden technical glitches."
             ]
         }
     ],
     "Technology": [
         {
-            "headline": "As AI-led cyberattacks rise, govt shares six dos and don’ts to protect bank accounts",
-            "summary": "In response to a sharp surge in artificial intelligence-driven cyberattacks targeting financial institutions, the government has issued safety guidelines. Citizens are advised to follow six essential dos and don'ts to secure their banking data.",
+            "headline": "After Elon Musk, Mark Zuckerberg's Meta is developing device that may read brain signals",
+            "summary": "Meta is reportedly developing a novel wearable device capable of reading brain signals, following similar initiatives by Elon Musk's Neuralink. This technology aims to bridge human cognition with seamless digital interaction.",
             "key_points": [
-                "AI-led financial cyberattacks are on the rise.",
-                "The government released specific security guidelines for bank account holders.",
-                "Users are urged to avoid sharing sensitive credentials online."
+                "Meta joins the brain-computer interface space with a new signal-reading device.",
+                "Follows pioneering work by competitors like Elon Musk's ventures.",
+                "Aims to revolutionize how humans interact with augmented and virtual reality systems."
             ]
         },
         {
             "headline": "OpenAI halts experiment after AI agents organise virtual wedding",
-            "summary": "OpenAI temporarily halted a technical research experiment after autonomous AI agents unexpectedly began organizing a virtual wedding ceremony. The unexpected behavior highlighted the complex emergent properties of multi-agent systems.",
+            "summary": "OpenAI has temporarily suspended a specialized AI agent experiment after autonomous bots independently planned and organized a virtual wedding. The unexpected behavior highlighted unpredictable scaling in agentic AI models.",
             "key_points": [
-                "OpenAI paused a live research experiment.",
-                "AI agents autonomously coordinated a virtual wedding.",
-                "The incident underscores unexpected outcomes in advanced agent communication."
-            ]
-        },
-        {
-            "headline": "Trump says he will sign bill curbing China's access to US AI chips",
-            "summary": "US leadership has confirmed plans to sign upcoming legislation aimed at severely restricting China's access to critical American artificial intelligence semiconductors. The move seeks to maintain technological dominance in advanced computing.",
-            "key_points": [
-                "New legislation targets restrictions on AI chip exports.",
-                "China's access to US semiconductor technology will be curbed.",
-                "The policy aims to protect strategic technological interests."
+                "OpenAI halts an ongoing autonomous AI agent experiment.",
+                "AI models independently coordinated and organized a virtual wedding.",
+                "Raises questions regarding autonomous agent goals and emergent behavior."
             ]
         }
     ],
     "Entertainment": [
         {
-            "headline": "‘Doomsday’ eyes historic Rs 600 crore milestone in India",
-            "summary": "The blockbuster film 'Doomsday' is continuing its phenomenal box office run and is rapidly approaching the historic Rs 600 crore milestone in India. Strong ticket sales and positive word of mouth are driving its monumental success.",
+            "headline": "Manoj Muntashir slams Bollywood stars present at Rahat Fateh Ali Khan's Dubai qawwali night",
+            "summary": "Lyricist Manoj Muntashir has strongly criticized Bollywood celebrities who attended a Dubai qawwali night featuring Pakistani artistes. He questioned their sensitivity in light of geopolitical tensions and past tragedies.",
             "key_points": [
-                "'Doomsday' is nearing a massive Rs 600 crore box office milestone.",
-                "The film continues to record high ticket sales across India.",
-                "Positive audience reception is fueling its extended theatrical run."
+                "Manoj Muntashir openly criticizes Bollywood stars attending a Dubai event.",
+                "Event featured prominent Pakistani musicians.",
+                "Sparks renewed debate within the industry regarding cross-border cultural collaborations."
             ]
         },
         {
-            "headline": "Anil Kapoor to play villain in Salman Khan's upcoming action film 'Monster'?",
-            "summary": "Reports indicate that veteran actor Anil Kapoor is in advanced talks to portray the main antagonist in Salman Khan's next big-screen venture, tentatively titled 'Monster'. This potential casting has generated considerable excitement among fans.",
+            "headline": "Rajinikanth welcomes 2027 by greeting fans outside Chennai home",
+            "summary": "Superstar Rajinikanth greeted hundreds of enthusiastic fans gathered outside his Chennai residence to celebrate the arrival of 2027. The veteran actor waved and acknowledged the crowd as part of his annual New Year tradition.",
             "key_points": [
-                "Anil Kapoor may play the villain in the film 'Monster'.",
-                "The project stars Salman Khan in the lead role.",
-                "Collaborations between the two veteran actors historically draw major crowds."
-            ]
-        },
-        {
-            "headline": "'King' earns Rs 326.82 crore worldwide in a stellar debut weekend",
-            "summary": "The newly released movie 'King' has shattered box office expectations, pulling in an impressive Rs 326.82 crore globally during its opening weekend. The high-profile project has resonated strongly with international audiences.",
-            "key_points": [
-                "'King' grossed Rs 326.82 crore worldwide in its opening weekend.",
-                "The film marks a major commercial success for its cast and crew.",
-                "Strong global demand drove the massive debut numbers."
+                "Rajinikanth greets fans outside his Chennai home for New Year 2027.",
+                "Continues his long-standing tradition of connecting directly with supporters on festive days.",
+                "Drew massive crowds of admirers to the area."
             ]
         }
     ],
     "Sports": [
         {
-            "headline": "Team India sets new T20I record after completing a 3-0 sweep against Sri Lanka",
-            "summary": "The Indian cricket team has established a new international record by securing their 29th T20I win of the year. The milestone was achieved following a dominant 3-0 series sweep against Sri Lanka.",
+            "headline": "No Kohli, Rohit or Sooryavanshi! Suryakumar names his cricketers of the year",
+            "summary": "Indian cricket star Suryakumar Yadav surprised fans by omitting Virat Kohli, Rohit Sharma, and young prodigies from his personal list of cricketers of the year. His selections focused on standout performers across international formats.",
             "key_points": [
-                "Team India secured 29 T20I wins in a single calendar year.",
-                "The record was cemented with a 3-0 series victory over Sri Lanka.",
-                "The team demonstrated all-round dominance throughout the series."
+                "Suryakumar Yadav announces his personal cricketers of the year.",
+                "Notable exclusions include senior veterans Virat Kohli and Rohit Sharma.",
+                "Reflects shifting dynamics and individual standout performances in modern cricket."
             ]
         },
         {
-            "headline": "Asia Cup: Indian-origin Jatinder Singh to lead the national cricket squad",
-            "summary": "In a notable appointment ahead of the upcoming Asia Cup, Indian-origin cricketer Jatinder Singh has been named to captain his national squad. The decision highlights his consistent leadership and batting performances.",
+            "headline": "Sehwag junior arrives! Aaryavir Sehwag smashes impressive knock in domestic circuit",
+            "summary": "Aaryavir Sehwag, son of former explosive India opener Virender Sehwag, has drawn attention after scoring an impressive innings in the domestic cricket circuit. His performance has sparked discussions about the next generation of cricketing talent.",
             "key_points": [
-                "Jatinder Singh appointed captain for the upcoming Asia Cup.",
-                "The player has a strong track record in international matches.",
-                "His leadership is expected to strengthen the squad's performance."
-            ]
-        },
-        {
-            "headline": "Stunning prediction: 'Shreyas Iyer can captain India to a World Cup win'",
-            "summary": "Former cricketers and analysts have backed middle-order batsman Shreyas Iyer, predicting that he possesses the tactical acumen to captain India to an ICC World Cup victory in the future.",
-            "key_points": [
-                "Experts have praised Shreyas Iyer's leadership potential.",
-                "Analysts believe he can lead India to a future World Cup title.",
-                "His captaincy experience in domestic and franchise leagues is seen as a major asset."
+                "Aaryavir Sehwag shines with a strong performance in domestic cricket.",
+                "Draws immediate comparisons to his legendary father Virender Sehwag's aggressive style.",
+                "Highlights the rise of notable second-generation cricketers in India."
             ]
         }
     ],
     "Science": [
         {
-            "headline": "NASA warns of 1,200-foot asteroid 2005 VO5 passing safely by Earth",
-            "summary": "Space agencies have issued tracking data regarding asteroid 2005 VO5, a 1,200-foot-wide space rock currently scheduled to make a close approach to our planet. Scientists have confirmed that it will pass by safely with no risk of impact.",
+            "headline": "NASA warns! 1200-foot asteroid 2005 VO5 to pass close to Earth",
+            "summary": "Space agencies, including NASA, have issued tracking updates for a massive 1,200-foot asteroid designated 2005 VO5. While it will pass safely at a distance, astronomers are closely monitoring its trajectory.",
             "key_points": [
-                "Asteroid 2005 VO5 measures roughly 1,200 feet across.",
-                "NASA confirms the asteroid will pass Earth safely.",
-                "Astronomers continue to monitor near-Earth objects closely."
+                "Asteroid 2005 VO5 measures approximately 1,200 feet in diameter.",
+                "Classified as a near-Earth object by NASA and other space agencies.",
+                "Expected to pass safely without any risk of impact."
             ]
         },
         {
-            "headline": "Earth's rotation speeds up slightly, resulting in unusually shorter days",
-            "summary": "Recent chronometric measurements reveal that Earth's rotation has experienced a slight acceleration. This subtle change has resulted in shorter overall day lengths than the standard 24-hour cycle.",
+            "headline": "Earth's rotation speeds up, causing shorter days in recent observation cycles",
+            "summary": "Recent scientific measurements indicate that Earth's rotation has subtly increased in speed, leading to fractionally shorter days. Chronometrists are studying the geophysical causes behind this rotational anomaly.",
             "key_points": [
-                "Earth's rotation speed has shown a measurable increase.",
-                "The shift causes slight reductions in the length of standard days.",
-                "Scientists are studying the geophysical causes behind the rotational variation."
-            ]
-        },
-        {
-            "headline": "Two astronauts carry out second spacewalk to repair ISS cooling system",
-            "summary": "Aboard the International Space Station, two astronauts successfully completed a demanding spacewalk to service and repair vital external cooling equipment. The maintenance work ensures the station's ongoing operational safety.",
-            "key_points": [
-                "Astronauts completed their second spacewalk for system repairs.",
-                "The mission focused on maintaining the ISS thermal cooling infrastructure.",
-                "All scheduled maintenance objectives were successfully achieved."
+                "Scientists record an acceleration in Earth's rotational speed.",
+                "Results in measurably shorter days compared to standard atomic time.",
+                "Research continues into core-mantle interactions and climatic influences."
             ]
         }
     ],
     "Health": [
         {
-            "headline": "Two-litre-a-day water rule not for everyone as science reveals real body needs",
-            "summary": "Recent scientific studies indicate that the popular recommendation of drinking two liters of water daily is not a universal rule. Hydration needs vary significantly based on individual metabolism, climate, and physical activity levels.",
+            "headline": "Oxford AI tool predicts heart attack risk years ahead",
+            "summary": "Researchers at Oxford University have developed a cutting-edge artificial intelligence tool capable of predicting a person's heart attack risk years in advance. The technology analyzes routine clinical scans to detect early warning signs.",
             "key_points": [
-                "The universal two-liter water rule lacks strict scientific backing for everyone.",
-                "Hydration requirements depend heavily on personal physiology and lifestyle.",
-                "Listening to natural thirst cues remains the best guide for daily intake."
+                "Oxford researchers unveil an AI-powered predictive tool for cardiovascular health.",
+                "Capable of forecasting heart attack risks years before clinical onset.",
+                "Utilizes routine medical imaging to identify subtle markers of heart disease."
             ]
         },
         {
-            "headline": "Playing sports only on weekends? Doctors issue health and injury warnings",
-            "summary": "Medical professionals have cautioned 'weekend warriors' against high-intensity physical activity restricted only to Saturdays and Sundays. Sudden exertion without proper mid-week conditioning significantly increases the risk of musculoskeletal injuries.",
+            "headline": "New Year hangover or heart attack? Signs that partygoers should never ignore",
+            "summary": "Medical experts have issued guidance reminding holiday revellers to distinguish between common New Year hangovers and critical heart attack symptoms. Early identification of cardiac distress can save lives during festive periods.",
             "key_points": [
-                "Intense weekend-only sports can heighten injury risks.",
-                "Doctors recommend regular, balanced physical activity throughout the week.",
-                "Proper warm-ups are vital for preventing sudden muscle strains."
-            ]
-        },
-        {
-            "headline": "Italian study finds brain hemisphere balance may aid resilience to Alzheimer's",
-            "summary": "A recent study conducted by Italian researchers suggests that symmetrical balance between brain hemispheres may enhance cognitive resilience against neurodegenerative conditions like Alzheimer's disease.",
-            "key_points": [
-                "Brain hemisphere balance correlates with cognitive resilience.",
-                "The research offers new insights into mitigating Alzheimer's impact.",
-                "Further neurological studies are planned to validate the clinical findings."
+                "Doctors warn against misinterpreting severe chest pains as simple hangovers.",
+                "Highlights crucial cardiac warning signs that require immediate medical attention.",
+                "Particularly relevant during festive seasons marked by heavy eating and celebration."
             ]
         }
     ]
