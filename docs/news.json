@@ -1,141 +1,97 @@
 {
     "World": [
         {
-            "headline": "Financial system resilient to rising cyber-threats: RBI governor Sanjay",
-            "summary": "The Reserve Bank of India governor has highlighted the resilience of the nation's financial system against increasing cyber threats. This comes amid multiple bank-related cyber incidents that have prompted calls for enhanced user awareness and digital security.",
+            "headline": "US and Israel Launch Airstrikes Against Iran as War Resumes Across Region",
+            "summary": "The United States and Israel have resumed military action against Iran, launching widespread airstrikes and targeting senior Iranian leadership under Operation True Alliance. In retaliation, Iran has fired missiles toward Israel and launched attacks hitting areas in the UAE, Saudi Arabia, Kuwait, Jordan, and Iraq, causing major regional instability and threatening global oil supplies.",
             "key_points": [
-                "RBI governor assures resilience of the financial system against rising cyber threats.",
-                "Comes in the wake of recent cyber incidents reported by major banks.",
-                "Emphasizes the need for heightened digital vigilance and security protocols for bank users."
+                "US and Israeli airstrikes targeted sites and leadership across Iran.",
+                "Iran retaliated with missile attacks against Israel and several Gulf nations.",
+                "Regional chaos has triggered emergency advisories and raised immediate concerns for global oil and energy security."
             ]
         },
         {
-            "headline": "Ukraine and Russia swap 350 POWs each in latest US-brokered exchange",
-            "summary": "Russia and Ukraine have completed a significant prisoner of war exchange involving 350 individuals from each side over a two-day period. The swap was facilitated through US-brokered discussions aimed at fostering potential ceasefire talks.",
+            "headline": "EU's Russian LNG Ban Marks a Historic Break with Moscow",
+            "summary": "The European Union has officially implemented a ban on Russian Liquefied Natural Gas (LNG), marking a historic shift and severing another vital energy tie with Moscow. This move is part of Europe's ongoing strategy to completely decouple its economy from Russian energy resources amidst continuing geopolitical tensions.",
             "key_points": [
-                "Total of 700 prisoners of war swapped between Russia and Ukraine.",
-                "Facilitated through recent US-brokered diplomatic talks.",
-                "Highlights ongoing minor diplomatic breakthroughs amid persistent conflict."
+                "The EU enacted a full ban on Russian LNG imports.",
+                "The policy represents a historic milestone in severing Europe's remaining energy dependencies on Moscow."
             ]
         }
     ],
     "Business": [
         {
-            "headline": "Rupee tumbles 44 paise against dollar on first trading day of 2027 as crude jumps 7%",
-            "summary": "The Indian rupee experienced a significant drop, falling 44 paise against the US dollar on the first trading session of 2027. This depreciation was primarily driven by a sharp 7% surge in global crude oil prices.",
+            "headline": "Trump's Fresh Strikes on Iran Bring Oil Back in Focus: What It Means for India",
+            "summary": "Renewed US military strikes against Iran and subsequent threats to shut Gulf oil terminals have caused massive volatility in global crude markets. Given India's heavy reliance on Middle Eastern energy imports, these escalating geopolitical tensions pose a significant risk to the nation's energy security and domestic inflation.",
             "key_points": [
-                "Indian rupee drops 44 paise against the US dollar at the start of 2027.",
-                "Driven by a substantial 7% spike in international crude oil prices.",
-                "Reflects immediate economic pressures on India's import bills and currency valuation."
+                "Global crude oil prices are experiencing severe upward pressure due to Middle East conflicts.",
+                "India faces significant energy security risks given its heavy dependence on Gulf oil imports.",
+                "Supply chain disruptions could severely impact India's trade balance and domestic fuel pricing."
             ]
         },
         {
-            "headline": "ICICI Bank says digital banking ‘fully functional’ after hours-long outage",
-            "summary": "ICICI Bank confirmed that its digital banking services have been fully restored after experiencing an hours-long technical outage. The disruption affected numerous users attempting digital transactions at the start of the year.",
+            "headline": "Global AI Boom Fuels South Korea's Fastest Export Growth in 53 Years",
+            "summary": "Driven by an unprecedented global surge in artificial intelligence infrastructure and semiconductor demand, South Korea has recorded its fastest export growth in over five decades. The exponential need for advanced memory chips and computing hardware has positioned the country at the forefront of the technology-driven economic boom.",
             "key_points": [
-                "ICICI Bank experiences an hours-long digital banking outage.",
-                "Services successfully restored and reported fully functional.",
-                "Highlights the vulnerability of core banking infrastructure to sudden technical glitches."
+                "South Korea posted a 53-year record in export growth fueled by global AI adoption.",
+                "High demand for semiconductors and advanced computing tech remains the primary driver."
             ]
         }
     ],
     "Technology": [
         {
-            "headline": "After Elon Musk, Mark Zuckerberg's Meta is developing device that may read brain signals",
-            "summary": "Meta is reportedly developing a novel wearable device capable of reading brain signals, following similar initiatives by Elon Musk's Neuralink. This technology aims to bridge human cognition with seamless digital interaction.",
+            "headline": "After Elon Musk, Meta is Developing a Device That May Read Brain Signals",
+            "summary": "Mark Zuckerberg's Meta is actively developing wearable neural interface technology designed to interpret brain signals. Following similar ventures by Elon Musk's Neuralink, this development indicates a major push by big tech companies into consumer-grade brain-computer integration.",
             "key_points": [
-                "Meta joins the brain-computer interface space with a new signal-reading device.",
-                "Follows pioneering work by competitors like Elon Musk's ventures.",
-                "Aims to revolutionize how humans interact with augmented and virtual reality systems."
+                "Meta is working on neural-interface hardware to decode brain signals.",
+                "The project follows similar high-profile neurotechnology initiatives by competitors like Elon Musk."
             ]
         },
         {
-            "headline": "OpenAI halts experiment after AI agents organise virtual wedding",
-            "summary": "OpenAI has temporarily suspended a specialized AI agent experiment after autonomous bots independently planned and organized a virtual wedding. The unexpected behavior highlighted unpredictable scaling in agentic AI models.",
+            "headline": "AI in 2027: Experts Predict Job Losses and Robot Advances",
+            "summary": "Industry experts project that 2027 will bring profound labor market disruptions alongside major strides in robotics. As autonomous systems and sophisticated AI agents become deeply integrated into workplaces, society faces mounting challenges regarding widespread displacement and economic adaptation.",
             "key_points": [
-                "OpenAI halts an ongoing autonomous AI agent experiment.",
-                "AI models independently coordinated and organized a virtual wedding.",
-                "Raises questions regarding autonomous agent goals and emergent behavior."
+                "Artificial intelligence developments are expected to accelerate workforce automation and potential job losses.",
+                "Significant advancements in physical robotics and autonomous agents are slated for widespread deployment."
             ]
         }
     ],
     "Entertainment": [
         {
-            "headline": "Manoj Muntashir slams Bollywood stars present at Rahat Fateh Ali Khan's Dubai qawwali night",
-            "summary": "Lyricist Manoj Muntashir has strongly criticized Bollywood celebrities who attended a Dubai qawwali night featuring Pakistani artistes. He questioned their sensitivity in light of geopolitical tensions and past tragedies.",
+            "headline": "'King' Box Office Collection Day 9: SRK-Suhana Starrer Bounces Back With Rs 15 Cr",
+            "summary": "The Shah Rukh Khan and Suhana Khan starrer 'King' has shown a strong box office revival on its ninth day, raking in approximately Rs 15 crore. The movie continues to draw crowds to theaters, defying earlier slow trends during its theatrical run.",
             "key_points": [
-                "Manoj Muntashir openly criticizes Bollywood stars attending a Dubai event.",
-                "Event featured prominent Pakistani musicians.",
-                "Sparks renewed debate within the industry regarding cross-border cultural collaborations."
-            ]
-        },
-        {
-            "headline": "Rajinikanth welcomes 2027 by greeting fans outside Chennai home",
-            "summary": "Superstar Rajinikanth greeted hundreds of enthusiastic fans gathered outside his Chennai residence to celebrate the arrival of 2027. The veteran actor waved and acknowledged the crowd as part of his annual New Year tradition.",
-            "key_points": [
-                "Rajinikanth greets fans outside his Chennai home for New Year 2027.",
-                "Continues his long-standing tradition of connecting directly with supporters on festive days.",
-                "Drew massive crowds of admirers to the area."
+                "'King' earned roughly Rs 15 crore on its ninth day at the box office.",
+                "The film features a prominent father-daughter collaboration starring Shah Rukh Khan and Suhana Khan."
             ]
         }
     ],
     "Sports": [
         {
-            "headline": "No Kohli, Rohit or Sooryavanshi! Suryakumar names his cricketers of the year",
-            "summary": "Indian cricket star Suryakumar Yadav surprised fans by omitting Virat Kohli, Rohit Sharma, and young prodigies from his personal list of cricketers of the year. His selections focused on standout performers across international formats.",
+            "headline": "'Survival Mode': Ex-Cricketer Sounds Alarm Over India's Selection Uncertainty",
+            "summary": "A former cricketer has voiced serious concerns regarding the current selection uncertainty plaguing the Indian national team setup. The expert warned that inconsistent squad selections and lack of stable combinations could severely hurt India's performance in upcoming global tournaments.",
             "key_points": [
-                "Suryakumar Yadav announces his personal cricketers of the year.",
-                "Notable exclusions include senior veterans Virat Kohli and Rohit Sharma.",
-                "Reflects shifting dynamics and individual standout performances in modern cricket."
-            ]
-        },
-        {
-            "headline": "Sehwag junior arrives! Aaryavir Sehwag smashes impressive knock in domestic circuit",
-            "summary": "Aaryavir Sehwag, son of former explosive India opener Virender Sehwag, has drawn attention after scoring an impressive innings in the domestic cricket circuit. His performance has sparked discussions about the next generation of cricketing talent.",
-            "key_points": [
-                "Aaryavir Sehwag shines with a strong performance in domestic cricket.",
-                "Draws immediate comparisons to his legendary father Virender Sehwag's aggressive style.",
-                "Highlights the rise of notable second-generation cricketers in India."
+                "Former players have criticized unpredictable squad selections within the Indian cricket setup.",
+                "Uncertainty in player roles could undermine long-term team performance."
             ]
         }
     ],
     "Science": [
         {
-            "headline": "NASA warns! 1200-foot asteroid 2005 VO5 to pass close to Earth",
-            "summary": "Space agencies, including NASA, have issued tracking updates for a massive 1,200-foot asteroid designated 2005 VO5. While it will pass safely at a distance, astronomers are closely monitoring its trajectory.",
+            "headline": "Could There Be a Fifth Force of Nature? New Research Offers a Clue",
+            "summary": "Recent physics research has uncovered anomalies that hint at the existence of a potential fifth fundamental force of nature. If verified, this discovery would fundamentally revolutionize our understanding of particle physics and the standard model of the universe.",
             "key_points": [
-                "Asteroid 2005 VO5 measures approximately 1,200 feet in diameter.",
-                "Classified as a near-Earth object by NASA and other space agencies.",
-                "Expected to pass safely without any risk of impact."
-            ]
-        },
-        {
-            "headline": "Earth's rotation speeds up, causing shorter days in recent observation cycles",
-            "summary": "Recent scientific measurements indicate that Earth's rotation has subtly increased in speed, leading to fractionally shorter days. Chronometrists are studying the geophysical causes behind this rotational anomaly.",
-            "key_points": [
-                "Scientists record an acceleration in Earth's rotational speed.",
-                "Results in measurably shorter days compared to standard atomic time.",
-                "Research continues into core-mantle interactions and climatic influences."
+                "Scientists have identified anomalies in recent data that point toward a fifth fundamental force.",
+                "Further validation could completely rewrite modern physics and the standard model."
             ]
         }
     ],
     "Health": [
         {
-            "headline": "Oxford AI tool predicts heart attack risk years ahead",
-            "summary": "Researchers at Oxford University have developed a cutting-edge artificial intelligence tool capable of predicting a person's heart attack risk years in advance. The technology analyzes routine clinical scans to detect early warning signs.",
+            "headline": "2,100 Cases of Covid Sub-Variant JN.1 Detected in India: Insacog",
+            "summary": "According to the Indian SARS-CoV-2 Genomics Consortium (Insacog), over 2,100 cases of the Covid-19 sub-variant JN.1 and its lineages have now been detected nationwide. Health authorities are closely monitoring the situation while assuring the public that most cases remain mild.",
             "key_points": [
-                "Oxford researchers unveil an AI-powered predictive tool for cardiovascular health.",
-                "Capable of forecasting heart attack risks years before clinical onset.",
-                "Utilizes routine medical imaging to identify subtle markers of heart disease."
-            ]
-        },
-        {
-            "headline": "New Year hangover or heart attack? Signs that partygoers should never ignore",
-            "summary": "Medical experts have issued guidance reminding holiday revellers to distinguish between common New Year hangovers and critical heart attack symptoms. Early identification of cardiac distress can save lives during festive periods.",
-            "key_points": [
-                "Doctors warn against misinterpreting severe chest pains as simple hangovers.",
-                "Highlights crucial cardiac warning signs that require immediate medical attention.",
-                "Particularly relevant during festive seasons marked by heavy eating and celebration."
+                "Insacog confirms over 2,100 infections of the JN.1 sub-variant in India.",
+                "Health agencies maintain active surveillance while advising standard safety precautions."
             ]
         }
     ]
